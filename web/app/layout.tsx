@@ -55,6 +55,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </Link>
             <nav className="flex min-w-0 items-center gap-1 overflow-x-auto">
               <NavLink href="/">工作台</NavLink>
+              {can(role, 'reviewFields') && <NavLink href="/confirm">待确认</NavLink>}
               <NavLink href="/desk">总控台</NavLink>
               {can(role, 'upload') && uploadEnabled() && <NavLink href="/upload">上传图纸</NavLink>}
               {can(role, 'viewMetrics') && <NavLink href="/metrics">指标看板</NavLink>}
@@ -62,7 +63,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </nav>
             <div className="ml-auto flex shrink-0 items-center gap-2">
               <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 lg:inline">
-                AI 仅出草稿 · 人工确认后生效
+                AI 自动跑到待确认 · 人工拍板后生效
               </span>
               {signedIn && (
                 <>

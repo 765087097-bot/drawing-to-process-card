@@ -21,6 +21,7 @@ const ROUTE_RULES: { test: RegExp; need: keyof RolePerms }[] = [
   { test: /^\/api\/cards\/[^/]+\/steps\/[^/]+$/, need: 'editCard' },
   { test: /^\/api\/cards\/[^/]+\/export$/, need: 'exportCard' },
   { test: /^\/cards\/[^/]+\/print$/, need: 'viewCardDetail' },
+  { test: /^\/confirm(?:$|\/)/, need: 'reviewFields' },
   { test: /^\/metrics(?:$|\/)/, need: 'viewMetrics' },
   { test: /^\/corrections(?:$|\/)/, need: 'viewMetrics' },
 ];
@@ -62,13 +63,13 @@ async function sessionGate(req: NextRequest, loginPath: '/login' | '/api/auth/la
   const path = req.nextUrl.pathname;
   if (path.startsWith('/api/auth/') || path.startsWith('/login')) return NextResponse.next();
 
-  // 本机识别工人（scripts/ocr-worker.mjs）凭 WORKER_KEY 直接调解析接口。
-  // 只放行解析这一个路径；Vercel 上不配 WORKER_KEY，这条通道等于不存在。
+  // 本机识别工人（scripts/ocr-worker.mjs）凭 WORKER_KEY 直接调解析与出卡接口。
+  // 只放行这两个路径；Vercel 上不配 WORKER_KEY，这条通道等于不存在。
   const workerKey = (process.env.WORKER_KEY ?? '').trim();
   if (
     workerKey &&
     req.headers.get('x-worker-key') === workerKey &&
-    /^\/api\/drawings\/[^/]+\/parse$/.test(path)
+    /^\/api\/drawings\/[^/]+\/(parse|generate)$/.test(path)
   ) {
     const headers = new Headers(req.headers);
     headers.set('x-demo-user', encodeURIComponent('本机工作站'));

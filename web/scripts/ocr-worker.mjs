@@ -114,15 +114,67 @@ async function tick() {
       const secs = Math.round((Date.now() - started) / 1000);
       if (r.status === 409) {
         console.log(`[${ts()}] 跳过（${j.message ?? '状态冲突'}）`);
-      } else if (j.ok && j.queued) {
-        console.log(`[${ts()}] 仍在排队：${j.message ?? ''}`);
-      } else if (j.ok) {
-        console.log(
-          `[${ts()}] 完成 ${d.file_name}：${j.fieldCount} 个字段，均值 ${j.avgConfidence ?? '-'}，用时 ${secs}s`
-        );
-      } else {
-        console.error(`[${ts()}] 失败 ${d.file_name}：HTTP ${r.status} ${j.message ?? ''}`);
+        continue;
       }
+      if (j.ok && j.queued) {
+        console.log(`[${ts()}] 仍在排队：${j.message ?? ''}`);
+        continue;
+      }
+      if (!j.ok) {
+        console.error(`[${ts()}] 识别失败 ${d.file_name}：HTTP ${r.status} ${j.message ?? ''}`);
+        continue;
+      }
+      console.log(
+        `[${ts()}] 识别完成 ${d.file_name}：${j.fieldCount} 个字段，均值 ${j.avgConfidence ?? '-'}，用时 ${secs}s`
+      );
+
+      // ── 自动流水线（autopilot）────────────────────────────────────────
+      // 目标：上传之后不用人点，一路跑到「只剩需要判断的那几处」。
+      //   ① 高置信字段（route=auto，且非 K1 关键字段）直接确认，人工只看黄/红；
+      //   ② 立刻出工序卡草稿（规则校验在 generate 内部已经跑过）；
+      //   ③ 有依据（needs_confirm=false）的工序自动确认，无依据的留给确认队列。
+      // 自动确认全部记 reviewed_by='autopilot'，进确认队列可逐条改回，留痕不丢。
+      const autoFields = await db
+        .from('drawing_fields')
+        .update({ review_status: 'confirmed', reviewed_by: 'autopilot', reviewed_at: new Date().toISOString() })
+        .eq('drawing_id', d.id)
+        .eq('review_status', 'pending')
+        .eq('route', 'auto')
+        .select('id');
+      if (autoFields.error) {
+        console.warn(`[${ts()}] 自动确认字段失败：${autoFields.error.message}`);
+      }
+      const autoN = autoFields.data?.length ?? 0;
+
+      const gStart = Date.now();
+      const gr = await fetch(`${APP}/api/drawings/${d.id}/generate`, {
+        method: 'POST',
+        headers: { 'x-worker-key': KEY },
+        signal: AbortSignal.timeout(300000),
+      });
+      const gj = await gr.json().catch(() => ({}));
+      if (!gj.ok) {
+        console.error(`[${ts()}] 出卡失败 ${d.file_name}：HTTP ${gr.status} ${gj.message ?? ''}`);
+        continue;
+      }
+
+      const autoSteps = await db
+        .from('process_steps')
+        .update({ step_status: 'confirmed', modified_by: 'autopilot', modified_at: new Date().toISOString() })
+        .eq('card_id', gj.cardId)
+        .eq('step_status', 'draft')
+        .eq('needs_confirm', false)
+        .select('id');
+      if (autoSteps.error) {
+        console.warn(`[${ts()}] 自动确认工序失败：${autoSteps.error.message}`);
+      }
+      const stepN = autoSteps.data?.length ?? 0;
+
+      console.log(
+        `[${ts()}] 已出卡 ${gj.cardNo ?? ''}：${gj.stepCount ?? '?'} 道工序，` +
+          `自动确认 ${autoN} 个字段 / ${stepN} 道工序，` +
+          `留给你判断 ${gj.needsConfirm ?? 0} 道 + 待核对字段，出卡 ${Math.round((Date.now() - gStart) / 1000)}s`
+      );
     } catch (e) {
       console.error(`[${ts()}] 请求异常 ${d.file_name}：${e.message}`);
     }

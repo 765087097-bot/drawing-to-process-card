@@ -95,6 +95,7 @@ export default async function HomePage({
   let total = 0;
   let totalPages = 1;
   let setupError: string | null = null;
+  let pendingCount = 0;
   let counts = { all: 0, todo: 0, review: 0, done: 0 };
 
   try {
@@ -123,6 +124,13 @@ export default async function HomePage({
       head(TABS[2].statuses),
       head(TABS[3].statuses),
     ]);
+
+    // 「待确认」= 流水线跑完但仍需人拍板的：工序草稿 + 未核对字段
+    const [stepPend, fieldPend] = await Promise.all([
+      db.from('process_steps').select('id', { count: 'exact', head: true }).eq('step_status', 'draft'),
+      db.from('drawing_fields').select('id', { count: 'exact', head: true }).eq('review_status', 'pending'),
+    ]);
+    pendingCount = (stepPend.count ?? 0) + (fieldPend.count ?? 0);
 
     if (listRes.error) throw new Error(listRes.error.message);
     rows = (listRes.data ?? []) as Row[];
@@ -163,10 +171,23 @@ export default async function HomePage({
         <div>
           <h1 className="text-2xl font-semibold tracking-tight">工作台</h1>
           <p className="mt-1 text-sm text-muted">
-            上传 → 识别 → 核对 → 出卡 → 签审。任何一步都不会跳过人工。
+            上传后自动识别、出卡、跑规则；只有 AI 拿不准的地方停下来问你。
           </p>
         </div>
         <div className="flex items-center gap-2">
+          {can(role, 'reviewFields') && (
+            <Link
+              href="/confirm"
+              className={`btn ${pendingCount > 0 ? 'btn-primary' : ''}`}
+            >
+              待确认
+              {pendingCount > 0 && (
+                <span className="ml-1.5 rounded-full bg-white/20 px-1.5 text-[11px] tabular-nums">
+                  {pendingCount}
+                </span>
+              )}
+            </Link>
+          )}
           {can(role, 'viewMetrics') && (
             <Link href="/metrics" className="btn">
               看指标
