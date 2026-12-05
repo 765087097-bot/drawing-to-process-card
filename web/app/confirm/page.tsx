@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { supabaseAdmin } from '@/lib/supabase/server';
 import { currentRole } from '@/lib/env';
 import { can } from '@/lib/auth/roles';
-import ConfirmQueue, { type FieldItem, type StepItem } from '@/components/ConfirmQueue';
+import ConfirmQueue, { type DimensionItem, type FieldItem, type StepItem } from '@/components/ConfirmQueue';
 
 export const dynamic = 'force-dynamic';
 
@@ -44,9 +44,12 @@ type FieldDb = {
   field_label: string | null;
   field_value: string | null;
   value_num: number | string | null;
+  tol_upper: number | string | null;
+  tol_lower: number | string | null;
   unit: string | null;
   confidence: number | string | null;
   route: string | null;
+  seq: number;
 };
 
 const CARD_OPEN = ['draft', 'generated', 'editing'];
@@ -65,6 +68,7 @@ export default async function ConfirmPage({
 
   let steps: StepItem[] = [];
   let fields: FieldItem[] = [];
+  let dims: DimensionItem[] = [];
   let setupError: string | null = null;
   let stepTotal = 0;
   let fieldTotal = 0;
@@ -101,9 +105,10 @@ export default async function ConfirmPage({
       // 字段按「关键字段优先、置信度低的优先」排，最该看的排最前面
       db
         .from('drawing_fields')
-        .select('id, drawing_id, field_key, field_label, field_value, value_num, unit, confidence, route', {
-          count: 'exact',
-        })
+        .select(
+          'id, drawing_id, field_key, field_label, field_value, value_num, tol_upper, tol_lower, unit, confidence, route, seq',
+          { count: 'exact' }
+        )
         .eq('review_status', 'pending')
         .order('is_key_field', { ascending: false })
         .order('confidence', { ascending: true, nullsFirst: true })
@@ -149,12 +154,31 @@ export default async function ConfirmPage({
       };
     });
 
-    fields = fieldRows.map((f) => {
+    // 「尺寸与公差」单独成表：一张图纸的多个尺寸合成一屏，一次提交，
+    // 避免人工为了 6 个尺寸点 6 次「确认」。其余字段仍按行处理。
+    const dims: DimensionItem[] = [];
+    fields = [];
+    for (const f of fieldRows) {
       const drawing = drawingMap.get(f.drawing_id);
+      if (f.field_key === 'dimension') {
+        dims.push({
+          id: f.id,
+          drawingId: f.drawing_id,
+          drawingNo: drawing?.drawing_no ?? '未编号',
+          partName: drawing?.part_name ?? '',
+          seq: f.seq,
+          nominal: f.value_num === null ? null : Number(f.value_num),
+          tolUpper: f.tol_upper === null ? null : Number(f.tol_upper),
+          tolLower: f.tol_lower === null ? null : Number(f.tol_lower),
+          unit: f.unit ?? '',
+          raw: f.field_value ?? '',
+          confidence: f.confidence === null ? null : Number(f.confidence),
+        });
+        continue;
+      }
       const shown =
-        f.field_value ??
-        (f.value_num !== null ? `${f.value_num}${f.unit ?? ''}` : '');
-      return {
+        f.field_value ?? (f.value_num !== null ? `${f.value_num}${f.unit ?? ''}` : '');
+      fields.push({
         id: f.id,
         drawingId: f.drawing_id,
         drawingNo: drawing?.drawing_no ?? '未编号',
@@ -164,8 +188,10 @@ export default async function ConfirmPage({
         unit: f.unit ?? '',
         confidence: f.confidence === null ? null : Number(f.confidence),
         route: f.route ?? 'manual',
-      };
-    });
+      });
+    }
+    dims.sort((a, b) => a.drawingId.localeCompare(b.drawingId) || a.seq - b.seq);
+    fieldTotal = fields.length + dims.length;
   } catch (e) {
     setupError = (e as Error).message;
   }
@@ -201,6 +227,9 @@ export default async function ConfirmPage({
             <span className="text-slate-400">·</span>
             <span className="text-slate-600">工序 {stepTotal}</span>
             <span className="text-slate-600">字段 {fieldTotal}</span>
+            {dims.length > 0 && (
+              <span className="text-slate-500">（其中尺寸 {dims.length} 条已并表）</span>
+            )}
             {stepTotal > 0 && (
               <span className="text-slate-400">
                 第 {from + 1}–{shownTo} 道
@@ -211,7 +240,7 @@ export default async function ConfirmPage({
             </span>
           </div>
 
-          <ConfirmQueue steps={steps} fields={fields} />
+          <ConfirmQueue steps={steps} fields={fields} dims={dims} />
 
           {totalPages > 1 && (
             <div className="flex items-center justify-center gap-2 pt-2 text-[13px]">

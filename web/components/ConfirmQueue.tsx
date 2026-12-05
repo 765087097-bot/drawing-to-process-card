@@ -30,6 +30,21 @@ export type FieldItem = {
   route: string;
 };
 
+/** 尺寸与公差：多行合成一张表，一屏看全、一次提交 */
+export type DimensionItem = {
+  id: string;
+  drawingId: string;
+  drawingNo: string;
+  partName: string;
+  seq: number;
+  nominal: number | null;
+  tolUpper: number | null;
+  tolLower: number | null;
+  unit: string;
+  raw: string;
+  confidence: number | null;
+};
+
 const ROUTE_TEXT: Record<string, string> = {
   auto: '高置信',
   yellow: '中置信',
@@ -40,12 +55,33 @@ function pct(v: number | null) {
   return v === null ? '—' : `${Math.round(v * 100)}%`;
 }
 
-export default function ConfirmQueue({ steps, fields }: { steps: StepItem[]; fields: FieldItem[] }) {
+export default function ConfirmQueue({
+  steps,
+  fields,
+  dims,
+}: {
+  steps: StepItem[];
+  fields: FieldItem[];
+  dims: DimensionItem[];
+}) {
   const router = useRouter();
   const [busy, setBusy] = useState<string | null>(null);
   const [err, setErr] = useState<string | null>(null);
   const [editing, setEditing] = useState<string | null>(null);
   const [draft, setDraft] = useState('');
+  const [dimEdits, setDimEdits] = useState<
+    Record<string, { nominal: string; tolUpper: string; tolLower: string; unit: string }>
+  >({});
+
+  const dimGroups = useMemo(() => {
+    const map = new Map<string, DimensionItem[]>();
+    for (const d of dims) {
+      const list = map.get(d.drawingId) ?? [];
+      list.push(d);
+      map.set(d.drawingId, list);
+    }
+    return [...map.entries()];
+  }, [dims]);
 
   const groups = useMemo(() => {
     const map = new Map<string, StepItem[]>();
@@ -117,7 +153,65 @@ export default function ConfirmQueue({ steps, fields }: { steps: StepItem[]; fie
       }
     });
 
-  if (steps.length === 0 && fields.length === 0) {
+  const fmtNum = (v: number | null) => (v === null ? '' : String(v));
+  const editOf = (d: DimensionItem) =>
+    dimEdits[d.id] ?? {
+      nominal: fmtNum(d.nominal),
+      tolUpper: fmtNum(d.tolUpper),
+      tolLower: fmtNum(d.tolLower),
+      unit: d.unit,
+    };
+  const setEdit = (d: DimensionItem, patch: Partial<{ nominal: string; tolUpper: string; tolLower: string; unit: string }>) =>
+    setDimEdits((prev) => ({ ...prev, [d.id]: { ...editOf(d), ...patch } }));
+  const isDirty = (d: DimensionItem) => {
+    const e = dimEdits[d.id];
+    if (!e) return false;
+    return (
+      e.nominal !== fmtNum(d.nominal) ||
+      e.tolUpper !== fmtNum(d.tolUpper) ||
+      e.tolLower !== fmtNum(d.tolLower) ||
+      e.unit !== d.unit
+    );
+  };
+
+  /** 一张图纸的尺寸表一次提交：改过的带新值，没改的只确认 */
+  const submitDims = (drawingId: string, list: DimensionItem[]) =>
+    run(`d:${drawingId}`, async () => {
+      const blank = list.filter((d) => {
+        const e = editOf(d);
+        return !e.nominal.trim();
+      });
+      if (blank.length > 0) {
+        throw new Error(`有 ${blank.length} 条尺寸没有公称值，确认不了；图上确实没有请点该行「无此项」`);
+      }
+      const updates = list.map((d) => {
+        const e = editOf(d);
+        if (!isDirty(d)) return { id: d.id, action: 'confirm' as const };
+        return {
+          id: d.id,
+          action: 'confirm' as const,
+          value_num: e.nominal.trim(),
+          tol_upper: e.tolUpper.trim(),
+          tol_lower: e.tolLower.trim(),
+          unit: e.unit.trim(),
+        };
+      });
+      await call(`/api/drawings/${drawingId}/review`, 'POST', { updates });
+      setDimEdits((prev) => {
+        const next = { ...prev };
+        for (const d of list) delete next[d.id];
+        return next;
+      });
+    });
+
+  const rejectDim = (d: DimensionItem) =>
+    run(d.id, () =>
+      call(`/api/drawings/${d.drawingId}/review`, 'POST', {
+        updates: [{ id: d.id, action: 'reject' }],
+      })
+    );
+
+  if (steps.length === 0 && fields.length === 0 && dims.length === 0) {
     return (
       <div className="card border-dashed p-12 text-center">
         <p className="text-sm font-medium text-slate-700">没有待确认项</p>
@@ -248,6 +342,118 @@ export default function ConfirmQueue({ steps, fields }: { steps: StepItem[]; fie
               </div>
             </div>
           ))}
+        </section>
+      )}
+
+      {dimGroups.length > 0 && (
+        <section className="space-y-2">
+          <div className="flex items-baseline justify-between">
+            <h2 className="text-[13px] font-medium uppercase tracking-wider text-slate-500">
+              尺寸与公差 · 一表一次核完
+            </h2>
+            <span className="text-[12px] text-slate-400">
+              公称值 / 上下偏差都可直接改，改完一起提交；只确认不改也可
+            </span>
+          </div>
+
+          {dimGroups.map(([drawingId, list]) => {
+            const dirty = list.filter(isDirty).length;
+            return (
+              <div key={drawingId} className="card overflow-hidden">
+                <div className="flex flex-wrap items-center gap-2 border-b border-line bg-slate-50/60 px-4 py-2.5">
+                  <span className="font-mono text-[12.5px] text-slate-700">{list[0].drawingNo}</span>
+                  <span className="text-[12.5px] text-slate-500">
+                    {list[0].partName ? list[0].partName : ''}
+                  </span>
+                  <span className="ml-auto text-[12px] text-slate-500">
+                    {list.length} 条{dirty > 0 ? ` · 改了 ${dirty} 条` : ''}
+                  </span>
+                  <button
+                    type="button"
+                    disabled={busy !== null}
+                    onClick={() => submitDims(drawingId, list)}
+                    className="rounded-md bg-ink px-2.5 py-1 text-[12px] text-white transition disabled:opacity-40"
+                  >
+                    {busy === `d:${drawingId}` ? '提交中…' : '确认本表'}
+                  </button>
+                </div>
+
+                <div className="overflow-x-auto">
+                  <table className="w-full text-[12.5px]">
+                    <thead>
+                      <tr className="border-b border-line text-left text-[11px] uppercase tracking-wider text-slate-400">
+                        <th className="px-3 py-1.5 font-medium">序</th>
+                        <th className="px-3 py-1.5 font-medium">图上原文</th>
+                        <th className="px-3 py-1.5 font-medium">公称值</th>
+                        <th className="px-3 py-1.5 font-medium">上偏差</th>
+                        <th className="px-3 py-1.5 font-medium">下偏差</th>
+                        <th className="px-3 py-1.5 font-medium">单位</th>
+                        <th className="px-3 py-1.5 font-medium">置信</th>
+                        <th className="px-3 py-1.5 font-medium"></th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {list.map((d) => {
+                        const e = editOf(d);
+                        return (
+                          <tr key={d.id} className="border-b border-line last:border-0">
+                            <td className="px-3 py-1.5 tabular-nums text-slate-400">{d.seq}</td>
+                            <td className="max-w-[180px] truncate px-3 py-1.5 text-slate-500" title={d.raw}>
+                              {d.raw || '—'}
+                            </td>
+                            <td className="px-2 py-1">
+                              <input
+                                value={e.nominal}
+                                onChange={(ev) => setEdit(d, { nominal: ev.target.value })}
+                                inputMode="decimal"
+                                className="w-20 rounded border border-line px-1.5 py-1 text-right tabular-nums outline-none focus:border-slate-400"
+                              />
+                            </td>
+                            <td className="px-2 py-1">
+                              <input
+                                value={e.tolUpper}
+                                onChange={(ev) => setEdit(d, { tolUpper: ev.target.value })}
+                                inputMode="decimal"
+                                placeholder="+"
+                                className="w-16 rounded border border-line px-1.5 py-1 text-right tabular-nums outline-none focus:border-slate-400"
+                              />
+                            </td>
+                            <td className="px-2 py-1">
+                              <input
+                                value={e.tolLower}
+                                onChange={(ev) => setEdit(d, { tolLower: ev.target.value })}
+                                inputMode="decimal"
+                                placeholder="−"
+                                className="w-16 rounded border border-line px-1.5 py-1 text-right tabular-nums outline-none focus:border-slate-400"
+                              />
+                            </td>
+                            <td className="px-2 py-1">
+                              <input
+                                value={e.unit}
+                                onChange={(ev) => setEdit(d, { unit: ev.target.value })}
+                                className="w-12 rounded border border-line px-1.5 py-1 text-center outline-none focus:border-slate-400"
+                              />
+                            </td>
+                            <td className="px-3 py-1.5 tabular-nums text-slate-400">{pct(d.confidence)}</td>
+                            <td className="px-3 py-1.5 text-right">
+                              <button
+                                type="button"
+                                disabled={busy !== null}
+                                onClick={() => rejectDim(d)}
+                                className="text-[11.5px] text-slate-400 transition hover:text-rose-600 disabled:opacity-40"
+                              >
+                                无此项
+                              </button>
+                            </td>
+                          </tr>
+                        );
+                      })}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            );
+          })}
         </section>
       )}
 
