@@ -27,6 +27,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const signedIn = Boolean(roleHeader) || authMode() === 'demo';
   const role = currentRole();
 
+  // 未登录时只有登录页可见，顶栏与页脚整块让给登录页自己排版，
+  // 避免「工作台/总控台」这类进不去的入口出现在门外。
+  if (!signedIn) {
+    return (
+      <html lang="zh-CN">
+        <body>{children}</body>
+      </html>
+    );
+  }
+
   return (
     <html lang="zh-CN">
       <body>
