@@ -10,7 +10,7 @@ export default function NavLink({ href, children }: { href: string; children: Re
     <Link
       href={href}
       className={[
-        'relative rounded-lg px-2.5 py-1.5 text-sm transition',
+        'relative shrink-0 whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm transition',
         active ? 'bg-brand-soft font-medium text-brand' : 'text-slate-600 hover:bg-slate-100 hover:text-ink',
       ].join(' ')}
     >

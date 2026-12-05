@@ -42,36 +42,38 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <header className="sticky top-0 z-40 border-b border-line bg-white/85 backdrop-blur">
           <div className="mx-auto flex max-w-[1400px] items-center gap-5 px-5 py-2.5">
-            <Link href="/" className="flex items-center gap-2.5">
+            <Link href="/" className="flex shrink-0 items-center gap-2.5">
               <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent text-[13px] font-bold text-white shadow-card">
                 PC
               </span>
-              <span className="leading-tight">
+              <span className="whitespace-nowrap leading-tight">
                 <span className="block text-[15px] font-semibold tracking-tight">图纸 → 工序卡</span>
-                <span className="block text-[10px] uppercase tracking-[0.14em] text-slate-400">
+                <span className="hidden text-[10px] uppercase tracking-[0.14em] text-slate-400 sm:block">
                   Drawing to Routing
                 </span>
               </span>
             </Link>
-            <nav className="flex items-center gap-1">
+            <nav className="flex min-w-0 items-center gap-1 overflow-x-auto">
               <NavLink href="/">工作台</NavLink>
               <NavLink href="/desk">总控台</NavLink>
               {can(role, 'upload') && uploadEnabled() && <NavLink href="/upload">上传图纸</NavLink>}
               {can(role, 'viewMetrics') && <NavLink href="/metrics">指标看板</NavLink>}
               {can(role, 'viewMetrics') && <NavLink href="/corrections">修正台账</NavLink>}
             </nav>
-            <div className="ml-auto flex items-center gap-2">
-              <span className="hidden rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 sm:inline">
+            <div className="ml-auto flex shrink-0 items-center gap-2">
+              <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 lg:inline">
                 AI 仅出草稿 · 人工确认后生效
               </span>
               {signedIn && (
                 <>
-                  <span className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${ROLE_STYLE[role]}`}>
+                  <span
+                    className={`whitespace-nowrap rounded-lg border px-2.5 py-1 text-xs font-medium ${ROLE_STYLE[role]}`}
+                  >
                     {ROLE_LABEL[role]}
                   </span>
                   <a
                     href="/api/auth/logout"
-                    className="rounded-lg px-2 py-1 text-xs text-slate-400 transition hover:bg-slate-100 hover:text-ink"
+                    className="whitespace-nowrap rounded-lg px-2 py-1 text-xs text-slate-400 transition hover:bg-slate-100 hover:text-ink"
                   >
                     退出
                   </a>
