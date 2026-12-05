@@ -3,6 +3,7 @@ import { redirect } from 'next/navigation';
 import { supabaseAdmin } from '@/lib/supabase/server';
 import { currentRole, uploadEnabled } from '@/lib/env';
 import { can, type Role } from '@/lib/auth/roles';
+import AssistantBar from '@/components/AssistantBar';
 
 export const dynamic = 'force-dynamic';
 
@@ -200,6 +201,8 @@ export default async function HomePage({
           )}
         </div>
       </div>
+
+      {can(role, 'reviewFields') && <AssistantBar />}
 
       {!setupError && (
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
