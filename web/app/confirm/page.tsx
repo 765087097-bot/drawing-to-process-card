@@ -156,12 +156,12 @@ export default async function ConfirmPage({
 
     // 「尺寸与公差」单独成表：一张图纸的多个尺寸合成一屏，一次提交，
     // 避免人工为了 6 个尺寸点 6 次「确认」。其余字段仍按行处理。
-    const dims: DimensionItem[] = [];
+    const dimRows: DimensionItem[] = [];
     fields = [];
     for (const f of fieldRows) {
       const drawing = drawingMap.get(f.drawing_id);
       if (f.field_key === 'dimension') {
-        dims.push({
+        dimRows.push({
           id: f.id,
           drawingId: f.drawing_id,
           drawingNo: drawing?.drawing_no ?? '未编号',
@@ -190,7 +190,8 @@ export default async function ConfirmPage({
         route: f.route ?? 'manual',
       });
     }
-    dims.sort((a, b) => a.drawingId.localeCompare(b.drawingId) || a.seq - b.seq);
+    dimRows.sort((a, b) => a.drawingId.localeCompare(b.drawingId) || a.seq - b.seq);
+    dims = dimRows;
     fieldTotal = fields.length + dims.length;
   } catch (e) {
     setupError = (e as Error).message;
