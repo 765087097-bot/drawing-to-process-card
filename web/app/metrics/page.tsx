@@ -427,8 +427,9 @@ export default async function MetricsPage() {
             {durationsSec.length} 张卡里最长 {secText(maxDurationSec)}；若整批都在秒级，说明是连续点按，不能对外当“平均签审耗时”。
           </li>
           <li>
-            离线批量评测（严格召回 / 精确率 / F1）见 <code>docs/评测口径_v2_指标定义.md</code>，用{' '}
-            <code>metrics_v2.py</code> 重算；本页只做运行态统计，两者口径不可混用。
+            离线批量评测（严格召回 / 精确率 / F1）不在本页：定义见 <code>docs/评测口径_v2_指标定义.md</code>，
+            脚本为 <code>AI原生人才计划\法兰盘合成数据集-v1\metrics_v2.py</code>（读评测明细 csv 的 verdict 列）。
+            本页只做运行态统计，两者口径不可混用。
           </li>
         </ul>
       </div>
