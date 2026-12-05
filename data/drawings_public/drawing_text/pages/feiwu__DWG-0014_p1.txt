@@ -1,0 +1,25 @@
+【feiwu / DWG-0014_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] ching use type 3.0 seal rinq(inner diame
+[材料标准] GB/T18684
+[比例] 1:1
+----------------------------------------
+A 10.15.01658 受控361 艾郎受控： 此文件仅供湖南飞沃新能源科技股份有限公司加工使用，任何形式的外泄，将追究法律责任！ 秘密
+B B
+079
+1.5
+7.5
+艾郎料号：17999
+技术要求
+Technical requirements
+1, Tolerances without individual tolerance indications 1，未注公差的线性和角度尺寸的公差按照IS0 2768-1中m级执行，形状和位置公
+2,Surface dacro processing,according to GB/T18684 acc. to IS0 2768-1 class m and IS0 2768-2 class H; 差按照IS0 2768-2中H级执行;
+a)coating thickness ≥10 μm; 2，表面进行达克罗处理,按照(
+F 3,Remove all burrs and sharp edges; b)salt spray test ≥1000h,surface without red rust; a)涂层厚度≥10μm ; WINDENERGY (集团) DEVELOPIVEV
+4,Matching use type 3.0 seal rinq(inner diameter line diameter material is EPDM. 3，去毛刺，尖角、锐边倒钝; b)盐雾试验≥1000h表面无红锈; 有限公司
+4，配套使用3.0型密封圈（1
+This drawing is property of 新疆金风科技股份有限公司 叶片预埋螺套堵头 10.15.01658 A
+Xin jiang Science & Technology Co.,Ltd Xinjiang Goldwind Science&Technology Co.,Ltd. 受控
+It is not allowed to copy it or to give it to others without the permission of the owner. 设计 Design CONTROLLED 保积佑 2019-06-26 Date Blade embedded bolt sleeve plug 阶段标记 Phase mark 重量Weight 比例scale 1:1
+All rights reserved. 图纸版权归属于新疆金风科技股份有限公司 校对 审核 工艺 Check Process Review 郝刘峰 李权舟 2019-06-26 2019-07-01 2019-06-26 DIN EN 10083-3-42CrMo4 第1页Sheet1共1页0f
+未经所有者同意，任何人不得复制或传播! 批准Approve 标准化 Standard. 陈余岳 王肖虎 2019-07-02 2019-07-02 GOLDWIND
+2 3

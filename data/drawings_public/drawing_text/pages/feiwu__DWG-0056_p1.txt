@@ -1,0 +1,45 @@
+【feiwu / DWG-0056_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 化学成分等性能指标应符合GB/T3077-2015的规定；
+[材料标准] GB/T3098
+[螺纹] M36X4.0
+[表面处理] 发黑
+[比例] 1:1
+[图幅] A3
+[通用公差] GB/T1804-m的要求
+----------------------------------------
+5 6 8
+其余 6.3
+Else
+730 ±1
+A ②1.0 出厂编号
+100±2 100±2 M36X4.0 Manufacturing No.
+(11.55)
+M36X 4.0
+36 生产厂家
+B Manufacturer B
+0.5X45°
+3X45°
+螺栓等级 100 0.3
+Strength Level
+技术要求：
+1.机械和物理性能参考GB/T3098.1-2010的要求， 9.拉伸强度≥1300MPα，屈服强度≥1170MPa;
+2.其材料化学成分等性能指标应符合GB/T3077-2015的规定；
+3.表面不得有毛刺、碰伤等缺陷，应符合GB/T5779.3的要求；
+4.最终热处理后滚制加工螺纹，达克罗涂前螺纹公差6g，应符合GB/T197-2003的要求，涂后
+D 螺纹实际轮廓上任何点均不超越h规定的最大实体牙型，保证螺栓顺利旋入螺母。 D
+5.表面防腐处理，达克罗或发黑。
+6.拉伸螺栓出厂前要进行磁粉探伤，探伤比例100%，应符合JB/T4730.4I级的要求；
+7.未注尺寸公差应符合GB/T1804-m的要求，未注形位公差应符合GB/T1184-H的要求。
+Instruction:
+1. The mechanical and physical properties shall reference the requirements of GB/T3098.1-2010, strength grade 13.9:
+tensile strength≥1170MPa;
+E 3. The surface can not have burrs, bruising, should conform to the requirements of GB/T5779.3; 2. The performance indexes such as the material chemical composition shall comply with the provisions of GB/T3077-2015. 版次 A.1 说明 王向东 绘图 校对 张颜明 审核 工艺 标准化 辜晓绛 批准 2021 日期
+4. The final heat treatment before rolled processing thread, dacromet coating before the thread tolerance 6g, should conform to Rev Description Dra'D Chk' D App' D Tec'D Stan'D Auth' D Date
+the requirements of GB/T197-2003, affer coating.At any point on the thread on the actual contour are not beyond the 本文件所含信息均为保密信息，仅供特殊用途使用。在没有得到中材科技风电叶片股份有限公司指定授权人的签字不允许透漏给第三方。 Information Contained In This Document Shall Be Kept Confidential, Used Only For The Intended Purpose And
+maximum material provided by the h tooth type, guarantee the smooth screwing bolt nut Not Be Disclosed To Third Parties Without Express Written Authorization Of Sinoma Wind Power Blade Co., Ltd.
+5. Surface anti-corrosion treatment, Dacromet or blackening 中材科技风电叶片股份有限公司
+F 7. Non dimensional folerances shall be in accordance with GB/T1804-m, 6. Tensile bolt before delivery to magnetic particle inspection, detection ratio 100%, should comply with and non geometric tolerances shall be in accordance with GB/T1184-H I level requirements; 中国建材 图纸名称 Sinoma Wind Power Blade Co.，Ltd. 测试螺栓-1 Materials no. 物料号 -
+ Drawing Name 图号
+Drawing No.
+材料 Material 重量Weight 阶段Phase 比例 Scale 1:1.5 页码Page 1/1
+2 3 4 5 6 8 A3

@@ -1,0 +1,34 @@
+【feiwu / DWG-0046_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料标准] GB/T3098
+[表面处理] 喷砂
+[热处理] 调质
+[比例] 1:2
+----------------------------------------
+10.15.02668
+其余 Other
+Φ0.3 A
+@1 B
+R0.5
+A 056-0.05
+80
+490±1.25
+FINEWORK
+H
+3:1 2023.11.23
+技术要求
+Technical Requirements
+1. Temper harness is 10 level, refer o a)coating thickness >10μm; andouterfacedrtingrding 3098.2); 1、调质硬度按10级，参照IS0898-2（GB/T3098.2）； 2、内外表面达克罗处理，按照GB/T18684规定执行 外来文件
+b)salt spray est1000h,surface vithut red rust; a)涂层厚度≥10αm；
+3. According o GB/T229 standard, finished product shock absorption function b)盐雾试验≥1000h，表面无红锈；
+4.The folerances of linear and angle size without marking refer om level in IS0 test:-40℃:A/KV>27J 3、按照( -40c:A/KV>27J;
+7(间距】 5. Effetive protection packaging for product appearance. shape and position refer fo H level in IS0 2768-2; 5、对产品外观进行有效的防护包装。 4、未注公差的线性和角度尺寸的公差按照IS02768-1中m级执行，形状和位置公差按 照IS0 2768-2中H级执行； This drawing is property of Science&Technology Co.Ltd
+It is not allowed to copy it or fo give it
+to others without the permission of the owner.
+B Thread wrapping reatment: All rights reserved. 图纸版权归属于金风科技股份有限公司 B
+6.3.and storeindyvirnntmstbused wihin 2hours ffe sanblasin: 1. The our suface sand blsting Sa25affer complefionof sanlasfing sufaceoughess Ramax 15 and Rain 未经所有者同意，任何人不得复制或传播
+2.Theblsehalerap ih y adh ahallbe adalveern gre adhhs
+and the whole surface shall be wrapped vith 2 layers of silk thread; No metal exposure 3.Use2texrdisdafwiinhufaceirglariyaffininghalxd 叶片预埋螺套 10.15.02668
+1、外表面喷砂Sa2.5,喷砂完成后表面粗糙度上限值Ra12.5，下限值Ra6.3，并在干燥环境下保存，喷 螺栓套缠纱处理： 标iar数变更文件号osfraion签字S日期Oate 设计 Design 修积结 2023-09-11 Blade embedded bolt sleeve 阶段标记Phase mark重量weight比例 Scale 1:2
+2、螺栓套缠纱处理，将纱线缠满环槽，之后凸台及整个表面增加缠绕2层丝线；不得出现金属外露； 砂后24小时之内必须完成使用； 校对 审核 Review Check 2023-09-11 2023911 第 页Sheet 共页 Of
+3、使用 2x普通无捻纱线缠纱，缠纱后表面不平直度不超过2mm。 批准Approve 标准化Standard 工艺 Process 2023-09-11 DIN EN  Goldwind
+2

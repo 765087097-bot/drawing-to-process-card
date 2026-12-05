@@ -1,0 +1,182 @@
+{
+  "gtTotal": 55,
+  "matched": 36,
+  "missedRows": [
+    {
+      "drawing": "BD-001558/B2",
+      "value": "5 ±0.25",
+      "nominal": 5,
+      "tol": "0.25/-0.25"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "value": "Ø40.8 ±0.2",
+      "nominal": 40.8,
+      "tol": "0.2/-0.2"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "value": "Ø58 ±0.1",
+      "nominal": 58,
+      "tol": "0.1/-0.1"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "value": "Ø32 +0/-0.8",
+      "nominal": 32,
+      "tol": "0/-0.8"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "10",
+      "nominal": 10,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "15",
+      "nominal": 15,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "27",
+      "nominal": 27,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "0.75 x 45°",
+      "nominal": 0.75,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "5°",
+      "nominal": 5,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "Ø 64 ±0.2 LP",
+      "nominal": 64,
+      "tol": "0.2/-0.2"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "34 ±0.075",
+      "nominal": 34,
+      "tol": "0.075/-0.075"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "R6 ±0.025",
+      "nominal": 6,
+      "tol": "0.025/-0.025"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "15",
+      "nominal": 15,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "27",
+      "nominal": 27,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "5°",
+      "nominal": 5,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "R10",
+      "nominal": 10,
+      "tol": ""
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "Ø 64 ±0.2 LP",
+      "nominal": 64,
+      "tol": "0.2/-0.2"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "34 ±0.075",
+      "nominal": 34,
+      "tol": "0.075/-0.075"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "R6 ±0.025",
+      "nominal": 6,
+      "tol": "0.025/-0.025"
+    }
+  ],
+  "extraRows": [
+    {
+      "drawing": "BD-001558/B2",
+      "value": "PITCH 13,27 TYP",
+      "nominal": 13.27
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "value": "M 30 × 3,5 - 6H (ISO 965-1)",
+      "nominal": 30
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "value": "11 +1",
+      "nominal": 11
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "R410",
+      "nominal": 410
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "R939.03",
+      "nominal": 939.03
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "62.6",
+      "nominal": 62.6
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "M36x4",
+      "nominal": 36
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "R410",
+      "nominal": 410
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "R939.03",
+      "nominal": 939.03
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "62.6",
+      "nominal": 62.6
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "0.25 × 45°",
+      "nominal": 0.25
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "value": "M36x4",
+      "nominal": 36
+    }
+  ]
+}

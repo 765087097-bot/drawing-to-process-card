@@ -1,0 +1,11 @@
+file,ok,fields,keyFields,noEvidence,nullValue,avgConf,confMedian,ocrMs,extractMs,parseMs,status,error
+"DWG-0001_p1.png",true,37,26,6,2,0.713,0.7,43659,269,60311,"parsed",""
+"DWG-0002_p1.png",true,27,10,4,1,0.746,0.8,7745,205,21889,"parsed",""
+"DWG-0003_p1.png",true,25,10,3,1,0.723,0.8,7781,244,20570,"parsed",""
+"DWG-0004_p1.png",true,25,10,5,1,0.748,0.8,7093,489,21252,"parsed",""
+"DWG-0005_p1.png",true,25,7,3,3,0.677,0.7,7756,234,20993,"parsed",""
+"DWG-0006_p1.png",true,50,13,5,4,0.56,0.5,8252,206,30702,"parsed",""
+"DWG-0007_p1.png",true,21,10,6,5,0.775,0.85,7492,1237,24891,"parsed",""
+"DWG-0008_p1.png",true,27,6,3,1,0.615,0.6,6794,237,23312,"parsed",""
+"DWG-0009_p1.png",true,46,11,4,3,0.612,0.6,8243,237,30774,"parsed",""
+"DWG-0010_p1.png",true,18,8,5,4,0.725,0.7,5330,218,20041,"parsed",""

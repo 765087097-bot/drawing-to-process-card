@@ -1,0 +1,321 @@
+{
+ "来源": "nist",
+ "页": "machined-part-drawing-nist-ftc-11-gd-t-af03e6f2_p2",
+ "许可": "US government work (public domain)",
+ "来源URL": "https://www.innerscene.com/tools/library/drawings",
+ "识别方式": "pdf_text",
+ "尺寸": [
+  792.0,
+  612.0
+ ],
+ "字段候选": {},
+ "行数": 5,
+ "blocks": [
+  {
+   "text": "PMI",
+   "bbox": [
+    40.2,
+    277.3,
+    53.6,
+    298.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Fully-Toleranced",
+   "bbox": [
+    40.2,
+    302.0,
+    53.6,
+    391.9
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    40.2,
+    395.3,
+    53.6,
+    418.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Case",
+   "bbox": [
+    40.2,
+    422.1,
+    53.6,
+    450.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "11",
+   "bbox": [
+    40.2,
+    453.6,
+    53.6,
+    467.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    40.2,
+    470.3,
+    53.6,
+    474.3
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "View",
+   "bbox": [
+    40.2,
+    477.6,
+    53.6,
+    503.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    40.2,
+    507.1,
+    53.6,
+    515.1
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Includes",
+   "bbox": [
+    25.7,
+    305.7,
+    39.1,
+    350.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Atomic",
+   "bbox": [
+    25.7,
+    354.0,
+    39.1,
+    390.9
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    25.7,
+    394.2,
+    39.1,
+    417.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Cases",
+   "bbox": [
+    25.7,
+    421.0,
+    39.1,
+    455.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    25.7,
+    458.5,
+    39.1,
+    462.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "N/A",
+   "bbox": [
+    25.7,
+    465.8,
+    39.1,
+    485.9
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "NIST",
+   "bbox": [
+    568.6,
+    45.7,
+    591.1,
+    91.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PMI",
+   "bbox": [
+    568.6,
+    97.0,
+    591.1,
+    132.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    568.6,
+    138.4,
+    591.1,
+    177.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Models",
+   "bbox": [
+    568.6,
+    183.0,
+    591.1,
+    247.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    568.6,
+    253.4,
+    591.1,
+    260.1
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2014",
+   "bbox": [
+    568.6,
+    265.7,
+    591.1,
+    310.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Rev",
+   "bbox": [
+    23.2,
+    722.6,
+    34.4,
+    740.4
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    23.2,
+    743.2,
+    34.4,
+    749.8
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "nist_ftc_11_asme1_rb",
+   "bbox": [
+    32.2,
+    760.9,
+    130.8,
+    772.0
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  }
+ ],
+ "lines": [
+  "PMI Fully-Toleranced Test Case 11 - View B",
+  "Includes Atomic Test Cases - N/A",
+  "NIST PMI Test Models - 2014",
+  "Rev B",
+  "nist_ftc_11_asme1_rb"
+ ]
+}

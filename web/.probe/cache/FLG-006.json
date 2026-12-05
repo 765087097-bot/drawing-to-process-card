@@ -1,0 +1,144 @@
+{
+  "drawing_no": "FLG-006",
+  "dimensions": [
+    {
+      "nominal": 150,
+      "up": null,
+      "lo": null,
+      "raw": "φ150 h6"
+    },
+    {
+      "nominal": 63,
+      "up": null,
+      "lo": null,
+      "raw": "φ63 H6"
+    },
+    {
+      "nominal": 9,
+      "up": null,
+      "lo": null,
+      "raw": "4-φ9 均布 位置度 φ0.2"
+    },
+    {
+      "nominal": 118,
+      "up": 0.1,
+      "lo": -0.1,
+      "raw": "分布圆 φ118±0.1"
+    },
+    {
+      "nominal": 35,
+      "up": 0.1,
+      "lo": -0.1,
+      "raw": "35±0.1"
+    },
+    {
+      "nominal": 0.5,
+      "up": null,
+      "lo": null,
+      "raw": "未注倒角 C0.5"
+    }
+  ],
+  "rows": [
+    {
+      "label": "图号",
+      "value": "FLG-006",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "零件名称",
+      "value": "法兰盘",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "图纸版本",
+      "value": "v3",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "材料牌号",
+      "value": "40Cr",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "比例",
+      "value": "1:1",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "通用公差标准",
+      "value": "GB/T1804-m",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "热处理",
+      "value": "调质 HB260-300 + 中频淬火 HRC50-55",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "表面处理",
+      "value": "镀硬铬 20-30μm（外协）",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "表面粗糙度",
+      "value": "Ra1.6",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "数量/批量",
+      "value": "200",
+      "num": 200,
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1783,
+    "prompt_tokens": 3148,
+    "total_tokens": 4931,
+    "prompt_tokens_details": {
+      "cached_tokens": 1592
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

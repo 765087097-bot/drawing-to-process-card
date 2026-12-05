@@ -1,0 +1,594 @@
+{
+  "generatedAt": "2026-11-25T03:43:09.926Z",
+  "metric": "K1 strict / all strict / miss / hallucination",
+  "drawings": [
+    {
+      "file": "BD-001558-B2.csv",
+      "drawingNo": "BD-001558/B2",
+      "drawingId": "3f713b5a-bb9e-460c-a25d-2822a22b893a",
+      "labeled": 42,
+      "present": 36,
+      "absent": 6,
+      "incomplete": 0,
+      "k1": {
+        "correct": 18,
+        "total": 30
+      },
+      "strict": {
+        "correct": 28,
+        "total": 42
+      },
+      "miss": {
+        "count": 4,
+        "total": 36
+      },
+      "hallucination": {
+        "count": 0,
+        "total": 6
+      },
+      "extraDimensions": 3
+    },
+    {
+      "file": "RJ-M36-Insert-2.csv",
+      "drawingNo": "RJ-M36 Insert",
+      "drawingId": "cbdca627-9737-4cef-afe6-9b224e3da8c1",
+      "labeled": 31,
+      "present": 26,
+      "absent": 5,
+      "incomplete": 0,
+      "k1": {
+        "correct": 10,
+        "total": 21
+      },
+      "strict": {
+        "correct": 17,
+        "total": 31
+      },
+      "miss": {
+        "count": 8,
+        "total": 26
+      },
+      "hallucination": {
+        "count": 0,
+        "total": 5
+      },
+      "extraDimensions": 4
+    },
+    {
+      "file": "RJ-M36-Insert.csv",
+      "drawingNo": "RJ-M36 Insert",
+      "drawingId": "453dd212-d081-451c-b0e7-5fb2a4093849",
+      "labeled": 32,
+      "present": 27,
+      "absent": 5,
+      "incomplete": 0,
+      "k1": {
+        "correct": 11,
+        "total": 21
+      },
+      "strict": {
+        "correct": 19,
+        "total": 32
+      },
+      "miss": {
+        "count": 7,
+        "total": 27
+      },
+      "hallucination": {
+        "count": 0,
+        "total": 5
+      },
+      "extraDimensions": 5
+    }
+  ],
+  "total": {
+    "labeled": 105,
+    "present": 89,
+    "absent": 16,
+    "k1Correct": 39,
+    "k1Total": 72,
+    "strictCorrect": 64,
+    "strictTotal": 105,
+    "misses": 19,
+    "missTotal": 89,
+    "hallucinations": 0,
+    "hallucinationTotal": 16,
+    "extraDimensions": 12
+  },
+  "mismatches": [
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "part_name",
+      "gt": "BUSHING METALLIZED",
+      "ai": "Root bushing"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "surface_roughness",
+      "gt": "Ra 6.3",
+      "ai": "Ra1.6"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "thread",
+      "gt": "M30×3.5-6H (ISO 965-1)",
+      "ai": "M30×3.5-6H"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "unit_system",
+      "gt": "mm",
+      "ai": "metric"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "notes",
+      "gt": "1.根据参考文件的要求和规范做；2.所有的外部尺寸及公差都是在喷砂和金属化之前的；3.喷砂前把孔堵上；4.喷砂时表面被保护；5.根据ISO1502用通止规检验螺纹，同心度用LM检具038878检验；6.喷砂工序后，热喷锌应用于B到C的整个外表面；7.操作时使用干净无油污的手套。",
+      "ai": "1.根据参考文件的要求和规范做; 2.所有的外部尺寸及公差都是在喷砂和金属化之前的; 喷砂前把孔堵上; 喷砂时表面被保护; 根据ISO1502用通止规检验螺纹。同心度用LM检具038878检验。喷砂工序后，热喷锌应用于B到C的整个外表面。操作时使用干净无油污的手套。"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "dimension 12",
+      "gt": "12 0.2/-0.2 deg",
+      "ai": "12 0.2/-0.2 mm"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "dimension 5",
+      "gt": "5 / mm",
+      "ai": "5 0.25/-0.25 mm"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 5",
+      "gt": "5",
+      "ai": null
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 40.8",
+      "gt": "40.8",
+      "ai": null
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "dimension 17.4",
+      "gt": "17.4 1/-1 deg",
+      "ai": "17.4 1/-1 mm"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 58",
+      "gt": "58",
+      "ai": null
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "dimension 32",
+      "gt": "32 0.2/0 mm",
+      "ai": "32 0/-0.8 mm"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "dimension 2.0",
+      "gt": "2.0 /0 mm",
+      "ai": "2 1/0 mm"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 32",
+      "gt": "32",
+      "ai": null
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 13.27",
+      "ai": "13.27 / mm"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 30",
+      "ai": "30 / mm"
+    },
+    {
+      "drawing": "BD-001558/B2",
+      "file": "BD-001558-B2.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 11",
+      "ai": "11 1/0 mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "drawing_no",
+      "gt": "8033995-00",
+      "ai": "RJ-M36 Insert"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "part_name",
+      "gt": "RJ-M36 Insert",
+      "ai": "Insert"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "drawing_version",
+      "gt": "00.04",
+      "ai": "00"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "unit_system",
+      "gt": "mm",
+      "ai": "metric"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "notes",
+      "gt": "No grit blasting needed; Specification for Manufacturer: 9042704; *M36x4 Thread according to DIN 13-1 / DIN 336 - M36 6G before coating, M36 6H after coating; **Theoretical length of full thread- NOT to be measured.",
+      "ai": "M36x4 Thread according to DIN 13-1/ DIN 336 - M36 6G before coating. M36 6H after coating. Theoretical length of full thread - NOT to be measured. No gritblasting needed. Machined to outer diameter."
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 10",
+      "gt": "10",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 15",
+      "gt": "15",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 27",
+      "gt": "27",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "dimension 450",
+      "gt": "450 0.5/-0.5 mm",
+      "ai": "450 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 0.75",
+      "gt": "0.75",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 5",
+      "gt": "5",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 64",
+      "gt": "64",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 34",
+      "gt": "34",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 6",
+      "gt": "6",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 410",
+      "ai": "410 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 939.03",
+      "ai": "939.03 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 62.6",
+      "ai": "62.6 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert-2.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 36",
+      "ai": "36 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "drawing_no",
+      "gt": "8033995-00",
+      "ai": "RJ-M36 Insert"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "part_name",
+      "gt": "RJ-M36 Insert",
+      "ai": "Insert"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "drawing_version",
+      "gt": "00.03",
+      "ai": "00"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "unit_system",
+      "gt": "mm",
+      "ai": "metric"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": false,
+      "outcome": "wrong",
+      "key": "notes",
+      "gt": "No grit blasting needed; Specification for Manufacturer: 9042704; *M36x4 Thread according to DIN 13-1 / DIN 336 - M36 6G before coating, M36 6H after coating; **Theoretical length of full thread- NOT to be measured.",
+      "ai": "M36x4 Thread according to DIN 13-1/ DIN 336 - M36 6G before coating. M36 6H after coating. Theoretical length of full thread - NOT to be measured. No grit blasting needed. Machined to outer diameter."
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 15",
+      "gt": "15",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 27",
+      "gt": "27",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "wrong",
+      "key": "dimension 450",
+      "gt": "450 0.5/-0.5 mm",
+      "ai": "450 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 5",
+      "gt": "5",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 10",
+      "gt": "10",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 64",
+      "gt": "64",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 34",
+      "gt": "34",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "presence": "present",
+      "isKey": true,
+      "outcome": "miss",
+      "key": "dimension 6",
+      "gt": "6",
+      "ai": null
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 410",
+      "ai": "410 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 939.03",
+      "ai": "939.03 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 62.6",
+      "ai": "62.6 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 0.25",
+      "ai": "0.25 / mm"
+    },
+    {
+      "drawing": "RJ-M36 Insert",
+      "file": "RJ-M36-Insert.csv",
+      "outcome": "extra_dimension",
+      "key": "dimension 36",
+      "ai": "36 / mm"
+    }
+  ]
+}

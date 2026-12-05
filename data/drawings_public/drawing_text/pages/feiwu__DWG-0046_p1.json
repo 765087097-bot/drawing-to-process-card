@@ -1,0 +1,1007 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0046_p1",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  1754,
+  1241
+ ],
+ "字段候选": {
+  "材料标准": "GB/T3098",
+  "表面处理": "喷砂",
+  "热处理": "调质",
+  "比例": "1:2"
+ },
+ "行数": 28,
+ "blocks": [
+  {
+   "text": "10.15.02668",
+   "bbox": [
+    175.9,
+    40.5,
+    309.4,
+    74.0
+   ],
+   "conf": 0.9997,
+   "src": "ocr"
+  },
+  {
+   "text": "Other",
+   "bbox": [
+    1608.1,
+    82.0,
+    1625.8,
+    92.5
+   ],
+   "conf": 0.9024,
+   "src": "ocr"
+  },
+  {
+   "text": "其余",
+   "bbox": [
+    1606.4,
+    89.9,
+    1638.2,
+    113.7
+   ],
+   "conf": 0.9993,
+   "src": "ocr"
+  },
+  {
+   "text": "Φ0.3",
+   "bbox": [
+    701.1,
+    159.5,
+    738.2,
+    183.3
+   ],
+   "conf": 0.8621,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    740.0,
+    165.7,
+    750.6,
+    178.0
+   ],
+   "conf": 0.9987,
+   "src": "ocr"
+  },
+  {
+   "text": "@1",
+   "bbox": [
+    706.4,
+    190.4,
+    725.8,
+    209.8
+   ],
+   "conf": 0.731,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    740.0,
+    193.0,
+    750.6,
+    206.2
+   ],
+   "conf": 0.9911,
+   "src": "ocr"
+  },
+  {
+   "text": "R0.5",
+   "bbox": [
+    1114.8,
+    264.4,
+    1135.1,
+    277.6
+   ],
+   "conf": 0.7606,
+   "src": "ocr"
+  },
+  {
+   "text": "056-0.05",
+   "bbox": [
+    1235.9,
+    306.7,
+    1258.0,
+    365.8
+   ],
+   "conf": 0.971,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    62.8,
+    309.4,
+    73.4,
+    323.5
+   ],
+   "conf": 0.9983,
+   "src": "ocr"
+  },
+  {
+   "text": "80",
+   "bbox": [
+    1241.2,
+    419.5,
+    1257.2,
+    437.2
+   ],
+   "conf": 0.9991,
+   "src": "ocr"
+  },
+  {
+   "text": "490±1.25",
+   "bbox": [
+    724.1,
+    468.0,
+    778.0,
+    490.1
+   ],
+   "conf": 0.9877,
+   "src": "ocr"
+  },
+  {
+   "text": "FINEWORK",
+   "bbox": [
+    1431.3,
+    529.7,
+    1587.8,
+    553.5
+   ],
+   "conf": 0.9984,
+   "src": "ocr"
+  },
+  {
+   "text": "H",
+   "bbox": [
+    361.6,
+    582.6,
+    381.0,
+    604.6
+   ],
+   "conf": 0.9955,
+   "src": "ocr"
+  },
+  {
+   "text": "2023.11.23",
+   "bbox": [
+    1411.0,
+    596.7,
+    1609.0,
+    623.1
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "3:1",
+   "bbox": [
+    359.8,
+    599.3,
+    383.7,
+    624.0
+   ],
+   "conf": 0.928,
+   "src": "ocr"
+  },
+  {
+   "text": "技术要求",
+   "bbox": [
+    978.7,
+    612.6,
+    1049.4,
+    644.3
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "Technical Requirements",
+   "bbox": [
+    600.3,
+    626.7,
+    747.9,
+    652.2
+   ],
+   "conf": 0.9962,
+   "src": "ocr"
+  },
+  {
+   "text": "1、调质硬度按10级，参照IS0898-2（GB/T3098.2）；",
+   "bbox": [
+    960.1,
+    650.5,
+    1258.0,
+    675.1
+   ],
+   "conf": 0.9663,
+   "src": "ocr"
+  },
+  {
+   "text": "3098.2);",
+   "bbox": [
+    820.4,
+    653.1,
+    857.6,
+    672.5
+   ],
+   "conf": 0.9192,
+   "src": "ocr"
+  },
+  {
+   "text": "1. Temper harness is 10 level, refer o",
+   "bbox": [
+    587.9,
+    654.0,
+    755.0,
+    671.6
+   ],
+   "conf": 0.8941,
+   "src": "ocr"
+  },
+  {
+   "text": "外来文件",
+   "bbox": [
+    1440.2,
+    665.5,
+    1579.8,
+    698.1
+   ],
+   "conf": 0.9995,
+   "src": "ocr"
+  },
+  {
+   "text": "andouterfacedrtingrding",
+   "bbox": [
+    620.6,
+    671.6,
+    823.1,
+    692.8
+   ],
+   "conf": 0.7233,
+   "src": "ocr"
+  },
+  {
+   "text": "2、内外表面达克罗处理，按照GB/T18684规定执行",
+   "bbox": [
+    961.0,
+    679.6,
+    1234.2,
+    702.5
+   ],
+   "conf": 0.9979,
+   "src": "ocr"
+  },
+  {
+   "text": "a)coating thickness >10μm;",
+   "bbox": [
+    587.9,
+    691.9,
+    714.3,
+    712.2
+   ],
+   "conf": 0.914,
+   "src": "ocr"
+  },
+  {
+   "text": "a)涂层厚度≥10αm；",
+   "bbox": [
+    961.9,
+    707.8,
+    1075.9,
+    731.6
+   ],
+   "conf": 0.8962,
+   "src": "ocr"
+  },
+  {
+   "text": "b)salt spray est1000h,surface vithut red rust;",
+   "bbox": [
+    587.0,
+    712.2,
+    812.5,
+    732.4
+   ],
+   "conf": 0.8987,
+   "src": "ocr"
+  },
+  {
+   "text": "3. According o GB/T229 standard, finished product shock absorption function",
+   "bbox": [
+    587.0,
+    732.4,
+    929.2,
+    750.1
+   ],
+   "conf": 0.9667,
+   "src": "ocr"
+  },
+  {
+   "text": "b)盐雾试验≥1000h，表面无红锈；",
+   "bbox": [
+    960.1,
+    734.2,
+    1143.1,
+    759.8
+   ],
+   "conf": 0.9692,
+   "src": "ocr"
+  },
+  {
+   "text": "test:-40℃:A/KV>27J",
+   "bbox": [
+    588.8,
+    753.6,
+    683.4,
+    768.6
+   ],
+   "conf": 0.9068,
+   "src": "ocr"
+  },
+  {
+   "text": "3、按照(",
+   "bbox": [
+    959.2,
+    762.4,
+    1012.3,
+    788.0
+   ],
+   "conf": 0.9835,
+   "src": "ocr"
+  },
+  {
+   "text": "-40c:A/KV>27J;",
+   "bbox": [
+    1182.9,
+    764.2,
+    1304.0,
+    787.1
+   ],
+   "conf": 0.9394,
+   "src": "ocr"
+  },
+  {
+   "text": "4.The folerances of linear and angle size without marking refer om level in IS0",
+   "bbox": [
+    586.1,
+    770.3,
+    937.1,
+    790.6
+   ],
+   "conf": 0.9352,
+   "src": "ocr"
+  },
+  {
+   "text": "4、未注公差的线性和角度尺寸的公差按照IS02768-1中m级执行，形状和位置公差按",
+   "bbox": [
+    961.9,
+    786.2,
+    1402.1,
+    809.1
+   ],
+   "conf": 0.9898,
+   "src": "ocr"
+  },
+  {
+   "text": "shape and position refer fo H level in IS0 2768-2;",
+   "bbox": [
+    638.3,
+    790.6,
+    854.9,
+    809.1
+   ],
+   "conf": 0.9252,
+   "src": "ocr"
+  },
+  {
+   "text": "7(间距】",
+   "bbox": [
+    366.9,
+    796.8,
+    411.1,
+    819.7
+   ],
+   "conf": 0.7162,
+   "src": "ocr"
+  },
+  {
+   "text": "5. Effetive protection packaging for product appearance.",
+   "bbox": [
+    585.3,
+    809.1,
+    839.0,
+    830.3
+   ],
+   "conf": 0.9407,
+   "src": "ocr"
+  },
+  {
+   "text": "照IS0 2768-2中H级执行；",
+   "bbox": [
+    962.8,
+    810.9,
+    1104.2,
+    832.0
+   ],
+   "conf": 0.9602,
+   "src": "ocr"
+  },
+  {
+   "text": "This drawing is property of",
+   "bbox": [
+    1417.2,
+    819.7,
+    1567.5,
+    843.5
+   ],
+   "conf": 0.9758,
+   "src": "ocr"
+  },
+  {
+   "text": "5、对产品外观进行有效的防护包装。",
+   "bbox": [
+    960.1,
+    832.0,
+    1145.8,
+    855.0
+   ],
+   "conf": 0.9977,
+   "src": "ocr"
+  },
+  {
+   "text": "Science&Technology Co.Ltd",
+   "bbox": [
+    1465.8,
+    840.0,
+    1626.7,
+    862.9
+   ],
+   "conf": 0.967,
+   "src": "ocr"
+  },
+  {
+   "text": "It is not allowed to copy it or fo give it",
+   "bbox": [
+    1416.3,
+    860.2,
+    1628.5,
+    883.2
+   ],
+   "conf": 0.9344,
+   "src": "ocr"
+  },
+  {
+   "text": "to others without the permission of the owner.",
+   "bbox": [
+    1417.2,
+    880.5,
+    1671.8,
+    902.5
+   ],
+   "conf": 0.9768,
+   "src": "ocr"
+  },
+  {
+   "text": "All rights reserved.",
+   "bbox": [
+    1418.1,
+    901.7,
+    1525.0,
+    922.8
+   ],
+   "conf": 0.995,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    61.0,
+    914.9,
+    74.3,
+    934.3
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    1722.2,
+    917.5,
+    1731.9,
+    931.6
+   ],
+   "conf": 0.9979,
+   "src": "ocr"
+  },
+  {
+   "text": "Thread wrapping reatment:",
+   "bbox": [
+    221.0,
+    929.9,
+    344.8,
+    950.1
+   ],
+   "conf": 0.9357,
+   "src": "ocr"
+  },
+  {
+   "text": "图纸版权归属于金风科技股份有限公司",
+   "bbox": [
+    1418.9,
+    934.3,
+    1661.2,
+    957.2
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "1. The our suface sand blsting Sa25affer complefionof sanlasfing sufaceoughess Ramax 15 and Rain",
+   "bbox": [
+    223.7,
+    949.3,
+    736.4,
+    969.5
+   ],
+   "conf": 0.8441,
+   "src": "ocr"
+  },
+  {
+   "text": "未经所有者同意，任何人不得复制或传播",
+   "bbox": [
+    1418.9,
+    961.6,
+    1679.7,
+    988.0
+   ],
+   "conf": 0.9995,
+   "src": "ocr"
+  },
+  {
+   "text": "6.3.and storeindyvirnntmstbused wihin 2hours ffe sanblasin:",
+   "bbox": [
+    220.1,
+    967.8,
+    604.7,
+    988.9
+   ],
+   "conf": 0.7894,
+   "src": "ocr"
+  },
+  {
+   "text": "2.Theblsehalerap ih y adh ahallbe adalveern gre adhhs",
+   "bbox": [
+    220.1,
+    988.0,
+    745.3,
+    1008.3
+   ],
+   "conf": 0.7275,
+   "src": "ocr"
+  },
+  {
+   "text": "and the whole surface shall be wrapped vith 2 layers of silk thread; No metal exposure",
+   "bbox": [
+    219.2,
+    1006.5,
+    605.6,
+    1027.7
+   ],
+   "conf": 0.9294,
+   "src": "ocr"
+  },
+  {
+   "text": "10.15.02668",
+   "bbox": [
+    1490.5,
+    1008.3,
+    1639.1,
+    1038.3
+   ],
+   "conf": 0.999,
+   "src": "ocr"
+  },
+  {
+   "text": "叶片预埋螺套",
+   "bbox": [
+    1265.1,
+    1014.5,
+    1422.5,
+    1053.3
+   ],
+   "conf": 0.9997,
+   "src": "ocr"
+  },
+  {
+   "text": "3.Use2texrdisdafwiinhufaceirglariyaffininghalxd",
+   "bbox": [
+    220.1,
+    1026.8,
+    710.8,
+    1047.1
+   ],
+   "conf": 0.7879,
+   "src": "ocr"
+  },
+  {
+   "text": "螺栓套缠纱处理：",
+   "bbox": [
+    221.0,
+    1047.1,
+    311.2,
+    1068.2
+   ],
+   "conf": 0.9977,
+   "src": "ocr"
+  },
+  {
+   "text": "阶段标记Phase mark重量weight比例 Scale",
+   "bbox": [
+    1483.5,
+    1058.6,
+    1713.3,
+    1084.1
+   ],
+   "conf": 0.8956,
+   "src": "ocr"
+  },
+  {
+   "text": "标iar数变更文件号osfraion签字S日期Oate",
+   "bbox": [
+    978.7,
+    1063.8,
+    1223.6,
+    1086.8
+   ],
+   "conf": 0.6793,
+   "src": "ocr"
+  },
+  {
+   "text": "Blade embedded bolt sleeve",
+   "bbox": [
+    1239.5,
+    1072.7,
+    1457.8,
+    1100.9
+   ],
+   "conf": 0.9943,
+   "src": "ocr"
+  },
+  {
+   "text": "1、外表面喷砂Sa2.5,喷砂完成后表面粗糙度上限值Ra12.5，下限值Ra6.3，并在干燥环境下保存，喷",
+   "bbox": [
+    220.1,
+    1074.4,
+    745.3,
+    1097.3
+   ],
+   "conf": 0.9812,
+   "src": "ocr"
+  },
+  {
+   "text": "设计",
+   "bbox": [
+    980.4,
+    1085.0,
+    1009.6,
+    1105.3
+   ],
+   "conf": 0.9997,
+   "src": "ocr"
+  },
+  {
+   "text": "Design",
+   "bbox": [
+    1014.9,
+    1085.9,
+    1050.3,
+    1107.0
+   ],
+   "conf": 0.9945,
+   "src": "ocr"
+  },
+  {
+   "text": "修积结",
+   "bbox": [
+    1071.5,
+    1085.9,
+    1127.2,
+    1107.0
+   ],
+   "conf": 0.7791,
+   "src": "ocr"
+  },
+  {
+   "text": "2023-09-11",
+   "bbox": [
+    1151.9,
+    1087.6,
+    1201.5,
+    1103.5
+   ],
+   "conf": 0.9746,
+   "src": "ocr"
+  },
+  {
+   "text": "1:2",
+   "bbox": [
+    1673.5,
+    1087.6,
+    1698.3,
+    1110.6
+   ],
+   "conf": 0.8267,
+   "src": "ocr"
+  },
+  {
+   "text": "砂后24小时之内必须完成使用；",
+   "bbox": [
+    221.9,
+    1103.5,
+    389.9,
+    1126.4
+   ],
+   "conf": 0.9954,
+   "src": "ocr"
+  },
+  {
+   "text": "校对",
+   "bbox": [
+    980.4,
+    1104.4,
+    1009.6,
+    1126.4
+   ],
+   "conf": 0.9919,
+   "src": "ocr"
+  },
+  {
+   "text": "Check",
+   "bbox": [
+    1017.6,
+    1107.9,
+    1045.0,
+    1125.5
+   ],
+   "conf": 0.9891,
+   "src": "ocr"
+  },
+  {
+   "text": "2023-09-11",
+   "bbox": [
+    1152.8,
+    1107.9,
+    1198.8,
+    1122.9
+   ],
+   "conf": 0.991,
+   "src": "ocr"
+  },
+  {
+   "text": "共页 Of",
+   "bbox": [
+    1596.6,
+    1117.6,
+    1682.4,
+    1144.9
+   ],
+   "conf": 0.8091,
+   "src": "ocr"
+  },
+  {
+   "text": "第",
+   "bbox": [
+    1477.3,
+    1120.2,
+    1495.0,
+    1141.4
+   ],
+   "conf": 1.0,
+   "src": "ocr"
+  },
+  {
+   "text": "页Sheet",
+   "bbox": [
+    1511.8,
+    1120.2,
+    1567.5,
+    1142.3
+   ],
+   "conf": 0.9768,
+   "src": "ocr"
+  },
+  {
+   "text": "审核",
+   "bbox": [
+    982.2,
+    1125.5,
+    1009.6,
+    1146.7
+   ],
+   "conf": 0.9999,
+   "src": "ocr"
+  },
+  {
+   "text": "Review",
+   "bbox": [
+    1015.8,
+    1127.3,
+    1051.2,
+    1146.7
+   ],
+   "conf": 0.998,
+   "src": "ocr"
+  },
+  {
+   "text": "2023911",
+   "bbox": [
+    1152.8,
+    1129.9,
+    1203.2,
+    1145.8
+   ],
+   "conf": 0.9995,
+   "src": "ocr"
+  },
+  {
+   "text": "2、螺栓套缠纱处理，将纱线缠满环槽，之后凸台及整个表面增加缠绕2层丝线；不得出现金属外露；",
+   "bbox": [
+    219.2,
+    1130.8,
+    745.3,
+    1153.7
+   ],
+   "conf": 0.9963,
+   "src": "ocr"
+  },
+  {
+   "text": "工艺",
+   "bbox": [
+    981.3,
+    1146.7,
+    1010.5,
+    1167.0
+   ],
+   "conf": 0.9897,
+   "src": "ocr"
+  },
+  {
+   "text": "Process",
+   "bbox": [
+    1015.8,
+    1148.5,
+    1056.5,
+    1167.8
+   ],
+   "conf": 0.995,
+   "src": "ocr"
+  },
+  {
+   "text": "2023-09-11",
+   "bbox": [
+    1154.6,
+    1149.3,
+    1202.3,
+    1165.2
+   ],
+   "conf": 0.955,
+   "src": "ocr"
+  },
+  {
+   "text": "2x普通无捻纱线缠纱，缠纱后表面不平直度不超过2mm。",
+   "bbox": [
+    296.2,
+    1159.0,
+    597.6,
+    1183.7
+   ],
+   "conf": 0.9708,
+   "src": "ocr"
+  },
+  {
+   "text": "3、使用",
+   "bbox": [
+    219.2,
+    1159.9,
+    267.9,
+    1182.8
+   ],
+   "conf": 0.9905,
+   "src": "ocr"
+  },
+  {
+   "text": "标准化Standard",
+   "bbox": [
+    979.6,
+    1165.2,
+    1062.7,
+    1189.0
+   ],
+   "conf": 0.982,
+   "src": "ocr"
+  },
+  {
+   "text": "DIN EN ",
+   "bbox": [
+    1240.4,
+    1173.1,
+    1303.1,
+    1202.2
+   ],
+   "conf": 0.9841,
+   "src": "ocr"
+  },
+  {
+   "text": "Goldwind",
+   "bbox": [
+    1472.9,
+    1179.3,
+    1550.7,
+    1200.5
+   ],
+   "conf": 0.9304,
+   "src": "ocr"
+  },
+  {
+   "text": "批准Approve",
+   "bbox": [
+    978.7,
+    1185.5,
+    1059.1,
+    1210.2
+   ],
+   "conf": 0.9927,
+   "src": "ocr"
+  },
+  {
+   "text": "2",
+   "bbox": [
+    1302.2,
+    1211.9,
+    1312.0,
+    1226.0
+   ],
+   "conf": 0.9984,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "10.15.02668",
+  "其余 Other",
+  "Φ0.3 A",
+  "@1 B",
+  "R0.5",
+  "A 056-0.05",
+  "80",
+  "490±1.25",
+  "FINEWORK",
+  "H",
+  "3:1 2023.11.23",
+  "技术要求",
+  "Technical Requirements",
+  "1. Temper harness is 10 level, refer o a)coating thickness >10μm; andouterfacedrtingrding 3098.2); 1、调质硬度按10级，参照IS0898-2（GB/T3098.2）； 2、内外表面达克罗处理，按照GB/T18684规定执行 外来文件",
+  "b)salt spray est1000h,surface vithut red rust; a)涂层厚度≥10αm；",
+  "3. According o GB/T229 standard, finished product shock absorption function b)盐雾试验≥1000h，表面无红锈；",
+  "4.The folerances of linear and angle size without marking refer om level in IS0 test:-40℃:A/KV>27J 3、按照( -40c:A/KV>27J;",
+  "7(间距】 5. Effetive protection packaging for product appearance. shape and position refer fo H level in IS0 2768-2; 5、对产品外观进行有效的防护包装。 4、未注公差的线性和角度尺寸的公差按照IS02768-1中m级执行，形状和位置公差按 照IS0 2768-2中H级执行； This drawing is property of Science&Technology Co.Ltd",
+  "It is not allowed to copy it or fo give it",
+  "to others without the permission of the owner.",
+  "B Thread wrapping reatment: All rights reserved. 图纸版权归属于金风科技股份有限公司 B",
+  "6.3.and storeindyvirnntmstbused wihin 2hours ffe sanblasin: 1. The our suface sand blsting Sa25affer complefionof sanlasfing sufaceoughess Ramax 15 and Rain 未经所有者同意，任何人不得复制或传播",
+  "2.Theblsehalerap ih y adh ahallbe adalveern gre adhhs",
+  "and the whole surface shall be wrapped vith 2 layers of silk thread; No metal exposure 3.Use2texrdisdafwiinhufaceirglariyaffininghalxd 叶片预埋螺套 10.15.02668",
+  "1、外表面喷砂Sa2.5,喷砂完成后表面粗糙度上限值Ra12.5，下限值Ra6.3，并在干燥环境下保存，喷 螺栓套缠纱处理： 标iar数变更文件号osfraion签字S日期Oate 设计 Design 修积结 2023-09-11 Blade embedded bolt sleeve 阶段标记Phase mark重量weight比例 Scale 1:2",
+  "2、螺栓套缠纱处理，将纱线缠满环槽，之后凸台及整个表面增加缠绕2层丝线；不得出现金属外露； 砂后24小时之内必须完成使用； 校对 审核 Review Check 2023-09-11 2023911 第 页Sheet 共页 Of",
+  "3、使用 2x普通无捻纱线缠纱，缠纱后表面不平直度不超过2mm。 批准Approve 标准化Standard 工艺 Process 2023-09-11 DIN EN  Goldwind",
+  "2"
+ ]
+}

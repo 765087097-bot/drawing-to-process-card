@@ -1,0 +1,41 @@
+【feiwu / DWG-0010_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] e D
+[材料标准] GB/T18684
+[表面处理] 钝化
+[图幅] A1
+[通用公差] GB/T1804-m
+----------------------------------------
+2 3 4
+B 全部 6.3
+未注倒角1×45°
+A A A
+D E
+密封堵头尺寸规格表
+B Sealing gland Dimensions no. table B
+零件序号 重量(KG)
+Part no. A B C D E F Weight
+001 037:0? 11.5 30° Φ26±0.1 1.5 0.079
+002 04 2:03 11.5 Φ315±0.1 1.5 0.104
+技术要求：
+1.表面不得有毛刺、碰伤等缺陷；
+按照GB/T18684-2002执行
+α）涂层厚度≥10um，(涂锌片层并经铬酸盐钝化／（flZnyc))
+b）盐雾试验≥1000h，表面无红锈；
+3 未注形位公差应符合GB/T1184-H的要求。
+Instruction:
+1. There must be no defects such as burrs or bumps on the surface;
+2. Dacromet surface,according to GB/T18684-2002
+D b) sall spray Fest≥R, surface withoul red rust; α) coating thickness (zinc coating layer and the chromate D
+3. Non dimensional tolerances shall be in accordance with GB/T1804-m,
+and non geometric tolerances shall be in accordance with GB/T1184-H.
+E A1 更新堵头形式 E
+版次 说明 绘图 校对 审核 工艺 标准化 批准 日期
+Rev Description Dra' D Chk'D App'D Tec' D Stan'D Auth'D Date
+濮阳天顺风电叶片有限公司
+天顺风能
+TITANWIND
+图纸名称 密封堵头 Pro ject Name 项目名称 运达80.5根部预埋件 F
+Drawing Kaine Sealing gland 图号
+Drawing No.
+材料 Material 重量Weight 阶段Phase 比例 Scalel 1: 1 页码Page 1/1
+1 2 3 4 A4

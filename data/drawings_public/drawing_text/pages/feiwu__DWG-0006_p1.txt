@@ -1,0 +1,54 @@
+【feiwu / DWG-0006_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 化学成分等性能指标应符合GB/T3077-2015规定：
+[材料标准] GB/T3098
+[螺纹] M36×364
+[表面处理] chromafe
+[比例] 1:2
+[图幅] A2
+[通用公差] GB/T1804m
+----------------------------------------
+6 8
+技术要求：
+1.机械性能应符合GB/T3098.2-2015要求，性能等级10级；
+2.材料化学成分等性能指标应符合GB/T3077-2015规定：
+不涂达充罗Nodacromel 3. 冲击吸收功Akv>27J;
+N 4表面缺陷应符合GB/TS779.3的要求； B
+B 5.最终热处理后加工螺纹，达克罗涂前螺纹公差6G，
+涂后螺纹实际轮廊上任何点均不超越H规定的最大实体牙型，保证螺栓顺利旋入螺套。
+6.螺套内表面和图示左侧端面涂达克罗，
+a) (涂锌片层并经铬酸盐镜化/
+b）盐雾试验≥1000h，表面无红锈；
+4.5 4.5 4x45° 7.屈服强度≥750MPa，根展应变≥12%； 8.预理螺套出厂前进行100%磁粉检测， 41级的要求；
+9. 未注形
+0 Instruction:
+1.5x45° 1. The mechanicol properties should meet the requirements of GB/T3098.2-2015, and the performance
+level is 10;
+2. The chemical composirion and performance indicafors of the materils shall comply with the
+1x45° provisions of
+3. According ho GB/T229-2007 shendard for finished protuct - 40 t cryogenic cherpy v-nofch test,
+shock absorption function Akv acuity 27 j:
+D A 4. The surface should conform ho the requirements of GB/T5779.3;
+5. After the final het reatment, the thread is machined. The hread tolerance of Dacromet before
+conting is 6G, which should meet the requirements of GB/T197-2003,
+At any point on the besmear affer the thread on the acfual confour are nof beyond the moximum
+material provided by the H tooth fype, guranfee the smooth screwing bushing,
+6.Docromet surface, according to GB/T186842002
+Inner surface and screw shown leff end surface ducromef couting according o GB/T186842002.
+] coating thickness acuity≥10m, (zint coaing layer ond the chromafe pasivation/(fnycl) E
+bl soll spray surface without red rust;
+7. Yield strength 750 MPa, or limit strin of 12% or more;
+预埋螺查尺寸规格表 8.mbedemgnei prispetionfredliveycre0% spetionhllmly wh
+Bushing DUmensions no. fable I level requirements;
+F Dinensions no. 规格序号 003 001 362.5 364 A 65 065 B M36 M36 C Threed pitch 爆页 4 120 120 D 04.2-0.05 0142-0.05 E 38 38 F 054 Φ54 G 63 Φ63 H 18.5 20 24 24 14 14 K 40 40 7X40 (=280) 7X40 (=280) M 14 14 N 9±0.2 9±0.2 0 3X45° 3X45° P 重量(KG) Weight 4.85 4.82 9. Non dimensiondl folerances shall be in accordance with GB/T1804m, and non geomeric olerances shall be in accordance with GB/T184-H.
+006 362.5 9 M36 2 110.5 0420.0 8E0 054 063 20.5 18 12 36 8X36(=288) 12 9±0.2 3X45° 4.76
+007 008 010 362.5 322.5 364 63 55 Φ65 M36 M30 M36 3.5 4 4 110.5 110.5 80 042-0.05 037-0.5 942-0.05 8E 32 38 054 D46 Φ54 9 55 Φ63 20.5 18.5 20 24 18 16 12 12 14 36 36 40 8X36 (=288) 7X36 (=252) 7X40 (=280) 12 12 14 9±0.2 9±0.2 9±0.2 3X45° 3X45° 3X45° 4.72 4.75 3.36 注：选用规格标记方法为：预埋爆套 含义为：预理螺套， 第001中尺寸规格。 M36×364-001;
+G 变特文 更新爆套尺寸规格
+本文件所含信息均为保密信息，仅供特殊用途使用。在没有得到中材科技风电叶片股份有限公司指定授权人的签字不允许透漏给第三方。 Rev Description 说明 Dra'DChk'DApp'DTec'DStan'DAuth’D]Date 绘图校对审核工艺标准化批准 日期
+InforaLion ContainedInThisDocentShalleKptConfidentialsedOnlyForTheIntendedPurposend
+NotBe Disclosed ToThirdPartis Withot Expressritten Athorizatin OfSinoa WindPower Blade Co.,l.d.
+中材叶片 中材科技风电叶片股份有限公司
+Sinoma Wind Power Blade Co.，Ltd.
+H 图纸名称 中国材 预埋螺套 Project Name 项目名称 中材叶片通用件图纸 H
+Draxing Kae Bushing Drawing No. 图号
+材料Waterial Meight 阶段Phase 比例Scale 1:2 页码Page 1/1
+2 3 5 6 7 8 A2

@@ -1,0 +1,299 @@
+{
+  "name": "版式变体 FLG-103",
+  "file": "AI原生人才计划\\法兰盘版式变体-30张\\images\\FLG-103_v3.png",
+  "imageSize": {
+    "width": 1754,
+    "height": 1240
+  },
+  "model": "doubao-seed-2-1-lite-260915",
+  "latencyMs": 14198,
+  "usage": {
+    "completion_tokens": 1661,
+    "prompt_tokens": 3148,
+    "total_tokens": 4809,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "counts": {
+    "fields": 11,
+    "fieldsWithValue": 11,
+    "dimensions": 0,
+    "bboxCount": 11
+  },
+  "oversize": [],
+  "slivers": [],
+  "drawerChecks": [
+    {
+      "key": "drawing_no",
+      "scale": 2.439,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        76
+      ],
+      "fits": true
+    },
+    {
+      "key": "part_name",
+      "scale": 1.554,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        48
+      ],
+      "fits": true
+    },
+    {
+      "key": "drawing_version",
+      "scale": 2.83,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        88
+      ],
+      "fits": true
+    },
+    {
+      "key": "material",
+      "scale": 2.857,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        80
+      ],
+      "fits": true
+    },
+    {
+      "key": "heat_treatment",
+      "scale": 1.22,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        26
+      ],
+      "fits": true
+    },
+    {
+      "key": "surface_treatment",
+      "scale": 1.422,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        30
+      ],
+      "fits": true
+    },
+    {
+      "key": "surface_roughness",
+      "scale": 4,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        280,
+        100
+      ],
+      "fits": true
+    },
+    {
+      "key": "quantity",
+      "scale": 4,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        280,
+        112
+      ],
+      "fits": true
+    },
+    {
+      "key": "general_tolerance",
+      "scale": 2.439,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        51
+      ],
+      "fits": true
+    },
+    {
+      "key": "scale",
+      "scale": 3.125,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        97
+      ],
+      "fits": true
+    },
+    {
+      "key": "notes",
+      "scale": 0.743,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        138
+      ],
+      "fits": true
+    }
+  ],
+  "drawerBadFit": 0,
+  "rows": [
+    {
+      "key": "drawing_no",
+      "value": "FLG-103",
+      "conf": 0.95,
+      "bbox": [
+        307,
+        118,
+        430,
+        149
+      ]
+    },
+    {
+      "key": "part_name",
+      "value": "法兰盘",
+      "conf": 0.95,
+      "bbox": [
+        70,
+        118,
+        263,
+        149
+      ]
+    },
+    {
+      "key": "drawing_version",
+      "value": "v3",
+      "conf": 0.95,
+      "bbox": [
+        447,
+        118,
+        553,
+        149
+      ]
+    },
+    {
+      "key": "material",
+      "value": "304 不锈钢",
+      "conf": 0.95,
+      "bbox": [
+        614,
+        1110,
+        719,
+        1138
+      ]
+    },
+    {
+      "key": "heat_treatment",
+      "value": "固溶处理（材料供货态）",
+      "conf": 0.9,
+      "bbox": [
+        70,
+        828,
+        316,
+        849
+      ]
+    },
+    {
+      "key": "surface_treatment",
+      "value": "钝化处理，蓝点试验合格",
+      "conf": 0.9,
+      "bbox": [
+        70,
+        856,
+        281,
+        877
+      ]
+    },
+    {
+      "key": "surface_roughness",
+      "value": "Ra1.6",
+      "conf": 0.9,
+      "bbox": [
+        430,
+        283,
+        500,
+        308
+      ]
+    },
+    {
+      "key": "quantity",
+      "value": "800 件",
+      "conf": 0.95,
+      "bbox": [
+        1158,
+        1110,
+        1228,
+        1138
+      ]
+    },
+    {
+      "key": "general_tolerance",
+      "value": "GB/T1804-m",
+      "conf": 0.9,
+      "bbox": [
+        228,
+        934,
+        351,
+        955
+      ]
+    },
+    {
+      "key": "scale",
+      "value": "1:1",
+      "conf": 0.95,
+      "bbox": [
+        579,
+        118,
+        675,
+        149
+      ]
+    },
+    {
+      "key": "notes",
+      "value": "1. 材料 304 不锈钢，毛坯 板材；2. 固溶处理（材料供货态）；3. 钝化处理，蓝点试验合格；4. 密封面 Ra1.6，其余 Ra3.2，未注 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 7 项，首件必检。",
+      "conf": 0.9,
+      "bbox": [
+        61,
+        800,
+        465,
+        986
+      ]
+    }
+  ],
+  "raw": "{\"fields\": {\"drawing_no\": {\"value\": \"FLG-103\", \"raw\": \"图号：FLG-103\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [175, 95, 245, 120]}, \"part_name\": {\"value\": \"法兰盘\", \"raw\": \"零件名称：法兰盘\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [40, 95, 150, 120]}, \"drawing_version\": {\"value\": \"v3\", \"raw\": \"版本：v3\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [255, 95, 315, 120]}, \"material\": {\"value\": \"304 不锈钢\", \"raw\": \"材料牌号 304 不锈钢\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [350, 895, 410, 918]}, \"material_standard\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"heat_treatment\": {\"value\": \"固溶处理（材料供货态）\", \"raw\": \"固溶处理（材料供货态）\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [40, 668, 180, 685]}, \"surface_treatment\": {\"value\": \"钝化处理，蓝点试验合格\", \"raw\": \"钝化处理，蓝点试验合格\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [40, 690, 160, 707]}, \"surface_roughness\": {\"value\": \"Ra1.6\", \"raw\": \"Ra1.6\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [245, 228, 285, 248]}, \"thread\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"quantity\": {\"value\": \"800 件\", \"raw\": \"批量 800 件\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [660, 895, 700, 918]}, \"unit_system\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"general_tolerance\": {\"value\": \"GB/T1804-m\", \"raw\": \"未注公差按 GB/T1804-m\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [130, 753, 200, 770]}, \"hardness\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"weight\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"scale\": {\"value\": \"1:1\", \"raw\": \"比例：1:1\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [330, 95, 385, 120]}, \"sheet_size\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"notes\": {\"value\": \"1. 材料 304 不锈钢，毛坯 板材；2. 固溶处理（材料供货态）；3. 钝化处理，蓝点试验合格；4. 密封面 Ra1.6，其余 Ra3.2，未注 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 7 项，首件必检。\", \"raw\": \"1. 材料 304 不锈钢，毛坯 板材；2. 固溶处理（材料供货态）；3. 钝化处理，蓝点试验合格；4. 密封面 Ra1.6，其余 Ra3.2，未注 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 7 项，首件必检。\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [35, 645, 265, 795]}, \"dimensions\": [{\"nominal\": 9, \"tol_upper\": null, \"tol_lower\": null, \"unit\": \"mm\", \"raw\": \"6-φ9 均布 位置度 φ0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [415, 230, 535, 255]}, {\"nominal\": 110, \"tol_upper\": null, \"tol_lower\": null, \"unit\": \"mm\", \"raw\": \"φ110 h7\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [405, 345, 465, 370]}, {\"nominal\": 78, \"tol_upper\": 0.1, \"tol_lower\": -0.1, \"unit\": \"mm\", \"raw\": \"分布圆 φ78±0.1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [410, 400, 495, 425]}, {\"nominal\": 46, \"tol_upper\": null, \"tol_lower\": null, \"unit\": \"mm\", \"raw\": \"φ46 H7\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [250, 500, 300, 525]}, {\"nominal\": 26, \"tol_upper\": 0.1, \"tol_lower\": -0.1, \"unit\": \"mm\", \"raw\": \"26±0.1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [605, 555, 655, 580]}, {\"nominal\": 0.05, \"tol_upper\": null, \"tol_lower\": null, \"unit\": \"mm\", \"raw\": \"↗ 0.05 A\", \"confidence\": 0.85, \"page\": 1, \"bbox\": [675, 660, 730, 685]}]}}"
+}

@@ -1,0 +1,22 @@
+【feiwu / DWG-0037_p2】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] code 3049294;
+----------------------------------------
+2
+Revisions foｒ:
+(the list is indicative only)
+Rev A - New Drawing.
+RevB- 添加物料号3049294;
+: Add material code 3049294;
+A
+2023.02.20
+外来文件
+远景能源有限公司 Item no. : Description: Security Level:
+Bushing End Cap Confidential
+受控文件 Rev.: Stote: Weight(Kg): Moter iol: Projection melhod:
+发放日期：2023年02月15日 B Approved 0.12
+文控中心003 Created by / dofe: kai.yang2 03-Nov-22 Poge / of: 2/2 permission of the owner. 1moy nolbe used,copied or published without writfen The drawing and content is property of Envision Energy LTD.
+B Responsible by / date: Format:
+dapeng.wang A 4 Envision
+A 31-May-22 Approved by/ date: Scole:
+Mar k Counts DCO/ECONO DATE sun. Yellaven. 1. 5 : 1
+2

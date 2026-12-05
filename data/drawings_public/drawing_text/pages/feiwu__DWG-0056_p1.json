@@ -1,0 +1,1227 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0056_p1",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  2482,
+  1755
+ ],
+ "字段候选": {
+  "材料": "化学成分等性能指标应符合GB/T3077-2015的规定；",
+  "材料标准": "GB/T3098",
+  "螺纹": "M36X4.0",
+  "表面处理": "发黑",
+  "比例": "1:1",
+  "图幅": "A3",
+  "通用公差": "GB/T1804-m的要求"
+ },
+ "行数": 36,
+ "blocks": [
+  {
+   "text": "8",
+   "bbox": [
+    2280.6,
+    21.2,
+    2296.9,
+    41.1
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "6",
+   "bbox": [
+    1717.6,
+    22.4,
+    1733.9,
+    39.9
+   ],
+   "conf": 0.9993,
+   "src": "ocr"
+  },
+  {
+   "text": "5",
+   "bbox": [
+    1437.4,
+    23.7,
+    1448.7,
+    38.6
+   ],
+   "conf": 0.9987,
+   "src": "ocr"
+  },
+  {
+   "text": "6.3",
+   "bbox": [
+    2335.6,
+    62.3,
+    2376.9,
+    91.0
+   ],
+   "conf": 0.9991,
+   "src": "ocr"
+  },
+  {
+   "text": "其余",
+   "bbox": [
+    2280.6,
+    67.3,
+    2323.1,
+    104.7
+   ],
+   "conf": 0.9997,
+   "src": "ocr"
+  },
+  {
+   "text": "Else",
+   "bbox": [
+    2280.6,
+    99.7,
+    2321.9,
+    129.6
+   ],
+   "conf": 0.9907,
+   "src": "ocr"
+  },
+  {
+   "text": "730 ±1",
+   "bbox": [
+    1159.7,
+    145.8,
+    1224.7,
+    177.0
+   ],
+   "conf": 0.9419,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    153.9,
+    189.5,
+    167.6,
+    208.2
+   ],
+   "conf": 0.9983,
+   "src": "ocr"
+  },
+  {
+   "text": "②1.0",
+   "bbox": [
+    342.8,
+    194.4,
+    361.5,
+    235.6
+   ],
+   "conf": 0.8567,
+   "src": "ocr"
+  },
+  {
+   "text": "出厂编号",
+   "bbox": [
+    2184.3,
+    194.4,
+    2276.8,
+    235.6
+   ],
+   "conf": 0.9999,
+   "src": "ocr"
+  },
+  {
+   "text": "M36X4.0",
+   "bbox": [
+    1984.1,
+    224.4,
+    2010.4,
+    321.6
+   ],
+   "conf": 0.9879,
+   "src": "ocr"
+  },
+  {
+   "text": "100±2",
+   "bbox": [
+    603.0,
+    229.3,
+    663.0,
+    256.8
+   ],
+   "conf": 0.9964,
+   "src": "ocr"
+  },
+  {
+   "text": "100±2",
+   "bbox": [
+    1718.9,
+    229.3,
+    1778.9,
+    256.8
+   ],
+   "conf": 0.9942,
+   "src": "ocr"
+  },
+  {
+   "text": "Manufacturing No.",
+   "bbox": [
+    2185.5,
+    246.8,
+    2383.2,
+    286.7
+   ],
+   "conf": 0.997,
+   "src": "ocr"
+  },
+  {
+   "text": "(11.55)",
+   "bbox": [
+    2049.2,
+    311.6,
+    2080.4,
+    378.9
+   ],
+   "conf": 0.9904,
+   "src": "ocr"
+  },
+  {
+   "text": "M36X 4.0",
+   "bbox": [
+    309.0,
+    385.2,
+    335.3,
+    481.1
+   ],
+   "conf": 0.9278,
+   "src": "ocr"
+  },
+  {
+   "text": "36",
+   "bbox": [
+    1303.6,
+    427.5,
+    1326.1,
+    473.7
+   ],
+   "conf": 0.9852,
+   "src": "ocr"
+  },
+  {
+   "text": "生产厂家",
+   "bbox": [
+    2273.1,
+    433.8,
+    2361.9,
+    469.9
+   ],
+   "conf": 0.9987,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    148.9,
+    461.2,
+    168.9,
+    486.1
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    2430.7,
+    463.7,
+    2445.7,
+    484.9
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "Manufacturer",
+   "bbox": [
+    2273.1,
+    478.6,
+    2409.4,
+    516.0
+   ],
+   "conf": 0.9954,
+   "src": "ocr"
+  },
+  {
+   "text": "0.5X45°",
+   "bbox": [
+    257.7,
+    517.3,
+    342.8,
+    543.5
+   ],
+   "conf": 0.9656,
+   "src": "ocr"
+  },
+  {
+   "text": "3X45°",
+   "bbox": [
+    436.6,
+    545.9,
+    500.4,
+    573.4
+   ],
+   "conf": 0.939,
+   "src": "ocr"
+  },
+  {
+   "text": "0.3",
+   "bbox": [
+    2268.1,
+    572.1,
+    2299.4,
+    597.0
+   ],
+   "conf": 0.996,
+   "src": "ocr"
+  },
+  {
+   "text": "100",
+   "bbox": [
+    2244.3,
+    580.8,
+    2293.1,
+    612.0
+   ],
+   "conf": 0.9358,
+   "src": "ocr"
+  },
+  {
+   "text": "螺栓等级",
+   "bbox": [
+    1881.5,
+    594.6,
+    1969.1,
+    634.4
+   ],
+   "conf": 0.9991,
+   "src": "ocr"
+  },
+  {
+   "text": "Strength Level",
+   "bbox": [
+    1882.8,
+    641.9,
+    2031.6,
+    679.3
+   ],
+   "conf": 0.9981,
+   "src": "ocr"
+  },
+  {
+   "text": "技术要求：",
+   "bbox": [
+    222.7,
+    808.9,
+    302.7,
+    840.1
+   ],
+   "conf": 0.9988,
+   "src": "ocr"
+  },
+  {
+   "text": "9.拉伸强度≥1300MPα，屈服强度≥1170MPa;",
+   "bbox": [
+    766.9,
+    847.6,
+    1172.2,
+    882.5
+   ],
+   "conf": 0.9449,
+   "src": "ocr"
+  },
+  {
+   "text": "1.机械和物理性能参考GB/T3098.1-2010的要求，",
+   "bbox": [
+    225.2,
+    850.1,
+    665.5,
+    878.7
+   ],
+   "conf": 0.9899,
+   "src": "ocr"
+  },
+  {
+   "text": "2.其材料化学成分等性能指标应符合GB/T3077-2015的规定；",
+   "bbox": [
+    225.2,
+    888.7,
+    744.3,
+    917.4
+   ],
+   "conf": 0.9946,
+   "src": "ocr"
+  },
+  {
+   "text": "3.表面不得有毛刺、碰伤等缺陷，应符合GB/T5779.3的要求；",
+   "bbox": [
+    226.4,
+    929.9,
+    731.8,
+    954.8
+   ],
+   "conf": 0.9935,
+   "src": "ocr"
+  },
+  {
+   "text": "4.最终热处理后滚制加工螺纹，达克罗涂前螺纹公差6g，应符合GB/T197-2003的要求，涂后",
+   "bbox": [
+    226.4,
+    966.0,
+    988.3,
+    994.7
+   ],
+   "conf": 0.9942,
+   "src": "ocr"
+  },
+  {
+   "text": "螺纹实际轮廓上任何点均不超越h规定的最大实体牙型，保证螺栓顺利旋入螺母。",
+   "bbox": [
+    259.0,
+    1004.6,
+    858.2,
+    1033.3
+   ],
+   "conf": 0.995,
+   "src": "ocr"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    151.4,
+    1017.1,
+    167.6,
+    1035.8
+   ],
+   "conf": 0.9984,
+   "src": "ocr"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    2432.0,
+    1019.6,
+    2443.2,
+    1034.6
+   ],
+   "conf": 0.9984,
+   "src": "ocr"
+  },
+  {
+   "text": "5.表面防腐处理，达克罗或发黑。",
+   "bbox": [
+    223.9,
+    1043.3,
+    486.6,
+    1071.9
+   ],
+   "conf": 0.9951,
+   "src": "ocr"
+  },
+  {
+   "text": "6.拉伸螺栓出厂前要进行磁粉探伤，探伤比例100%，应符合JB/T4730.4I级的要求；",
+   "bbox": [
+    225.2,
+    1081.9,
+    948.3,
+    1110.6
+   ],
+   "conf": 0.9928,
+   "src": "ocr"
+  },
+  {
+   "text": "7.未注尺寸公差应符合GB/T1804-m的要求，未注形位公差应符合GB/T1184-H的要求。",
+   "bbox": [
+    225.2,
+    1119.3,
+    964.5,
+    1148.0
+   ],
+   "conf": 0.9914,
+   "src": "ocr"
+  },
+  {
+   "text": "Instruction:",
+   "bbox": [
+    222.7,
+    1159.2,
+    321.5,
+    1189.1
+   ],
+   "conf": 0.9815,
+   "src": "ocr"
+  },
+  {
+   "text": "1. The mechanical and physical properties shall reference the requirements of GB/T3098.1-2010, strength grade 13.9:",
+   "bbox": [
+    220.2,
+    1195.3,
+    1197.2,
+    1229.0
+   ],
+   "conf": 0.9814,
+   "src": "ocr"
+  },
+  {
+   "text": "tensile",
+   "bbox": [
+    247.7,
+    1235.2,
+    311.5,
+    1266.4
+   ],
+   "conf": 0.9953,
+   "src": "ocr"
+  },
+  {
+   "text": "strength≥1170MPa;",
+   "bbox": [
+    520.4,
+    1236.5,
+    681.8,
+    1266.4
+   ],
+   "conf": 0.9764,
+   "src": "ocr"
+  },
+  {
+   "text": "2. The performance indexes such as the material chemical composition shall comply with the provisions of GB/T3077-2015.",
+   "bbox": [
+    221.4,
+    1273.9,
+    1239.7,
+    1306.3
+   ],
+   "conf": 0.9929,
+   "src": "ocr"
+  },
+  {
+   "text": "辜晓绛",
+   "bbox": [
+    2264.3,
+    1282.6,
+    2341.9,
+    1317.5
+   ],
+   "conf": 0.5376,
+   "src": "ocr"
+  },
+  {
+   "text": "王向东",
+   "bbox": [
+    1905.3,
+    1285.1,
+    1977.8,
+    1321.2
+   ],
+   "conf": 0.8138,
+   "src": "ocr"
+  },
+  {
+   "text": "张颜明",
+   "bbox": [
+    2044.1,
+    1286.3,
+    2128.0,
+    1321.2
+   ],
+   "conf": 0.8467,
+   "src": "ocr"
+  },
+  {
+   "text": "2021",
+   "bbox": [
+    2324.4,
+    1286.3,
+    2381.9,
+    1320.0
+   ],
+   "conf": 0.9974,
+   "src": "ocr"
+  },
+  {
+   "text": "A.1",
+   "bbox": [
+    1414.9,
+    1290.1,
+    1453.7,
+    1320.0
+   ],
+   "conf": 0.9952,
+   "src": "ocr"
+  },
+  {
+   "text": "E",
+   "bbox": [
+    151.4,
+    1292.6,
+    166.4,
+    1312.5
+   ],
+   "conf": 0.9989,
+   "src": "ocr"
+  },
+  {
+   "text": "3. The surface can not have burrs, bruising, should conform to the requirements of GB/T5779.3;",
+   "bbox": [
+    220.2,
+    1310.0,
+    1030.8,
+    1344.9
+   ],
+   "conf": 0.9871,
+   "src": "ocr"
+  },
+  {
+   "text": "版次",
+   "bbox": [
+    1404.9,
+    1323.7,
+    1461.2,
+    1356.1
+   ],
+   "conf": 1.0,
+   "src": "ocr"
+  },
+  {
+   "text": "绘图",
+   "bbox": [
+    1914.0,
+    1323.7,
+    1980.3,
+    1356.1
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "说明",
+   "bbox": [
+    1658.8,
+    1325.0,
+    1725.1,
+    1356.1
+   ],
+   "conf": 0.9999,
+   "src": "ocr"
+  },
+  {
+   "text": "审核",
+   "bbox": [
+    2057.9,
+    1325.0,
+    2115.5,
+    1356.1
+   ],
+   "conf": 1.0,
+   "src": "ocr"
+  },
+  {
+   "text": "标准化",
+   "bbox": [
+    2199.3,
+    1325.0,
+    2263.1,
+    1356.1
+   ],
+   "conf": 0.9968,
+   "src": "ocr"
+  },
+  {
+   "text": "校对",
+   "bbox": [
+    1987.9,
+    1326.2,
+    2049.2,
+    1353.6
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "批准",
+   "bbox": [
+    2264.3,
+    1326.2,
+    2330.6,
+    1353.6
+   ],
+   "conf": 0.9997,
+   "src": "ocr"
+  },
+  {
+   "text": "日期",
+   "bbox": [
+    2355.6,
+    1326.2,
+    2409.4,
+    1354.9
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "工艺",
+   "bbox": [
+    2133.0,
+    1327.5,
+    2188.0,
+    1354.9
+   ],
+   "conf": 0.9988,
+   "src": "ocr"
+  },
+  {
+   "text": "4. The final heat treatment before rolled processing thread, dacromet coating before the thread tolerance 6g, should conform to",
+   "bbox": [
+    221.4,
+    1348.7,
+    1312.3,
+    1384.8
+   ],
+   "conf": 0.9724,
+   "src": "ocr"
+  },
+  {
+   "text": "Description",
+   "bbox": [
+    1638.8,
+    1349.9,
+    1742.7,
+    1379.8
+   ],
+   "conf": 0.9976,
+   "src": "ocr"
+  },
+  {
+   "text": "Date",
+   "bbox": [
+    2356.9,
+    1351.2,
+    2406.9,
+    1381.1
+   ],
+   "conf": 0.9985,
+   "src": "ocr"
+  },
+  {
+   "text": "Rev",
+   "bbox": [
+    1412.4,
+    1352.4,
+    1449.9,
+    1377.3
+   ],
+   "conf": 0.9905,
+   "src": "ocr"
+  },
+  {
+   "text": "Dra'D",
+   "bbox": [
+    1917.8,
+    1353.6,
+    1977.8,
+    1376.1
+   ],
+   "conf": 0.9367,
+   "src": "ocr"
+  },
+  {
+   "text": "Chk' D",
+   "bbox": [
+    1989.1,
+    1353.6,
+    2042.9,
+    1376.1
+   ],
+   "conf": 0.8596,
+   "src": "ocr"
+  },
+  {
+   "text": "App' D",
+   "bbox": [
+    2060.4,
+    1353.6,
+    2113.0,
+    1376.1
+   ],
+   "conf": 0.821,
+   "src": "ocr"
+  },
+  {
+   "text": "Tec'D",
+   "bbox": [
+    2131.7,
+    1353.6,
+    2195.5,
+    1376.1
+   ],
+   "conf": 0.9042,
+   "src": "ocr"
+  },
+  {
+   "text": "Auth' D",
+   "bbox": [
+    2271.8,
+    1353.6,
+    2335.6,
+    1376.1
+   ],
+   "conf": 0.8846,
+   "src": "ocr"
+  },
+  {
+   "text": "Stan'D",
+   "bbox": [
+    2185.5,
+    1354.9,
+    2268.1,
+    1376.1
+   ],
+   "conf": 0.9377,
+   "src": "ocr"
+  },
+  {
+   "text": "本文件所含信息均为保密信息，仅供特殊用途使用。在没有得到中材科技风电叶片股份有限公司指定授权人的签字不允许透漏给第三方。",
+   "bbox": [
+    1406.1,
+    1383.6,
+    2391.9,
+    1408.5
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "the requirements of GB/T197-2003, affer coating.At any point on the thread on the actual contour are not beyond the",
+   "bbox": [
+    250.2,
+    1392.3,
+    1246.0,
+    1421.0
+   ],
+   "conf": 0.9604,
+   "src": "ocr"
+  },
+  {
+   "text": "Information Contained In This Document Shall Be Kept Confidential, Used Only For The Intended Purpose And",
+   "bbox": [
+    1474.9,
+    1406.0,
+    2339.4,
+    1430.9
+   ],
+   "conf": 0.988,
+   "src": "ocr"
+  },
+  {
+   "text": "Not Be Disclosed To Third Parties Without Express Written Authorization Of Sinoma Wind Power Blade Co., Ltd.",
+   "bbox": [
+    1456.2,
+    1425.9,
+    2354.4,
+    1455.9
+   ],
+   "conf": 0.9773,
+   "src": "ocr"
+  },
+  {
+   "text": "maximum material provided by the h tooth type, guarantee the smooth screwing bolt nut",
+   "bbox": [
+    246.4,
+    1427.2,
+    992.0,
+    1462.1
+   ],
+   "conf": 0.9647,
+   "src": "ocr"
+  },
+  {
+   "text": "5. Surface anti-corrosion treatment, Dacromet or blackening",
+   "bbox": [
+    223.9,
+    1467.1,
+    730.6,
+    1498.2
+   ],
+   "conf": 0.9821,
+   "src": "ocr"
+  },
+  {
+   "text": "中材科技风电叶片股份有限公司",
+   "bbox": [
+    1515.0,
+    1467.1,
+    1972.8,
+    1503.2
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "I level requirements;",
+   "bbox": [
+    1193.5,
+    1504.5,
+    1377.4,
+    1536.9
+   ],
+   "conf": 0.9747,
+   "src": "ocr"
+  },
+  {
+   "text": "6. Tensile bolt before delivery to magnetic particle inspection, detection ratio 100%, should comply with",
+   "bbox": [
+    225.2,
+    1505.7,
+    1093.4,
+    1538.1
+   ],
+   "conf": 0.9773,
+   "src": "ocr"
+  },
+  {
+   "text": "Sinoma Wind Power Blade Co.，Ltd.",
+   "bbox": [
+    1528.7,
+    1510.7,
+    1955.3,
+    1539.4
+   ],
+   "conf": 0.9711,
+   "src": "ocr"
+  },
+  {
+   "text": "中国建材",
+   "bbox": [
+    1398.6,
+    1528.1,
+    1464.9,
+    1550.6
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "7. Non dimensional folerances shall be in accordance with GB/T1804-m,",
+   "bbox": [
+    222.7,
+    1541.9,
+    815.7,
+    1576.8
+   ],
+   "conf": 0.9669,
+   "src": "ocr"
+  },
+  {
+   "text": "物料号",
+   "bbox": [
+    1927.8,
+    1549.3,
+    1989.1,
+    1581.7
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "测试螺栓-1",
+   "bbox": [
+    1613.8,
+    1564.3,
+    1781.4,
+    1602.9
+   ],
+   "conf": 0.9983,
+   "src": "ocr"
+  },
+  {
+   "text": "F",
+   "bbox": [
+    151.4,
+    1569.3,
+    166.4,
+    1588.0
+   ],
+   "conf": 0.9946,
+   "src": "ocr"
+  },
+  {
+   "text": "图纸名称",
+   "bbox": [
+    1399.9,
+    1569.3,
+    1476.2,
+    1600.4
+   ],
+   "conf": 1.0,
+   "src": "ocr"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    2434.5,
+    1573.0,
+    2444.5,
+    1585.5
+   ],
+   "conf": 0.5158,
+   "src": "ocr"
+  },
+  {
+   "text": "Materials no.",
+   "bbox": [
+    1904.0,
+    1575.5,
+    2007.9,
+    1607.9
+   ],
+   "conf": 0.9977,
+   "src": "ocr"
+  },
+  {
+   "text": "and non geometric tolerances shall be in accordance with GB/T1184-H",
+   "bbox": [
+    242.7,
+    1583.0,
+    824.4,
+    1611.7
+   ],
+   "conf": 0.9755,
+   "src": "ocr"
+  },
+  {
+   "text": "图号",
+   "bbox": [
+    1934.1,
+    1610.4,
+    1975.3,
+    1641.6
+   ],
+   "conf": 1.0,
+   "src": "ocr"
+  },
+  {
+   "text": " Drawing Name",
+   "bbox": [
+    1388.6,
+    1614.2,
+    1487.4,
+    1644.1
+   ],
+   "conf": 0.9389,
+   "src": "ocr"
+  },
+  {
+   "text": "Drawing No.",
+   "bbox": [
+    1914.0,
+    1635.3,
+    2001.6,
+    1665.3
+   ],
+   "conf": 0.9684,
+   "src": "ocr"
+  },
+  {
+   "text": "重量Weight",
+   "bbox": [
+    1591.3,
+    1666.5,
+    1696.4,
+    1703.9
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "阶段Phase",
+   "bbox": [
+    1802.7,
+    1667.7,
+    1902.8,
+    1705.1
+   ],
+   "conf": 0.9334,
+   "src": "ocr"
+  },
+  {
+   "text": "比例 Scale",
+   "bbox": [
+    2004.1,
+    1667.7,
+    2102.9,
+    1703.9
+   ],
+   "conf": 0.9526,
+   "src": "ocr"
+  },
+  {
+   "text": "材料 Material",
+   "bbox": [
+    1384.9,
+    1670.2,
+    1488.7,
+    1703.9
+   ],
+   "conf": 0.941,
+   "src": "ocr"
+  },
+  {
+   "text": "1:1.5",
+   "bbox": [
+    2109.2,
+    1670.2,
+    2159.2,
+    1702.6
+   ],
+   "conf": 0.9915,
+   "src": "ocr"
+  },
+  {
+   "text": "页码Page",
+   "bbox": [
+    2176.8,
+    1671.5,
+    2260.6,
+    1702.6
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "1/1",
+   "bbox": [
+    2284.3,
+    1672.7,
+    2318.1,
+    1698.9
+   ],
+   "conf": 0.9984,
+   "src": "ocr"
+  },
+  {
+   "text": "5",
+   "bbox": [
+    1431.2,
+    1708.9,
+    1452.4,
+    1735.1
+   ],
+   "conf": 0.9947,
+   "src": "ocr"
+  },
+  {
+   "text": "6",
+   "bbox": [
+    1716.4,
+    1708.9,
+    1736.4,
+    1735.1
+   ],
+   "conf": 0.9991,
+   "src": "ocr"
+  },
+  {
+   "text": "8",
+   "bbox": [
+    2279.3,
+    1708.9,
+    2299.4,
+    1735.1
+   ],
+   "conf": 0.9976,
+   "src": "ocr"
+  },
+  {
+   "text": "2",
+   "bbox": [
+    588.0,
+    1710.1,
+    608.0,
+    1735.1
+   ],
+   "conf": 0.9982,
+   "src": "ocr"
+  },
+  {
+   "text": "3",
+   "bbox": [
+    872.0,
+    1711.4,
+    888.2,
+    1732.6
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "4",
+   "bbox": [
+    1153.4,
+    1712.6,
+    1169.7,
+    1732.6
+   ],
+   "conf": 0.9933,
+   "src": "ocr"
+  },
+  {
+   "text": "A3",
+   "bbox": [
+    2427.0,
+    1713.9,
+    2454.5,
+    1732.6
+   ],
+   "conf": 0.9974,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "5 6 8",
+  "其余 6.3",
+  "Else",
+  "730 ±1",
+  "A ②1.0 出厂编号",
+  "100±2 100±2 M36X4.0 Manufacturing No.",
+  "(11.55)",
+  "M36X 4.0",
+  "36 生产厂家",
+  "B Manufacturer B",
+  "0.5X45°",
+  "3X45°",
+  "螺栓等级 100 0.3",
+  "Strength Level",
+  "技术要求：",
+  "1.机械和物理性能参考GB/T3098.1-2010的要求， 9.拉伸强度≥1300MPα，屈服强度≥1170MPa;",
+  "2.其材料化学成分等性能指标应符合GB/T3077-2015的规定；",
+  "3.表面不得有毛刺、碰伤等缺陷，应符合GB/T5779.3的要求；",
+  "4.最终热处理后滚制加工螺纹，达克罗涂前螺纹公差6g，应符合GB/T197-2003的要求，涂后",
+  "D 螺纹实际轮廓上任何点均不超越h规定的最大实体牙型，保证螺栓顺利旋入螺母。 D",
+  "5.表面防腐处理，达克罗或发黑。",
+  "6.拉伸螺栓出厂前要进行磁粉探伤，探伤比例100%，应符合JB/T4730.4I级的要求；",
+  "7.未注尺寸公差应符合GB/T1804-m的要求，未注形位公差应符合GB/T1184-H的要求。",
+  "Instruction:",
+  "1. The mechanical and physical properties shall reference the requirements of GB/T3098.1-2010, strength grade 13.9:",
+  "tensile strength≥1170MPa;",
+  "E 3. The surface can not have burrs, bruising, should conform to the requirements of GB/T5779.3; 2. The performance indexes such as the material chemical composition shall comply with the provisions of GB/T3077-2015. 版次 A.1 说明 王向东 绘图 校对 张颜明 审核 工艺 标准化 辜晓绛 批准 2021 日期",
+  "4. The final heat treatment before rolled processing thread, dacromet coating before the thread tolerance 6g, should conform to Rev Description Dra'D Chk' D App' D Tec'D Stan'D Auth' D Date",
+  "the requirements of GB/T197-2003, affer coating.At any point on the thread on the actual contour are not beyond the 本文件所含信息均为保密信息，仅供特殊用途使用。在没有得到中材科技风电叶片股份有限公司指定授权人的签字不允许透漏给第三方。 Information Contained In This Document Shall Be Kept Confidential, Used Only For The Intended Purpose And",
+  "maximum material provided by the h tooth type, guarantee the smooth screwing bolt nut Not Be Disclosed To Third Parties Without Express Written Authorization Of Sinoma Wind Power Blade Co., Ltd.",
+  "5. Surface anti-corrosion treatment, Dacromet or blackening 中材科技风电叶片股份有限公司",
+  "F 7. Non dimensional folerances shall be in accordance with GB/T1804-m, 6. Tensile bolt before delivery to magnetic particle inspection, detection ratio 100%, should comply with and non geometric tolerances shall be in accordance with GB/T1184-H I level requirements; 中国建材 图纸名称 Sinoma Wind Power Blade Co.，Ltd. 测试螺栓-1 Materials no. 物料号 -",
+  " Drawing Name 图号",
+  "Drawing No.",
+  "材料 Material 重量Weight 阶段Phase 比例 Scale 1:1.5 页码Page 1/1",
+  "2 3 4 5 6 8 A3"
+ ]
+}

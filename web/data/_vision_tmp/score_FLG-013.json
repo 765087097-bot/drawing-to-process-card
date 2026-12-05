@@ -1,0 +1,213 @@
+{
+  "truth": "C:\\Users\\bingyu\\Documents\\trae_projects\\AI Customer Drawing Recognition and Process Card Draft Generation\\web\\data\\_vision_tmp\\truth_FLG-013.csv",
+  "summary": {
+    "口径": "v3",
+    "样本数_真值present": 20,
+    "推定字段条数": 2,
+    "严格正确率": "80.0%",
+    "严格正确率_95CI": [
+      0.5839782779742401,
+      0.9193436467288
+    ],
+    "检测率": "85.0%",
+    "精确率": "88.9%",
+    "漏识率": "15.0%",
+    "值错率": "5.0%",
+    "幻觉率": "0.0%",
+    "文档级_全对": false,
+    "多余尺寸条目": 1,
+    "仅差Φ记法": 0,
+    "正确数": 16,
+    "值错数": 1,
+    "漏识数": 3,
+    "幻觉数": 0,
+    "负样本正确数": 1,
+    "产出条数": 18
+  },
+  "rows": [
+    {
+      "field_key": "零件名称",
+      "field_label": "零件名称",
+      "truth_status": "present",
+      "truth": "法兰盘",
+      "ai": "法兰盘",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "图号",
+      "field_label": "图号",
+      "truth_status": "present",
+      "truth": "FLG-013",
+      "ai": "FLG-013",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "图纸版本",
+      "field_label": "图纸版本",
+      "truth_status": "present",
+      "truth": "v1",
+      "ai": "v1",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "材料牌号",
+      "field_label": "材料牌号",
+      "truth_status": "present",
+      "truth": "45#钢",
+      "ai": "45#钢",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "单位制式",
+      "field_label": "单位制式",
+      "truth_status": "present",
+      "truth": "metric",
+      "ai": "(缺行)",
+      "verdict": "漏识"
+    },
+    {
+      "field_key": "比例",
+      "field_label": "比例",
+      "truth_status": "present",
+      "truth": "1:1",
+      "ai": "1:1",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "图幅",
+      "field_label": "图幅",
+      "truth_status": "present",
+      "truth": "A4",
+      "ai": "(缺行)",
+      "verdict": "漏识"
+    },
+    {
+      "field_key": "通用公差标准",
+      "field_label": "通用公差标准",
+      "truth_status": "present",
+      "truth": "GB/T1804-m",
+      "ai": "GB/T1804-m",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "热处理",
+      "field_label": "热处理",
+      "truth_status": "present",
+      "truth": "调质 HB220-250",
+      "ai": "调质 HB220-250",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "表面处理",
+      "field_label": "表面处理",
+      "truth_status": "present",
+      "truth": "发黑处理，膜厚 3-5μm",
+      "ai": "发黑处理",
+      "verdict": "值错"
+    },
+    {
+      "field_key": "表面粗糙度",
+      "field_label": "表面粗糙度",
+      "truth_status": "present",
+      "truth": "Ra1.6",
+      "ai": "Ra1.6",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "数量/批量",
+      "field_label": "数量/批量",
+      "truth_status": "present",
+      "truth": "400 件",
+      "ai": "400 件",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "外径",
+      "truth_status": "present",
+      "truth": "φ110 mm",
+      "ai": "φ110 mm",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "内孔",
+      "truth_status": "present",
+      "truth": "φ46 mm",
+      "ai": "φ46 mm",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "厚度",
+      "truth_status": "present",
+      "truth": "32±0.1 mm",
+      "ai": "φ32±0.1 mm",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "螺栓孔",
+      "truth_status": "present",
+      "truth": "6-φ9 mm",
+      "ai": "(缺行)",
+      "verdict": "漏识"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "孔数",
+      "truth_status": "present",
+      "truth": "6 个",
+      "ai": "(缺行)",
+      "verdict": "漏识"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "孔位置度",
+      "truth_status": "present",
+      "truth": "φ0.2 mm",
+      "ai": "φ0.2 mm",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "分布圆直径",
+      "truth_status": "present",
+      "truth": "φ78±0.1 mm",
+      "ai": "φ78±0.1 mm",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "密封面",
+      "truth_status": "present",
+      "truth": "RF 2 mm",
+      "ai": "(缺行)",
+      "verdict": "漏识"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "端面跳动",
+      "truth_status": "present",
+      "truth": "↗0.05 mm",
+      "ai": "φ0.05 mm",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "dimension",
+      "field_label": "未注倒角",
+      "truth_status": "present",
+      "truth": "C0.5 mm",
+      "ai": "φ0.5 mm",
+      "verdict": "正确"
+    },
+    {
+      "field_key": "螺纹/连接规格",
+      "field_label": "螺纹/连接规格",
+      "truth_status": "absent",
+      "truth": "(图上无)",
+      "ai": "(空)",
+      "verdict": "absent正确"
+    }
+  ]
+}

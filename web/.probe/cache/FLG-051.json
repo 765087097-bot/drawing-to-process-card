@@ -1,0 +1,138 @@
+{
+  "drawing_no": "FLG-051",
+  "dimensions": [
+    {
+      "nominal": 150,
+      "up": null,
+      "lo": null,
+      "raw": "φ150 h6"
+    },
+    {
+      "nominal": 63,
+      "up": null,
+      "lo": null,
+      "raw": "φ63 H6"
+    },
+    {
+      "nominal": 9,
+      "up": null,
+      "lo": null,
+      "raw": "6-φ9 均布 位置度 φ0.2"
+    },
+    {
+      "nominal": 118,
+      "up": 0.1,
+      "lo": -0.1,
+      "raw": "分布圆 φ118±0.1"
+    },
+    {
+      "nominal": 26,
+      "up": 0.1,
+      "lo": -0.1,
+      "raw": "26±0.1"
+    }
+  ],
+  "rows": [
+    {
+      "label": "图号",
+      "value": "FLG-051",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "零件名称",
+      "value": "法兰盘",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "图纸版本",
+      "value": "v3",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "材料牌号",
+      "value": "304 不锈钢",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "比例",
+      "value": "1:1",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "通用公差标准",
+      "value": "GB/T1804-m",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "热处理",
+      "value": "固溶处理（材料供货态）",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "表面处理",
+      "value": "钝化处理，蓝点试验合格",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "表面粗糙度",
+      "value": "Ra1.6",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "数量/批量",
+      "value": "800",
+      "num": 800,
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1593,
+    "prompt_tokens": 3148,
+    "total_tokens": 4741,
+    "prompt_tokens_details": {
+      "cached_tokens": 1592
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

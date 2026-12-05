@@ -1,0 +1,37 @@
+【feiwu / DWG-0055_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 化学成分等性能指标应符合GB/T3077－20丨5的规定；
+[材料标准] GB/T3098
+[比例] 1 : 2
+[图幅] A4
+----------------------------------------
+2
+36.5 h12( -8.2s)
+36 h13( -0.39)
+37 h12( -8.25)
+Rαl.6 MD
+A
+Rα3.2 Rα3.2
+2xC4
+6 6
+6 3 3 6
+M
+R 4 R5 R10
+Q0.2 A 60* C1.5 70*4
+80 Q0.2 A
+11 4 
+150
+307
+技术要求：
+丨.机械和物理性能符合GB/T3098.丨-20丨0－丨0.9级的要求；
+2.材料化学成分等性能指标应符合GB/T3077－20丨5的规定；
+3.未注尺寸公差参照GB／T丨804-m执行，未注形位公差参照GB/T丨丨84-K执行； 80
+4.其他未注要求见TS-0003257 R
+远景能源有限公司 Ifem no.: Description: Security Level:
+10.9 Confidential
+技术专用 Rev.: State: Weight(Kg): Mater iol: Projection method:
+A Approved 2. 42
+Created by / date: Poge / of: The drowing ond content is property of Envision Energy LTD.
+文控中心003 xiaojie.gu 1/1 permission of the owner. Ifmoy nof be used,<opied or published withouf writfen
+3040785 Ra6.3 24 -Dec -21 bo.tao Responsible by / dote: 23-Dec-21 Formot: A4 Envision
+Material NO.Anticorrosion Mar k Counts DCO/ECO NO. DATE Approved by / date: I uming.han Scale: 1 : 2
+2

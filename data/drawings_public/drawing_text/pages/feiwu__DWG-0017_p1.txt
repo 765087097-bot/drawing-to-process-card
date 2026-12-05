@@ -1,0 +1,28 @@
+【feiwu / DWG-0017_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] PPS聚苯硫醚。 DIN ISO 13715-5 Workpieceedges
+[材料标准] ISO 13715
+[比例] 2: 1
+[图幅] A4
+[通用公差] ISO 2768-mK
+----------------------------------------
+密级：核心商密 版本 更改单编号 更改标记
+CORE SECRET REV NUMBER OF CHANGE LST MARK
+RO1研发Z02023-009
+7.5+03
+0.0 全部
+1.5 All
+A
+0488:2 
+037±0.1
+FINEWORK
+2026.04.16
+外来文件
+R1
+技术要求 11.5
+Technical requirements
+未定义形状工件边缘 未注公差
+B 材料:PPS聚苯硫醚。 DIN ISO 13715-5 Workpieceedges -0.5 DIN ISO 2768-mK tolerance 堵头 B
+2无毛刺及锐边。 Material: PPS. Burr free,no sharp edges,no cutting /个 校对C 审核VERIFIER 设计DESIGNER CHECKER 阳东彤 李松林 20230424 20230420 20230420 Bushing bolt PPS 聚苯硫醚 版本 REV R01 页码PAGES 重量WT 0.02 1/1 比例SCALE 2: 1 A4
+mark on both ends of article. 标审STD ENGR 会签MF GENER 曾明伍 20230425 DEC 东方电气风电股份有限公司
+批准APPROVER 钟贤和 20230426 东方电气 Dongfang electric yand poyeer co., Ltd.
+2

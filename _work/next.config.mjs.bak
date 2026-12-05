@@ -1,0 +1,7 @@
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  // 图纸预览走 Supabase 签名 URL，不做 next/image 优化
+  images: { unoptimized: true },
+};
+
+export default nextConfig;

@@ -1,0 +1,33 @@
+{
+  "version": "v1",
+  "updatedAt": "2026-12-05",
+  "note": "设备台账：工时模型唯一的外部输入。数值只能由本厂设备铭牌/炉膛实测/挂具图纸填写，Agent 不许估。未填的项保持 null，页面显示「缺设备参数」，不套默认值。填充后把 configured 改为 true 并写 filledBy/filledAt。",
+  "configured": false,
+  "filledBy": null,
+  "filledAt": null,
+  "furnace": {
+    "label": "箱式/井式炉（调质用）",
+    "ratedLoadKg": null,
+    "hearthL": null,
+    "hearthW": null,
+    "hearthH": null,
+    "note": "ratedLoadKg 取铭牌额定装炉量；hearth* 为炉膛有效尺寸 mm，用于单层摆放面积校核 N ≤ ⌊L/(e+C)⌋×⌊B/(b+C)⌋"
+  },
+  "tank": {
+    "label": "发黑/磷化槽",
+    "tankAreaDm2": null,
+    "note": "槽体有效面积 dm²（长×宽，减去挂具占用）；用于 N = ⌊η·A槽/A件⌋，η=0.85"
+  },
+  "rack": {
+    "label": "发黑挂具",
+    "positionsPerRack": null,
+    "racksPerTank": null,
+    "note": "挂位=单挂具可挂件数（挂具图纸）；挂数=一槽可挂几副挂具"
+  },
+  "sanding": {
+    "label": "砂布轮/砂带机",
+    "wheelDiaMm": null,
+    "note": "只影响打磨效率的经验修正，公式仍走 CB 1083 面积法；未填不影响计算"
+  },
+  "source": "CB 1081.5—89 附录 A6.1/A6.2（装炉量）、CB 1083—89 表 30（装挂量）、CB 1083—89 §7.3 表 56/57（砂布轮）"
+}

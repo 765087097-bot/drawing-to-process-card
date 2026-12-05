@@ -1,0 +1,13 @@
+
+=== 生产库过程基线批次：2 张（D2 版式变体）｜ijxuflvmgwcggtpdzpaj ===
+生成入口 http://127.0.0.1:3313
+[1/2] FLG-101 图纸已存在（reviewed），复用 4bf1908c-993c-4140-8812-029d0b8cc254｜字段 0
+  补字段 22 条 → OK
+[1/2] FLG-101 生成 OK 24.8s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0009 状态 locked｜向量 已入池｜工序确认失败 0
+[2/2] FLG-102 建图纸 407b38c7-8ae0-4dcf-98c8-e8155c468603｜字段 22｜版式 B
+[2/2] FLG-102 生成 OK 21.2s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0010 状态 locked｜向量 已入池｜工序确认失败 0
+
+汇总：新建图纸 1｜复用 1｜生成成功 2｜生成失败 0｜签审完成 2｜签审失败 0
+批次清单：C:\Users\bingyu\Documents\trae_projects\AI Customer Drawing Recognition and Process Card Draft Generation\web\data\过程基线批次_prod.json

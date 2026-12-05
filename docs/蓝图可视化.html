@@ -1,0 +1,377 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>蓝图可视化 · AI 图纸识别与工序卡草稿</title>
+<style>
+  :root{
+    --ink:#0f172a; --muted:#64748b; --line:#dbe3ee; --bg:#f6f8fb; --card:#ffffff;
+    --blue:#1d4ed8; --blue-bg:#eef3ff; --teal:#0f766e; --teal-bg:#ecfdf5;
+    --amber:#b45309; --amber-bg:#fffbeb; --rose:#be123c; --rose-bg:#fff1f2;
+    --slate:#334155; --slate-bg:#f1f5f9;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; padding:28px; background:var(--bg); color:var(--ink);
+    font-family:"Microsoft YaHei","PingFang SC","Hiragino Sans GB","Source Han Sans SC",system-ui,sans-serif;
+    font-size:13px; line-height:1.55;
+  }
+  .page{max-width:1180px; margin:0 auto}
+  header{display:flex; flex-wrap:wrap; gap:16px; align-items:flex-end; justify-content:space-between; margin-bottom:18px}
+  h1{font-size:24px; margin:0 0 4px; letter-spacing:.5px}
+  .sub{color:var(--muted); font-size:12.5px}
+  .chips{display:flex; flex-wrap:wrap; gap:6px}
+  .chip{border:1px solid var(--line); background:#fff; border-radius:999px; padding:3px 10px; font-size:11.5px; color:var(--slate)}
+  .chip.blue{border-color:#c7d7fe; background:var(--blue-bg); color:var(--blue)}
+  .chip.teal{border-color:#a7f3d0; background:var(--teal-bg); color:var(--teal)}
+  .chip.amber{border-color:#fde68a; background:var(--amber-bg); color:var(--amber)}
+
+  /* 目标与成果 */
+  .goals{display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:0 0 16px}
+  .goals > div{border:1px solid var(--line); border-left:3px solid var(--blue); border-radius:8px; padding:8px 12px; background:#fff}
+  .goals > div:nth-child(2){border-left-color:var(--teal)}
+  .goals > div:nth-child(3){border-left-color:var(--amber)}
+  .goals b{display:block; font-size:11.5px; margin-bottom:2px}
+  .goals span{display:block; font-size:11px; color:var(--muted); line-height:1.5}
+
+  section{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 18px 16px; margin-bottom:16px}
+  h2{font-size:15px; margin:0 0 4px; display:flex; align-items:center; gap:8px}
+  h2 .n{display:inline-flex; width:22px; height:22px; align-items:center; justify-content:center; border-radius:6px; background:var(--ink); color:#fff; font-size:11px}
+  .note{color:var(--muted); font-size:11.5px; margin:0 0 14px}
+
+  /* 泳道 */
+  .lanes{display:grid; grid-template-columns:104px repeat(5, minmax(0,1fr)); border:1px solid var(--line); border-radius:10px; overflow:hidden}
+  .lanes > div{border-right:1px solid var(--line); border-bottom:1px solid var(--line); padding:8px; min-height:56px}
+  .lanes > div:nth-child(6n){border-right:none}
+  .lane-head{background:var(--slate-bg); font-weight:600; font-size:11.5px; text-align:center; color:var(--slate); min-height:auto!important}
+  .role{background:var(--slate-bg); font-weight:600; font-size:12px; color:var(--slate); display:flex; align-items:center}
+  .role small{display:block; font-weight:400; color:var(--muted); font-size:10.5px}
+  .cell-empty{background:#fcfdff}
+  .task{border:1px solid var(--line); border-radius:8px; padding:7px 8px; background:#fff; height:100%}
+  .task .no{display:inline-flex; width:18px; height:18px; border-radius:5px; align-items:center; justify-content:center; font-size:10.5px; font-weight:700; color:#fff; background:var(--slate); margin-right:5px}
+  .task b{font-size:11.5px}
+  .task p{margin:4px 0 0; font-size:10.5px; color:var(--muted); line-height:1.45}
+  .task.ai{border-color:#c7d7fe; background:var(--blue-bg)} .task.ai .no{background:var(--blue)}
+  .task.human{border-color:#a7f3d0; background:var(--teal-bg)} .task.human .no{background:var(--teal)}
+  .task.gate{border-color:#fde68a; background:var(--amber-bg)} .task.gate .no{background:var(--amber)}
+  .task.risk{border-color:#fecdd3; background:var(--rose-bg)} .task.risk .no{background:var(--rose)}
+  .legend{display:flex; flex-wrap:wrap; gap:14px; margin-top:10px; color:var(--muted); font-size:11px}
+  .dot{display:inline-block; width:9px; height:9px; border-radius:3px; margin-right:5px}
+
+  /* 状态机 */
+  .staterow{display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin:8px 0 2px}
+  .st{font-size:11px; border:1px solid var(--line); border-radius:6px; padding:4px 8px; background:#fff; white-space:nowrap}
+  .st.hot{border-color:#c7d7fe; background:var(--blue-bg); color:var(--blue); font-weight:600}
+  .st.warn{border-color:#fecdd3; background:var(--rose-bg); color:var(--rose)}
+  .st.lock{border-color:#a7f3d0; background:var(--teal-bg); color:var(--teal); font-weight:600}
+  .arrow{color:#94a3b8; font-size:12px}
+  .statelabel{font-size:11px; color:var(--muted); width:118px; flex:none; font-weight:600}
+
+  /* 智能体内部 */
+  .agent{display:grid; grid-template-columns:repeat(7, 1fr); gap:8px}
+  .step{border:1px solid var(--line); border-radius:8px; padding:8px; background:#fff; position:relative}
+  .step:not(:last-child)::after{content:"→"; position:absolute; right:-9px; top:50%; transform:translateY(-50%); color:#94a3b8; font-size:12px; background:var(--card); padding:0 1px}
+  .step b{display:block; font-size:11.5px; margin-bottom:3px}
+  .step span{font-size:10.5px; color:var(--muted); line-height:1.4; display:block}
+  .step.guard{border-color:#fecdd3; background:var(--rose-bg)}
+
+  /* 护栏 */
+  .guards{display:grid; grid-template-columns:repeat(3, 1fr); gap:8px}
+  .guard{border:1px solid var(--line); border-left:3px solid var(--rose); border-radius:6px; padding:8px 10px; background:#fff}
+  .guard b{display:block; font-size:11.5px; margin-bottom:2px}
+  .guard span{font-size:10.5px; color:var(--muted)}
+
+  /* 边界 */
+  .bounds{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  .bound{border:1px solid var(--line); border-radius:10px; padding:12px}
+  .bound.in{border-color:#a7f3d0; background:var(--teal-bg)}
+  .bound.out{border-color:#fecdd3; background:var(--rose-bg)}
+  .bound h3{margin:0 0 8px; font-size:12.5px}
+  .bound ul{margin:0; padding-left:16px; font-size:11.5px; line-height:1.75}
+  .bound.out li{color:#9f1239}
+
+  /* 证据 */
+  .evidence{display:grid; grid-template-columns:repeat(4, 1fr); gap:10px}
+  .ev{border:1px solid var(--line); border-radius:8px; padding:10px; background:#fff}
+  .ev .k{font-size:22px; font-weight:700; color:var(--blue); line-height:1.1}
+  .ev .l{font-size:10.5px; color:var(--muted); margin-top:3px}
+  .caveat{margin-top:10px; font-size:10.5px; color:var(--amber); background:var(--amber-bg); border:1px solid #fde68a; border-radius:6px; padding:8px 10px}
+
+  footer{color:var(--muted); font-size:10.5px; display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; padding:4px 4px 0}
+  a{color:var(--blue); text-decoration:none}
+
+  @media (max-width:900px){
+    .lanes{grid-template-columns:84px repeat(5, minmax(120px,1fr)); overflow-x:auto}
+    .agent{grid-template-columns:repeat(2,1fr)}
+    .step::after{display:none}
+    .guards,.evidence,.bounds,.goals{grid-template-columns:1fr}
+  }
+  @media print{
+    body{background:#fff; padding:0; font-size:12px; line-height:1.5}
+    .page{max-width:none}
+    header{margin-bottom:8px; gap:12px}
+    h1{font-size:21px}
+    .sub{font-size:11.5px}
+    .chip{font-size:10.5px; padding:2px 8px}
+    .goals{gap:8px; margin-bottom:6px}
+    .goals > div{padding:4px 9px}
+    .goals b{font-size:10.6px}
+    .goals span{font-size:10px; line-height:1.42}
+    section{break-inside:auto; border-color:#cbd5e1; margin-bottom:8px; padding:9px 12px 8px; border-radius:10px}
+    h2{font-size:13.5px; margin-bottom:2px}
+    h2 .n{width:19px; height:19px; font-size:9.5px}
+    .note{font-size:10.6px; margin:0 0 5px}
+    .lanes > div{padding:4px; min-height:38px}
+    .lane-head{font-size:10.6px}
+    .role{font-size:11px}
+    .role small{font-size:9.6px}
+    .task{padding:5px 6px; border-radius:7px}
+    .task .no{width:15px; height:15px; font-size:9px}
+    .task b{font-size:10.6px}
+    .task p{font-size:9.6px; line-height:1.32; margin-top:2px}
+    .legend{margin-top:4px; font-size:10.2px; gap:12px}
+    .staterow{margin:6px 0 2px; gap:5px}
+    .st{font-size:10.5px; padding:3px 7px}
+    .statelabel{font-size:10.5px; width:100px}
+    .agent{gap:6px}
+    .step{padding:7px}
+    .step b{font-size:11px; margin-bottom:2px}
+    .step span{font-size:10px; line-height:1.38}
+    .guards{gap:6px}
+    .guard{padding:7px 9px}
+    .guard b{font-size:11px}
+    .guard span{font-size:10px}
+    .bounds{gap:10px}
+    .bound{padding:10px}
+    .bound h3{font-size:12px; margin-bottom:6px}
+    .bound ul{font-size:10.8px; line-height:1.65}
+    .evidence{gap:8px}
+    .ev{padding:9px}
+    .ev .k{font-size:22px}
+    .ev .l{font-size:10.2px}
+    .caveat{font-size:10.2px; padding:7px 9px; margin-top:8px}
+    /* 打印时强制桌面栅格，避免窄视口触发移动端单列/双列 */
+    .lanes{grid-template-columns:104px repeat(5,minmax(0,1fr)); overflow:visible; align-items:start}
+    .task{height:auto}
+    .goals{grid-template-columns:repeat(3,1fr)}
+    .agent{grid-template-columns:repeat(7,1fr)}
+    .guards{grid-template-columns:repeat(3,1fr)}
+    .evidence{grid-template-columns:repeat(4,1fr)}
+    .bounds{grid-template-columns:1fr 1fr}
+    .step:not(:last-child)::after{display:block}
+    /* 1+2 / 3+4 / 5+6 各占一页 */
+    section:nth-of-type(3), section:nth-of-type(5){break-before:page}
+    @page{size:A4 landscape; margin:8mm}
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <div>
+      <h1>蓝图可视化 · AI 客户图纸识别与工序卡草稿生成</h1>
+      <p class="sub">一条主流程：单张图纸 → AI 识别与草稿 → 人确认 → 三级签审 → 锁定导出。AI 只出草稿，签字与放行必须由人完成；不接订单 / BOM / 工单。</p>
+    </div>
+  </header>
+
+  <div class="goals">
+    <div><b>目标</b><span>把客户图纸变成可签审的工序卡草稿：识别、补全、校验由系统做，确认与签字必须由人做。</span></div>
+    <div><b>已达成</b><span>3/3 样图跑通；字段带 bbox 证据；四项指标可复算；签审、导出回归全部通过。</span></div>
+    <div><b>暂不承诺</b><span>无人化、AI 自动签字、人工真值认证、生产级效率提升。</span></div>
+  </div>
+
+  <section>
+    <h2><span class="n">1</span>主流程泳道</h2>
+    <p class="note">按编号 1 → 12 阅读。蓝色为 AI/系统动作，绿色为工艺员动作，黄色为审核/主管闸门，红色为必须人工兜底的节点。识别段（1–2）已用 3 张样图跑通：每次解析写 3 条 ai_logs，字段带 bbox 与置信度。</p>
+    <div class="lanes">
+      <div class="lane-head">角色</div>
+      <div class="lane-head">A. 上传与识别</div>
+      <div class="lane-head">B. 字段核对</div>
+      <div class="lane-head">C. 草稿生成</div>
+      <div class="lane-head">D. 逐序确认</div>
+      <div class="lane-head">E. 签审与导出</div>
+
+      <div class="role">工艺员<small>发起 / 确认</small></div>
+      <div class="cell-empty"></div>
+      <div>
+        <div class="task human"><span class="no">3</span><b>核对字段</b>
+          <p>逐项确认或改值；低置信度标红；缺失填 null，不猜。</p></div>
+      </div>
+      <div class="cell-empty"></div>
+      <div>
+        <div class="task human"><span class="no">8</span><b>逐道确认工序</b>
+          <p>修改内容/设备/参数；每道写清依据。</p></div>
+      </div>
+      <div>
+        <div class="task human"><span class="no">9</span><b>提交审核</b>
+          <p>阻断规则清零、SKIP 逐条确认后才能提交。</p></div>
+      </div>
+
+      <div class="role">AI / 系统<small>识别 / 生成 / 校验</small></div>
+      <div>
+        <div class="task ai"><span class="no">1</span><b>上传与存储</b>
+          <p>PDF/图片入 Storage，建图纸记录。</p></div>
+        <div class="task ai" style="margin-top:8px"><span class="no">2</span><b>OCR + 字段抽取</b>
+          <p>大图 1500px 分块放大；两遍抽取（全字段 + 尺寸补抽）；逐字段置信度，缺失填 null。</p></div>
+      </div>
+      <div class="cell-empty"></div>
+      <div>
+        <div class="task ai"><span class="no">6</span><b>检索 + 生成草稿</b>
+          <p>向量召回历史卡（0.45 召回线），单次结构化生成。</p></div>
+        <div class="task ai" style="margin-top:8px"><span class="no">7</span><b>护栏 + 规则校验</b>
+          <p>字段/设备/参数/依据校验；R01–R18 规则。</p></div>
+      </div>
+      <div class="cell-empty"></div>
+      <div>
+        <div class="task gate"><span class="no">12</span><b>导出</b>
+          <p>xlsx / CSV / 打印 PDF；导出前重算锁定哈希。</p></div>
+      </div>
+
+      <div class="role">审核<small>工艺合理性</small></div>
+      <div class="cell-empty"></div><div class="cell-empty"></div><div class="cell-empty"></div>
+      <div class="cell-empty"></div>
+      <div>
+        <div class="task gate"><span class="no">10</span><b>审核</b>
+          <p>通过或驳回（驳回必须写理由）；审核人 ≠ 提交人。</p></div>
+      </div>
+
+      <div class="role">主管<small>批准 / 锁定</small></div>
+      <div class="cell-empty"></div><div class="cell-empty"></div><div class="cell-empty"></div>
+      <div class="cell-empty"></div>
+      <div>
+        <div class="task gate"><span class="no">11</span><b>批准并锁定</b>
+          <p>批准人 ≠ 审核人；锁定后内容不可改，只能改版。</p></div>
+      </div>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:var(--blue)"></i>AI/系统</span>
+      <span><i class="dot" style="background:var(--teal)"></i>工艺员</span>
+      <span><i class="dot" style="background:var(--amber)"></i>审核/主管闸门</span>
+      <span><i class="dot" style="background:var(--rose)"></i>人工兜底</span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">2</span>状态机：图纸与工序卡</h2>
+    <p class="note">状态由数据库约束，页面只按状态开放动作；不存在“跳过签审直接导出”。驳回后 rejected → editing；锁定后改版 v+1，旧版永久保留。</p>
+
+    <div class="staterow">
+      <span class="statelabel">图纸</span>
+      <span class="st">uploaded</span><span class="arrow">→</span>
+      <span class="st">parsing</span><span class="arrow">→</span>
+      <span class="st">parsed</span><span class="arrow">→</span>
+      <span class="st">reviewing</span><span class="arrow">→</span>
+      <span class="st hot">reviewed</span><span class="arrow">→</span>
+      <span class="st">card_generated</span><span class="arrow">→</span>
+      <span class="st lock">confirmed</span>
+      <span class="arrow" style="margin-left:6px">｜</span>
+      <span class="st warn">failed</span>
+    </div>
+
+    <div class="staterow">
+      <span class="statelabel">工序卡</span>
+      <span class="st">draft</span><span class="arrow">→</span>
+      <span class="st">generating</span><span class="arrow">→</span>
+      <span class="st hot">generated</span><span class="arrow">→</span>
+      <span class="st">editing</span><span class="arrow">→</span>
+      <span class="st">pending_review</span><span class="arrow">→</span>
+      <span class="st">pending_approve</span><span class="arrow">→</span>
+      <span class="st lock">locked</span><span class="arrow">→</span>
+      <span class="st lock">exported</span>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">3</span>智能体内部：识别段两遍抽取 + 出卡段单次生成</h2>
+    <p class="note">不是多轮自主 Agent。检索、提示词、校验、落库都由代码控制，模型只负责按契约输出 JSON。</p>
+    <p class="note" style="margin-bottom:6px"><b>识别段（本次已跑通）</b></p>
+    <div class="agent">
+      <div class="step"><b>取文件</b><span>Storage 下载；记录文件名、字节数、页数</span></div>
+      <div class="step"><b>OCR</b><span>PDF 文本层优先；扫描件/图片 1500px 分块 + 2× 放大，重叠 300px</span></div>
+      <div class="step"><b>第一遍抽取</b><span>17 个固定字段 + 尺寸；严格 JSON，缺失填 null</span></div>
+      <div class="step"><b>第二遍尺寸</b><span>只抽尺寸；按「公称值 + 上下偏差」去重合并</span></div>
+      <div class="step guard"><b>证据回填</b><span>值必须能在 OCR 块找到；回填 bbox / 页码；找不到→置信度 ≤0.50</span></div>
+      <div class="step guard"><b>确定性过滤</b><span>丢弃孤立位号小整数；比例、单位制式交叉核对</span></div>
+      <div class="step guard"><b>落库分流</b><span>清旧写新；自动 / 标黄 / 强制人工；每次调用写 ai_logs</span></div>
+    </div>
+    <p class="note" style="margin:14px 0 6px"><b>出卡段</b></p>
+    <div class="agent">
+      <div class="step"><b>摘要</b><span>零件名、材料、螺纹、热处理、表面处理、粗糙度、关键尺寸</span></div>
+      <div class="step"><b>检索</b><span>pgvector cosine ≥ 0.45；无候选降级结构化（零件名/材料/图号族）</span></div>
+      <div class="step"><b>分档</b><span>高 ≥0.75；中 ≥0.55；低 &lt;0.55 只参考工序顺序</span></div>
+      <div class="step"><b>提示词</b><span>字段、尺寸、设备白名单、历史卡、编制要求、JSON 契约</span></div>
+      <div class="step"><b>生成</b><span>DeepSeek JSON 输出，温度 0.2，最多 6000 tokens</span></div>
+      <div class="step guard"><b>护栏</b><span>19 字段白名单；参数只取中/高相似；设备必须在册；无依据→待确认</span></div>
+      <div class="step guard"><b>规则 + 落库</b><span>R01–R18；阻断项计数；审计写 ai_logs</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">4</span>防编造护栏（模型不能绕过的硬约束）</h2>
+    <div class="guards">
+      <div class="guard"><b>图纸没有就不补</b><span>材料、热处理、表面处理、公差、数量缺失一律 null，规则阻断或转待确认。</span></div>
+      <div class="guard"><b>参数不凭经验</b><span>转速/进给/切深/工时只能照抄中/高相似历史卡；低相似卡参数全部置空并写告警。</span></div>
+      <div class="guard"><b>设备必须在册</b><span>不在设备能力清单或状态不可用，自动置空并强制人工改派。</span></div>
+      <div class="guard"><b>依据必须可指</b><span>history 必须能对上卡号+工序号；field 必须对上字段；找不到就 none + 待确认。</span></div>
+      <div class="guard"><b>必备工序不省</b><span>缺“去毛刺”或“终检”直接告警，不静默通过。</span></div>
+      <div class="guard"><b>失败不留半成品</b><span>非 JSON、越界字段、写入失败都会删除本次半成品卡。</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">5</span>边界：这条主流程包含什么、不包含什么</h2>
+    <div class="bounds">
+      <div class="bound in">
+        <h3>包含（已实现并验证）</h3>
+        <ul>
+          <li>单张 PDF/图片上传与存储</li>
+          <li>OCR + 两遍字段/尺寸抽取，逐字段置信度与 bbox 证据</li>
+          <li>人工字段核对、改值、驳回；低置信度标红</li>
+          <li>相似历史卡检索 + 工序卡草稿生成（含依据）</li>
+          <li>工序逐条编辑、确认、修改留痕</li>
+          <li>R01–R18 规则校验、SKIP 逐条确认</li>
+          <li>三级签审、锁定哈希、改版</li>
+          <li>xlsx / CSV / 打印 PDF 导出</li>
+        </ul>
+      </div>
+      <div class="bound out">
+        <h3>不包含（本课题不做）</h3>
+        <ul>
+          <li>订单、BOM、工单、排产、报价</li>
+          <li>ERP / MES / PDM 实时集成</li>
+          <li>批量多图纸流水线、自动派工</li>
+          <li>AI 自动签字或跳过人工确认</li>
+          <li>SSO 与生产级权限体系</li>
+          <li>模型微调、训练数据平台</li>
+          <li>人工真值认证（GT 已 AI 预填 105 条，人工盲标待完成）</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">6</span>证据快照（3 张样图 · 2026-11-25 实测）</h2>
+    <div class="evidence">
+      <div class="ev"><div class="k">3 / 3</div><div class="l">样图解析成功<br/>字段 37 / 26 / 24</div></div>
+      <div class="ev"><div class="k">65.5%</div><div class="l">尺寸召回<br/>BD 84%，RJ 46.7% / 53.3%</div></div>
+      <div class="ev"><div class="k">54.2%</div><div class="l">K1 严格准确率<br/>全字段严格 61.0%</div></div>
+      <div class="ev"><div class="k">0%</div><div class="l">编造率（0 / 16）<br/>漏检率 21.3%</div></div>
+    </div>
+    <p class="note" style="margin:0 0 6px">复核路径：ai_logs（每次解析 3 条，含 prompt 与返回）→ drawing_fields（bbox、置信度、页码）→ _work/gt 指标文件。</p>
+    <div class="caveat">
+      证据边界：105 条 GT 为 AI 预填 + AI 复核，不是独立人工真值；3 张样图不构成统计样本；指标属于功能验收，不宣称效率提升。
+    </div>
+    <div class="caveat">
+      功能回归：签审 29/29、导出 16/16、信任闭环 14/14、修正/澄清 7/7；历史卡来自导入的 24 道工序，不是客户生产系统实时数据。
+    </div>
+  </section>
+
+  <footer>
+    <span>来源：D2 场景蓝图 · D3 智能体蓝图 · _work/gt/accuracy_result.json · dim_recall.json</span>
+    <span>更新日期 2026-11-25 · 可打印 A4 横向</span>
+  </footer>
+</div>
+</body>
+</html>

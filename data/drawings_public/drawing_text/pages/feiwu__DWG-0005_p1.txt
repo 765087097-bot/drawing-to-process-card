@@ -1,0 +1,32 @@
+【feiwu / DWG-0005_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] Materia1 数量 QTY. 1 1 1 单重Single 质量 总重Tot
+[螺纹] M36X364
+[表面处理] 喷砂
+[比例] 1:2
+[图幅] A3
+----------------------------------------
+6 8
+出厂编号
+3:1
+Manufacturing No.
+螺套等级 生产厂家
+Strength Level Manufacturer
+B D B
+B
+23
+预埋螺套组件尺寸规格表
+Bushing module Dmensions no. toble
+Dimensions no. 规格序号 001 364 A Φ65 B M36 C 120 D 042005 E 42X7.5-002 F G M36X364-001 H 注：选用规格标记方法为：预埋螺套组件 含义为：预埋螺套组件，第001中尺寸规格。 001;
+D 003 006 007 008 010 362.5 362.5 362.5 322.5 364 65 Φ63 63 55 65 M36 M36 M36 M30 M36 110.5 110.5 110.5 120 2 42-0.05 42X7.5-002 42X7.5-002 42X7.5-002 42X7.5-002 37X7.5-001 M36X362.5-006 M36X362.5-003 M36X362.5-007 M30X322.5-008 M36X364-010 Item. no. 件号 2 m 1 Dwg. no. or stand. no. 图号或标准号 密封堵头F 0-ringG Bushing H Seoling gland F 预埋螺套H 名称及规格 Name & Size 三元乙丙橡胶 材料 Materia1 数量 QTY. 1 1 1 单重Single 质量 总重Total Mass (kg) Remarks 备注
+08 王匀东2014.4.4
+20193423
+上 技术要求： 受BA4件 版次 更新密封方式、螺套规格和标识位置 说明 三白手李国勇苏成功病荷炼 绘图 校对
+1.将部2和件3压入件1中，通过过盈配合方式达到密封效果； Rev Description Dra’DChk'DApp'DTec'D
+2.保证气密性良好，保证无漏胶漏气； 本文件所含信息均为保密信息，仅供特殊用途使用。在没有得到中材科技风电叶片股份有限公司指定授权人的签字不允许透漏给第三方。 Information Contained In This Document Shall Be Kept Confidential,Used Only For The Intended Purpose And
+3.预埋前24小时内，外表面（除图示左侧端面）喷砂Sa2.5，喷砂完成后表面粗糙度上限值Rα12.5， Not Be Disclosed To Third Parties Without Express Written Authorization Of Sinoma Wind Power Blade Co., Ltd.
+Instruction: 中材叶片 中材科技风电叶片股份有限公司
+1. Press the department 2 and 3 into 1, achieving the sealing effect by the interference fit; Sinoma Wind Power Blade Co.，Ltd.
+2. To ensure good air tightness, ensure no resin and air leakage; 3. Embedded Within 24 hours before, the outer surface sand blasting [except the left side of the face in the drawing) 图纸名称 中国建材 预埋螺套组件 ProjectName 项目名称 中材叶片通用件图纸
+after completion of sandblasting surface roughness Ra max 12.5 and Ra min 6.3. Draring Namme Bushing module Drawing No. 图号
+材料Material 重量Weight 阶段Phase 比例Scale 1:2 页码Page 1/1
+2 3 4 5 6 8 A3

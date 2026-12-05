@@ -1,0 +1,491 @@
+{
+  "name": "合成主集 FLG-001",
+  "file": "AI原生人才计划\\法兰盘合成数据集-v1\\images\\FLG-001_v1.png",
+  "imageSize": {
+    "width": 1754,
+    "height": 1240
+  },
+  "model": "doubao-seed-2-1-lite-260915",
+  "latencyMs": 13668,
+  "usage": {
+    "completion_tokens": 1836,
+    "prompt_tokens": 3148,
+    "total_tokens": 4984,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "counts": {
+    "fields": 12,
+    "fieldsWithValue": 12,
+    "dimensions": 7,
+    "bboxCount": 19
+  },
+  "oversize": [],
+  "slivers": [],
+  "drawerChecks": [
+    {
+      "key": "drawing_no",
+      "scale": 3.093,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        87
+      ],
+      "fits": true
+    },
+    {
+      "key": "part_name",
+      "scale": 3.797,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        106
+      ],
+      "fits": true
+    },
+    {
+      "key": "drawing_version",
+      "scale": 3.093,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        87
+      ],
+      "fits": true
+    },
+    {
+      "key": "material",
+      "scale": 4,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        244,
+        100
+      ],
+      "fits": true
+    },
+    {
+      "key": "heat_treatment",
+      "scale": 1.911,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        59
+      ],
+      "fits": true
+    },
+    {
+      "key": "surface_treatment",
+      "scale": 1.224,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        38
+      ],
+      "fits": true
+    },
+    {
+      "key": "surface_roughness",
+      "scale": 0.591,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        18
+      ],
+      "fits": true
+    },
+    {
+      "key": "quantity",
+      "scale": 3.409,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        106
+      ],
+      "fits": true
+    },
+    {
+      "key": "general_tolerance",
+      "scale": 0.713,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        50
+      ],
+      "fits": true
+    },
+    {
+      "key": "hardness",
+      "scale": 2.857,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        89
+      ],
+      "fits": true
+    },
+    {
+      "key": "scale",
+      "scale": 3.125,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        88
+      ],
+      "fits": true
+    },
+    {
+      "key": "notes",
+      "scale": 0.561,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        136
+      ],
+      "fits": true
+    },
+    {
+      "key": "dimension",
+      "scale": 3.125,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        109
+      ],
+      "fits": true
+    },
+    {
+      "key": "dimension",
+      "scale": 3.093,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        108
+      ],
+      "fits": true
+    },
+    {
+      "key": "dimension",
+      "scale": 1.316,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        46
+      ],
+      "fits": true
+    },
+    {
+      "key": "dimension",
+      "scale": 1.899,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        59
+      ],
+      "fits": true
+    },
+    {
+      "key": "dimension",
+      "scale": 3.409,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        106
+      ],
+      "fits": true
+    },
+    {
+      "key": "dimension",
+      "scale": 3.448,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        97
+      ],
+      "fits": true
+    },
+    {
+      "key": "dimension",
+      "scale": 2.29,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        71
+      ],
+      "fits": true
+    }
+  ],
+  "drawerBadFit": 0,
+  "rows": [
+    {
+      "key": "drawing_no",
+      "value": "FLG-001",
+      "conf": 0.95,
+      "bbox": [
+        333,
+        118,
+        430,
+        146
+      ]
+    },
+    {
+      "key": "part_name",
+      "value": "法兰盘",
+      "conf": 0.95,
+      "bbox": [
+        175,
+        118,
+        254,
+        146
+      ]
+    },
+    {
+      "key": "drawing_version",
+      "value": "v1",
+      "conf": 0.95,
+      "bbox": [
+        447,
+        118,
+        544,
+        146
+      ]
+    },
+    {
+      "key": "material",
+      "value": "45#钢",
+      "conf": 0.95,
+      "bbox": [
+        1228,
+        1054,
+        1289,
+        1079
+      ]
+    },
+    {
+      "key": "heat_treatment",
+      "value": "调质 HB220-250",
+      "conf": 0.9,
+      "bbox": [
+        1123,
+        260,
+        1280,
+        291
+      ]
+    },
+    {
+      "key": "surface_treatment",
+      "value": "发黑处理，膜厚 3-5μm",
+      "conf": 0.9,
+      "bbox": [
+        1123,
+        298,
+        1368,
+        329
+      ]
+    },
+    {
+      "key": "surface_roughness",
+      "value": "Ra1.6",
+      "conf": 0.9,
+      "bbox": [
+        1123,
+        332,
+        1631,
+        363
+      ]
+    },
+    {
+      "key": "quantity",
+      "value": "400 件",
+      "conf": 0.9,
+      "bbox": [
+        1552,
+        1091,
+        1640,
+        1122
+      ]
+    },
+    {
+      "key": "general_tolerance",
+      "value": "未注形位公差按 GB/T1184-H；未注公差按 GB/T1804-m",
+      "conf": 0.9,
+      "bbox": [
+        1123,
+        370,
+        1544,
+        440
+      ]
+    },
+    {
+      "key": "hardness",
+      "value": "HB220-250",
+      "conf": 0.9,
+      "bbox": [
+        1175,
+        260,
+        1280,
+        291
+      ]
+    },
+    {
+      "key": "scale",
+      "value": "1:1",
+      "conf": 0.95,
+      "bbox": [
+        579,
+        118,
+        675,
+        146
+      ]
+    },
+    {
+      "key": "notes",
+      "value": "1. 材料 45#钢，毛坯 圆钢；2. 调质 HB220-250；3. 发黑处理，膜厚 3-5μm；4. 密封面 Ra1.6，其余 Ra3.2，未注粗糙度 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 6 项，首件必检。",
+      "conf": 0.9,
+      "bbox": [
+        1105,
+        217,
+        1640,
+        459
+      ]
+    },
+    {
+      "key": "dimension",
+      "value": "φ130",
+      "conf": 0.9,
+      "bbox": [
+        246,
+        707,
+        342,
+        742
+      ]
+    },
+    {
+      "key": "dimension",
+      "value": "φ55",
+      "conf": 0.9,
+      "bbox": [
+        491,
+        707,
+        588,
+        742
+      ]
+    },
+    {
+      "key": "dimension",
+      "value": "φ9",
+      "conf": 0.9,
+      "bbox": [
+        745,
+        533,
+        973,
+        568
+      ]
+    },
+    {
+      "key": "dimension",
+      "value": "φ98±0.1",
+      "conf": 0.9,
+      "bbox": [
+        745,
+        800,
+        903,
+        831
+      ]
+    },
+    {
+      "key": "dimension",
+      "value": "φ20±0.1",
+      "conf": 0.9,
+      "bbox": [
+        1412,
+        626,
+        1500,
+        657
+      ]
+    },
+    {
+      "key": "dimension",
+      "value": "φ0.05",
+      "conf": 0.85,
+      "bbox": [
+        1044,
+        763,
+        1131,
+        791
+      ]
+    },
+    {
+      "key": "dimension",
+      "value": "φ0.5",
+      "conf": 0.85,
+      "bbox": [
+        386,
+        942,
+        517,
+        973
+      ]
+    }
+  ],
+  "raw": "{\"fields\": {\"drawing_no\": {\"value\": \"FLG-001\", \"raw\": \"图号：FLG-001\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [190, 95, 245, 118]}, \"part_name\": {\"value\": \"法兰盘\", \"raw\": \"零件名称：法兰盘\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [100, 95, 145, 118]}, \"drawing_version\": {\"value\": \"v1\", \"raw\": \"版本：v1\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [255, 95, 310, 118]}, \"material\": {\"value\": \"45#钢\", \"raw\": \"材料牌号 45#钢\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [700, 850, 735, 870]}, \"material_standard\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": null, \"bbox\": null}, \"heat_treatment\": {\"value\": \"调质 HB220-250\", \"raw\": \"调质 HB220-250\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [640, 210, 730, 235]}, \"surface_treatment\": {\"value\": \"发黑处理，膜厚 3-5μm\", \"raw\": \"发黑处理，膜厚 3-5μm\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [640, 240, 780, 265]}, \"surface_roughness\": {\"value\": \"Ra1.6\", \"raw\": \"密封面 Ra1.6，其余 Ra3.2，未注粗糙度 Ra6.3\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [640, 268, 930, 293]}, \"thread\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": null, \"bbox\": null}, \"quantity\": {\"value\": \"400 件\", \"raw\": \"批量 400 件\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [885, 880, 935, 905]}, \"unit_system\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": null, \"bbox\": null}, \"general_tolerance\": {\"value\": \"未注形位公差按 GB/T1184-H；未注公差按 GB/T1804-m\", \"raw\": \"未注形位公差按 GB/T1184-H；未注公差按 GB/T1804-m\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [640, 298, 880, 355]}, \"hardness\": {\"value\": \"HB220-250\", \"raw\": \"调质 HB220-250\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [670, 210, 730, 235]}, \"weight\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": null, \"bbox\": null}, \"scale\": {\"value\": \"1:1\", \"raw\": \"比例：1:1\", \"confidence\": 0.95, \"page\": 1, \"bbox\": [330, 95, 385, 118]}, \"sheet_size\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": null, \"bbox\": null}, \"notes\": {\"value\": \"1. 材料 45#钢，毛坯 圆钢；2. 调质 HB220-250；3. 发黑处理，膜厚 3-5μm；4. 密封面 Ra1.6，其余 Ra3.2，未注粗糙度 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 6 项，首件必检。\", \"raw\": \"1. 材料 45#钢，毛坯 圆钢；2. 调质 HB220-250；3. 发黑处理，膜厚 3-5μm；4. 密封面 Ra1.6，其余 Ra3.2，未注粗糙度 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 6 项，首件必检。\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [630, 175, 935, 370]}}, \"dimensions\": [{\"nominal\": 130, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"φ130 h7\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [140, 570, 195, 598]}, {\"nominal\": 55, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"φ55 H7\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [280, 570, 335, 598]}, {\"nominal\": 9, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"8-φ9 均布 位置度 φ0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [425, 430, 555, 458]}, {\"nominal\": 98, \"tol_upper\": 0.1, \"tol_lower\": -0.1, \"unit\": null, \"raw\": \"分布圆 φ98±0.1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [425, 645, 515, 670]}, {\"nominal\": 20, \"tol_upper\": 0.1, \"tol_lower\": -0.1, \"unit\": null, \"raw\": \"20±0.1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [805, 505, 855, 530]}, {\"nominal\": 0.05, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"↗ 0.05 A\", \"confidence\": 0.85, \"page\": 1, \"bbox\": [595, 615, 645, 638]}, {\"nominal\": 0.5, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"未注倒角 C0.5\", \"confidence\": 0.85, \"page\": 1, \"bbox\": [220, 760, 295, 785]}]}"
+}

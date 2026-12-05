@@ -1,0 +1,51 @@
+{
+  "items": [
+    {
+      "type": "pdf",
+      "pages": [
+        "viewer/pdf/overseas-drawing-analysis/p01.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p02.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p03.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p04.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p05.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p06.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p07.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p08.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p09.jpg",
+        "viewer/pdf/overseas-drawing-analysis/p10.jpg"
+      ],
+      "count": 10,
+      "title": "海外图纸元数据分析报告（外部参考，另一数据集）",
+      "file": "overseas-drawing-analysis.pdf",
+      "id": "overseas-drawing-analysis"
+    },
+    {
+      "type": "html",
+      "url": "viewer/docx/01-选题定义卡/index.html",
+      "title": "01 选题定义卡",
+      "file": "01_选题定义卡.docx",
+      "id": "01-选题定义卡"
+    },
+    {
+      "type": "html",
+      "url": "viewer/docx/02-Goal与Gate/index.html",
+      "title": "02 Goal 与 Gate",
+      "file": "02_Goal与Gate.docx",
+      "id": "02-Goal与Gate"
+    },
+    {
+      "type": "html",
+      "url": "viewer/docx/03-问题清单/index.html",
+      "title": "03 问题清单",
+      "file": "03_问题清单.docx",
+      "id": "03-问题清单"
+    },
+    {
+      "type": "html",
+      "url": "viewer/docx/工序卡-打印版-DWG-001/index.html",
+      "title": "工序卡打印版 DWG-001（数据集样例）",
+      "file": "_work\\ds2\\工序卡_打印版_DWG-001.docx",
+      "id": "工序卡-打印版-DWG-001"
+    }
+  ]
+}

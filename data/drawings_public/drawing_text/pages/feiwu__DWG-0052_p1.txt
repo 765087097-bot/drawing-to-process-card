@@ -1,0 +1,33 @@
+【feiwu / DWG-0052_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料标准] GB/
+2
+[螺纹] M36×430
+[比例] 1:3
+[图幅] A4
+[通用公差] GB/T 1804-m
+----------------------------------------
+DFD1238099 勿外泄1260043 2 3 保密文件请勿外泄
+Confidential
+20(内六角深度)
+1- 02-29 A 120° A-A 7 M36 请勿外泄 12600430 2024-02-29
+M36
+请勿外泄 12600430 2024-02-29
+B
+12500430 2024-02-29
+技术要求
+1.双头螺柱符合标准GB/
+2.双头螺柱性能等级10.9级; M36
+3.表面防腐采用达克罗;
+4.其余技术要求见《0SEW.900.001
+高强度紧固件采购规范》；
+2
+受控
+初版 聂宁 20221116
+标记处数 更改内容描述和区域 ECN号 签字 日期
+MARKNUMB MODIFICATIONREV.AREA DOCUMENT No. SIGNATURE DATE
+未注线性尺寸公差 Dia.dim.without tolerance 机舱运输用双头螺柱 A4
+GB/T 1804-m M36×430 10.9级 小@
+D 设计 DSGD 聂宁 标准 STAND 王洛涵 GB/T899 F31 达克罗 重量 WT(kg) 3.087 比例 SCALE 1:3
+保密文件 校对 CHKD 许樟来 审核 RVWD 韩小岗 张 TOTAL 第1张 SHEET
+TECHNICS 工艺 朱建军 审定 APPRD 鹿良杰 上海电气 上海电气风电集团股份有限公司
+日期 DATE 20221116 SHANGHAIELECTRIC Shanghai Electric Wind Power Group Co.,Ltd.

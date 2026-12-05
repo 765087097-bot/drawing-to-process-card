@@ -1,0 +1,44 @@
+{
+  "summary": {
+    "stamp": "2026-11-27-18-37-02",
+    "files": 1,
+    "ok": 1,
+    "avgFields": 19,
+    "avgManual": 12,
+    "avgNoEvidence": 5,
+    "avgParseSec": 19.5,
+    "avgOcrSec": 4.5,
+    "avgExtractSec": 0.2,
+    "avgConf": 0.707,
+    "manualRate": 63.2,
+    "noEvidenceRate": 26.3
+  },
+  "rows": [
+    {
+      "file": "DWG-0010_p1.png",
+      "ok": true,
+      "httpStatus": 200,
+      "queued": false,
+      "status": "parsed",
+      "fields": 19,
+      "route": {
+        "auto": 3,
+        "yellow": 4,
+        "manual": 12
+      },
+      "keyFields": 8,
+      "noEvidence": 5,
+      "nullValue": 4,
+      "avgConf": 0.707,
+      "confMin": 0.5,
+      "confMedian": 0.7,
+      "ocrMs": 4523,
+      "extractMs": 226,
+      "parseMs": 19451,
+      "wallMs": 25527,
+      "error": null,
+      "drawingId": "76928a66-fd32-4be6-ad87-8e1535af1a42",
+      "filePath": "76928a66-fd32-4be6-ad87-8e1535af1a42/DWG-0010_p1.png"
+    }
+  ]
+}

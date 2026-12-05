@@ -1,0 +1,11 @@
+【nist / machined-part-drawing-nist-ctc-02-gd-t-0bd859c1_p2】US government work (public domain)
+----------------------------------------
+PMI Complex Test Case 2 - View 2 (of 3)
+Includes Atomic Test Cases - 26, 31, 41
+NIST PMI Test Models - 2012
+Test Model 2
+Rev C
+Optional:
+This perpendicularity tolerance is included
+to legitimize specifying datum target K1.
+nist_ctc_02_asme1_rc

@@ -1,0 +1,39 @@
+【feiwu / DWG-0016_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 调购HRC26-36，满EN10083，螺栓强度等级10级，符合GB/T3098
+[材料标准] GB/T16938
+[表面处理] 喷砂
+[热处理] HRC26
+----------------------------------------
+M
+客银：普通商资☆公开前
+CKDNARY SEORFTEFOE PUEUC 其余
+Others
+670±1
+p67±0.2
+c000
+000
+707 M42-6C(载编) 709 73±0.2
+190 9±0.2 805 0.05
+FINEWORK
+技术要求 2026.04.16
+echnical requirements
+外来文件
+1通用技术要求符合GB/T16938，公差符合GB/T3103.1. 8没有毛刺及锐过，表面处望后易读标记，按GB/T90.1验收。
+Universal technicol requirments according to GB/T 16938,tolerance in occordance with IS0 4759-1. Burr free,no sharp edces,nc cutting mork on both ends of article,heod mark is
+2热处理后车削加工出螺纹，螺纹符合CB/T 197. reodable after surfoce treatment,in occordance with IS0 3296.
+Turning threod affer hecting treatment,thread cccording to IS0 6157-2. 9使用前外表面需喷砂，并在24小时内使用。
+3镀途层后与长螺栓互配验收。 Sandblasting surfoce before use, ond use in 24 hours.
+Acceptonce check ofer plating cocting along with long bolt. 10楼头（XB000-1400A136） 3452.142.5×2.65-G）由供应商装配在螺检套上再发货，
+4材料： 调购HRC26-36，满EN10083，螺栓强度等级10级，符合GB/T3098.2， 需保证螺栓套气密性。
+Materil : tempering HRC26-36,acccrding to EN strergth grade 10,in accordonce with C3/T 3098.2. The p ug ond sealed circle (CB/T 3452.1 42.5
+5酸离保护：达克罗，盐筹要求：，皱层厚度大>8.6xm，镜后除氢 shiall be ossembled by lre supplier on the Inlerncl thread sleeve belore shipmenl,
+Corosion protection:Dacromct ond mect the 1000 hours salt sproy test,cooting thickness is >8.6um,climinate hycrogen after ensuring the cirtightness of the Internal thread sleeve.
+plating.
+6必须按CB/229微一40°C低是冲击测试，三个样品的Akv平考值>27J.只允许-个样品的AKv值低于27J，且不小于19J。
+Do the impoct vaue test with chorpy-V at -40°C occording to DIN EN ISO 10045,averoge volue over 3 con
+be allowed less thon 27J ond morc thon 19J.
+7运输和包装时防止表面碰伤，两边端面不允许有锯痕，表面缺陷符合GB/T5779.2 Surface impoct damcge not permissible during trcnsporation and pockoging,no saw trace on both end foce ,surface NZ CS s0sG 9 N0 未定义形工作达染 螺栓套 XB000-1400A231
+imperfections accorcing to ISO 6157-2. 设计ES93 核对CEKER 曾明位 20260210 20260210 20260210 Internol threod sleeve 42CMoA，10级 原本型V R 更哥 FES 重量 NT  18 比WSOALE
+将事S EW8 DEO 东方电气风电股份有限公司
+影准APFRVTR 鉴和 20260210 东方电气 DONGFANG ELECTRIC WIND POWER CO., LTD.
+8

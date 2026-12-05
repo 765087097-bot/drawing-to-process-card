@@ -1,0 +1,439 @@
+{
+ "来源": "nist",
+ "页": "nist-ctc-01-drawing-ea9e2041_p1",
+ "许可": "US government work (public domain)",
+ "来源URL": "https://www.innerscene.com/tools/library/drawings",
+ "识别方式": "pdf_text",
+ "尺寸": [
+  792.0,
+  612.0
+ ],
+ "字段候选": {},
+ "行数": 6,
+ "blocks": [
+  {
+   "text": "PMI",
+   "bbox": [
+    41.0,
+    326.7,
+    54.4,
+    348.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Complex",
+   "bbox": [
+    41.0,
+    351.5,
+    54.4,
+    399.1
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    41.0,
+    402.5,
+    54.4,
+    426.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Case",
+   "bbox": [
+    41.0,
+    429.2,
+    54.4,
+    457.4
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "1",
+   "bbox": [
+    41.0,
+    460.8,
+    54.4,
+    467.5
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Includes",
+   "bbox": [
+    26.4,
+    238.9,
+    39.9,
+    283.9
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Atomic",
+   "bbox": [
+    26.4,
+    287.3,
+    39.9,
+    324.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    26.4,
+    327.6,
+    39.9,
+    351.1
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Cases",
+   "bbox": [
+    26.4,
+    354.5,
+    39.9,
+    388.8
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    26.4,
+    392.1,
+    39.9,
+    396.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "1,",
+   "bbox": [
+    26.4,
+    399.5,
+    39.9,
+    409.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2,",
+   "bbox": [
+    26.4,
+    413.0,
+    39.9,
+    423.1
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "3,",
+   "bbox": [
+    26.4,
+    426.5,
+    39.9,
+    436.5
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "4,",
+   "bbox": [
+    26.4,
+    439.8,
+    39.9,
+    449.8
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "7,",
+   "bbox": [
+    26.4,
+    453.2,
+    39.9,
+    463.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "8,",
+   "bbox": [
+    26.4,
+    466.5,
+    39.9,
+    476.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "17,",
+   "bbox": [
+    26.4,
+    479.8,
+    39.9,
+    496.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "21,",
+   "bbox": [
+    26.4,
+    499.9,
+    39.9,
+    516.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "33,",
+   "bbox": [
+    26.4,
+    519.9,
+    39.9,
+    536.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "48",
+   "bbox": [
+    26.4,
+    539.9,
+    39.9,
+    553.3
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "NIST",
+   "bbox": [
+    568.6,
+    45.7,
+    591.1,
+    91.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PMI",
+   "bbox": [
+    568.6,
+    97.0,
+    591.1,
+    132.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    568.6,
+    138.4,
+    591.1,
+    177.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Models",
+   "bbox": [
+    568.6,
+    183.0,
+    591.1,
+    247.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    568.6,
+    253.4,
+    591.1,
+    260.1
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2012",
+   "bbox": [
+    568.6,
+    265.7,
+    591.1,
+    310.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    546.1,
+    45.7,
+    561.2,
+    72.2
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Model",
+   "bbox": [
+    546.1,
+    75.9,
+    561.2,
+    112.8
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "1",
+   "bbox": [
+    546.1,
+    116.5,
+    561.2,
+    124.1
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Rev",
+   "bbox": [
+    23.2,
+    722.6,
+    34.4,
+    740.4
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    23.2,
+    743.2,
+    34.4,
+    750.4
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "nist_ctc_01_asme1_rd",
+   "bbox": [
+    32.2,
+    760.8,
+    133.0,
+    772.0
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  }
+ ],
+ "lines": [
+  "PMI Complex Test Case 1",
+  "Includes Atomic Test Cases - 1, 2, 3, 4, 7, 8, 17, 21, 33, 48",
+  "NIST PMI Test Models - 2012",
+  "Test Model 1",
+  "Rev D",
+  "nist_ctc_01_asme1_rd"
+ ]
+}

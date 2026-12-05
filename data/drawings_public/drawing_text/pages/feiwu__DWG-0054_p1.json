@@ -1,0 +1,1051 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0054_p1",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  2481,
+  1754
+ ],
+ "字段候选": {
+  "材料标准": "GB/T 3",
+  "螺纹": "M42x980",
+  "图幅": "A3"
+ },
+ "行数": 29,
+ "blocks": [
+  {
+   "text": "2",
+   "bbox": [
+    602.7,
+    17.4,
+    624.0,
+    44.8
+   ],
+   "conf": 0.9987,
+   "src": "ocr"
+  },
+  {
+   "text": "5",
+   "bbox": [
+    1843.2,
+    17.4,
+    1863.3,
+    43.6
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "6",
+   "bbox": [
+    2255.9,
+    17.4,
+    2275.9,
+    43.6
+   ],
+   "conf": 0.9985,
+   "src": "ocr"
+  },
+  {
+   "text": "3",
+   "bbox": [
+    1020.4,
+    21.2,
+    1034.2,
+    39.9
+   ],
+   "conf": 0.9955,
+   "src": "ocr"
+  },
+  {
+   "text": "4",
+   "bbox": [
+    1431.8,
+    21.2,
+    1448.1,
+    39.9
+   ],
+   "conf": 0.9968,
+   "src": "ocr"
+  },
+  {
+   "text": "S1129703",
+   "bbox": [
+    1051.7,
+    203.1,
+    1240.5,
+    320.2
+   ],
+   "conf": 0.9984,
+   "src": "ocr"
+  },
+  {
+   "text": "S1129703",
+   "bbox": [
+    1680.7,
+    204.3,
+    1864.5,
+    317.7
+   ],
+   "conf": 0.9971,
+   "src": "ocr"
+  },
+  {
+   "text": "S1129703",
+   "bbox": [
+    433.9,
+    205.5,
+    610.2,
+    315.2
+   ],
+   "conf": 0.9776,
+   "src": "ocr"
+  },
+  {
+   "text": "00.8@",
+   "bbox": [
+    1066.7,
+    414.8,
+    1174.2,
+    449.7
+   ],
+   "conf": 0.8148,
+   "src": "ocr"
+  },
+  {
+   "text": "2xC2",
+   "bbox": [
+    512.7,
+    429.8,
+    575.2,
+    457.2
+   ],
+   "conf": 0.9576,
+   "src": "ocr"
+  },
+  {
+   "text": "M42-6g",
+   "bbox": [
+    241.3,
+    573.0,
+    290.1,
+    686.4
+   ],
+   "conf": 0.9979,
+   "src": "ocr"
+  },
+  {
+   "text": "M42-6g",
+   "bbox": [
+    1809.5,
+    573.0,
+    1849.5,
+    682.7
+   ],
+   "conf": 0.9944,
+   "src": "ocr"
+  },
+  {
+   "text": "3",
+   "bbox": [
+    951.6,
+    598.0,
+    976.6,
+    617.9
+   ],
+   "conf": 0.9943,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    2441.0,
+    642.8,
+    2461.0,
+    671.5
+   ],
+   "conf": 0.9966,
+   "src": "ocr"
+  },
+  {
+   "text": "8",
+   "bbox": [
+    20.0,
+    644.0,
+    38.8,
+    670.2
+   ],
+   "conf": 0.9819,
+   "src": "ocr"
+  },
+  {
+   "text": "3",
+   "bbox": [
+    949.1,
+    675.2,
+    980.4,
+    710.1
+   ],
+   "conf": 0.6072,
+   "src": "ocr"
+  },
+  {
+   "text": "Q",
+   "bbox": [
+    949.1,
+    708.8,
+    979.1,
+    735.0
+   ],
+   "conf": 0.6435,
+   "src": "ocr"
+  },
+  {
+   "text": "80+5",
+   "bbox": [
+    649.0,
+    786.1,
+    709.0,
+    829.7
+   ],
+   "conf": 0.7563,
+   "src": "ocr"
+  },
+  {
+   "text": "80+5",
+   "bbox": [
+    1470.6,
+    786.1,
+    1531.9,
+    829.7
+   ],
+   "conf": 0.8529,
+   "src": "ocr"
+  },
+  {
+   "text": "9+0 1",
+   "bbox": [
+    393.9,
+    788.6,
+    440.2,
+    824.7
+   ],
+   "conf": 0.6384,
+   "src": "ocr"
+  },
+  {
+   "text": "S=32",
+   "bbox": [
+    2122.1,
+    798.5,
+    2187.1,
+    830.9
+   ],
+   "conf": 0.9895,
+   "src": "ocr"
+  },
+  {
+   "text": "Producer stamp",
+   "bbox": [
+    87.5,
+    812.2,
+    310.1,
+    849.6
+   ],
+   "conf": 0.9866,
+   "src": "ocr"
+  },
+  {
+   "text": "Bolt Class",
+   "bbox": [
+    147.6,
+    843.4,
+    310.1,
+    879.5
+   ],
+   "conf": 0.9603,
+   "src": "ocr"
+  },
+  {
+   "text": "980±",
+   "bbox": [
+    1052.9,
+    859.6,
+    1102.9,
+    882.0
+   ],
+   "conf": 0.8665,
+   "src": "ocr"
+  },
+  {
+   "text": "在此标记螺柱等级",
+   "bbox": [
+    180.1,
+    877.0,
+    310.1,
+    905.7
+   ],
+   "conf": 0.9993,
+   "src": "ocr"
+  },
+  {
+   "text": "Tecnical Requirements:",
+   "bbox": [
+    91.3,
+    1102.5,
+    432.7,
+    1138.6
+   ],
+   "conf": 0.9803,
+   "src": "ocr"
+  },
+  {
+   "text": "技术要求：",
+   "bbox": [
+    88.8,
+    1133.6,
+    171.3,
+    1166.0
+   ],
+   "conf": 0.9995,
+   "src": "ocr"
+  },
+  {
+   "text": "I.Property class l0.9 according to",
+   "bbox": [
+    92.5,
+    1166.0,
+    620.2,
+    1198.4
+   ],
+   "conf": 0.9309,
+   "src": "ocr"
+  },
+  {
+   "text": "强度满足TS-001191510.9SE级；",
+   "bbox": [
+    118.8,
+    1192.2,
+    495.2,
+    1229.5
+   ],
+   "conf": 0.9526,
+   "src": "ocr"
+  },
+  {
+   "text": "tolerance grade B according to GB/T 3l03.|(id+ ISO 4759-l)",
+   "bbox": [
+    303.9,
+    1224.6,
+    1225.5,
+    1263.2
+   ],
+   "conf": 0.9022,
+   "src": "ocr"
+  },
+  {
+   "text": "未注公差满足GB/丨3丨03.丨（1SO°4759-丨）B级；",
+   "bbox": [
+    120.0,
+    1255.7,
+    651.5,
+    1291.8
+   ],
+   "conf": 0.9064,
+   "src": "ocr"
+  },
+  {
+   "text": "3.Threads rolled after heat treatment.",
+   "bbox": [
+    91.3,
+    1288.1,
+    677.8,
+    1321.7
+   ],
+   "conf": 0.9684,
+   "src": "ocr"
+  },
+  {
+   "text": "螺纹需要在热处理后加工；",
+   "bbox": [
+    120.0,
+    1320.5,
+    308.9,
+    1351.6
+   ],
+   "conf": 0.9843,
+   "src": "ocr"
+  },
+  {
+   "text": "protection:Delta Tone/Seal acc to lSO l2944 C4 high",
+   "bbox": [
+    273.9,
+    1350.4,
+    1086.7,
+    1386.5
+   ],
+   "conf": 0.9318,
+   "src": "ocr"
+  },
+  {
+   "text": "Ra6.3",
+   "bbox": [
+    1493.1,
+    1380.3,
+    1576.9,
+    1411.4
+   ],
+   "conf": 0.9852,
+   "src": "ocr"
+  },
+  {
+   "text": "表面防腐：达克罗，满足1SO丨2944C4-H要求；",
+   "bbox": [
+    121.3,
+    1384.0,
+    572.7,
+    1412.7
+   ],
+   "conf": 0.9441,
+   "src": "ocr"
+  },
+  {
+   "text": "the condition of butter lubrication，the torque coefficient shall",
+   "bbox": [
+    215.1,
+    1415.2,
+    1220.5,
+    1443.8
+   ],
+   "conf": 0.9526,
+   "src": "ocr"
+  },
+  {
+   "text": "according to the supplementaryspecification",
+   "bbox": [
+    122.5,
+    1446.3,
+    809.1,
+    1478.7
+   ],
+   "conf": 0.9667,
+   "src": "ocr"
+  },
+  {
+   "text": "Item no.:",
+   "bbox": [
+    1745.7,
+    1447.5,
+    1803.2,
+    1468.7
+   ],
+   "conf": 0.8522,
+   "src": "ocr"
+  },
+  {
+   "text": "Descriplion:",
+   "bbox": [
+    1988.3,
+    1448.8,
+    2063.3,
+    1466.2
+   ],
+   "conf": 0.9389,
+   "src": "ocr"
+  },
+  {
+   "text": "Security Leve1:",
+   "bbox": [
+    2320.9,
+    1450.0,
+    2411.0,
+    1467.5
+   ],
+   "conf": 0.9209,
+   "src": "ocr"
+  },
+  {
+   "text": "远景能源有限公司",
+   "bbox": [
+    1489.4,
+    1451.3,
+    1673.2,
+    1479.9
+   ],
+   "conf": 0.996,
+   "src": "ocr"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    21.3,
+    1463.7,
+    37.5,
+    1484.9
+   ],
+   "conf": 0.9902,
+   "src": "ocr"
+  },
+  {
+   "text": "ENCO P710425",
+   "bbox": [
+    1775.7,
+    1465.0,
+    1950.8,
+    1502.4
+   ],
+   "conf": 0.9281,
+   "src": "ocr"
+  },
+  {
+   "text": "M42x980×80/8010.9 SE",
+   "bbox": [
+    2098.3,
+    1475.0,
+    2309.7,
+    1499.9
+   ],
+   "conf": 0.9266,
+   "src": "ocr"
+  },
+  {
+   "text": "黄油润滑条件下扭矩系数应满足补充规范TS-7000790；",
+   "bbox": [
+    123.8,
+    1476.2,
+    586.5,
+    1504.9
+   ],
+   "conf": 0.9903,
+   "src": "ocr"
+  },
+  {
+   "text": "Confidentia",
+   "bbox": [
+    2308.4,
+    1478.7,
+    2417.2,
+    1499.9
+   ],
+   "conf": 0.9295,
+   "src": "ocr"
+  },
+  {
+   "text": "受控文件",
+   "bbox": [
+    1513.1,
+    1496.1,
+    1643.2,
+    1529.8
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "details according to ENViSiON Technical specificationfor",
+   "bbox": [
+    305.1,
+    1501.1,
+    1194.2,
+    1542.2
+   ],
+   "conf": 0.9309,
+   "src": "ocr"
+  },
+  {
+   "text": "Projestios methe",
+   "bbox": [
+    2318.4,
+    1503.6,
+    2417.2,
+    1527.3
+   ],
+   "conf": 0.8098,
+   "src": "ocr"
+  },
+  {
+   "text": "Stote:",
+   "bbox": [
+    1804.5,
+    1504.9,
+    1847.0,
+    1527.3
+   ],
+   "conf": 0.8896,
+   "src": "ocr"
+  },
+  {
+   "text": "We igh (Kg1:",
+   "bbox": [
+    1989.6,
+    1506.1,
+    2063.3,
+    1523.5
+   ],
+   "conf": 0.8726,
+   "src": "ocr"
+  },
+  {
+   "text": "Rev.:",
+   "bbox": [
+    1747.0,
+    1507.3,
+    1780.7,
+    1526.0
+   ],
+   "conf": 0.8301,
+   "src": "ocr"
+  },
+  {
+   "text": "Mofer iol:",
+   "bbox": [
+    2075.8,
+    1507.3,
+    2135.9,
+    1524.8
+   ],
+   "conf": 0.8764,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    1757.0,
+    1524.8,
+    1780.7,
+    1547.2
+   ],
+   "conf": 0.9649,
+   "src": "ocr"
+  },
+  {
+   "text": "40CrNiMoA",
+   "bbox": [
+    2153.4,
+    1524.8,
+    2237.2,
+    1549.7
+   ],
+   "conf": 0.9851,
+   "src": "ocr"
+  },
+  {
+   "text": "Approved",
+   "bbox": [
+    1807.0,
+    1526.0,
+    1885.8,
+    1550.9
+   ],
+   "conf": 0.992,
+   "src": "ocr"
+  },
+  {
+   "text": "9.53",
+   "bbox": [
+    2005.8,
+    1526.0,
+    2052.1,
+    1549.7
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "发放日期：2024年11月226",
+   "bbox": [
+    1454.3,
+    1536.0,
+    1704.4,
+    1568.4
+   ],
+   "conf": 0.9382,
+   "src": "ocr"
+  },
+  {
+   "text": "S",
+   "bbox": [
+    1059.2,
+    1538.5,
+    1080.4,
+    1560.9
+   ],
+   "conf": 0.93,
+   "src": "ocr"
+  },
+  {
+   "text": "high-duty Joints andSFasterners",
+   "bbox": [
+    125.1,
+    1541.0,
+    606.5,
+    1569.6
+   ],
+   "conf": 0.9482,
+   "src": "ocr"
+  },
+  {
+   "text": "Poge / of:",
+   "bbox": [
+    1990.8,
+    1553.4,
+    2054.6,
+    1574.6
+   ],
+   "conf": 0.9495,
+   "src": "ocr"
+  },
+  {
+   "text": "Creoted by / date:",
+   "bbox": [
+    1748.2,
+    1554.7,
+    1855.7,
+    1572.1
+   ],
+   "conf": 0.8586,
+   "src": "ocr"
+  },
+  {
+   "text": "The droving ond content is property of Eayision Energy LTD",
+   "bbox": [
+    2075.8,
+    1554.7,
+    2418.5,
+    1577.1
+   ],
+   "conf": 0.9252,
+   "src": "ocr"
+  },
+  {
+   "text": "fmoy saot be",
+   "bbox": [
+    2078.3,
+    1567.1,
+    2157.1,
+    1592.1
+   ],
+   "conf": 0.6828,
+   "src": "ocr"
+  },
+  {
+   "text": "其他未注信息符合远术规范TS-00丨丨915.",
+   "bbox": [
+    121.3,
+    1568.4,
+    509.0,
+    1600.8
+   ],
+   "conf": 0.9128,
+   "src": "ocr"
+  },
+  {
+   "text": "1/ 1",
+   "bbox": [
+    2017.1,
+    1573.4,
+    2049.6,
+    1597.0
+   ],
+   "conf": 0.8997,
+   "src": "ocr"
+  },
+  {
+   "text": "liangjun.hua",
+   "bbox": [
+    1749.5,
+    1575.9,
+    1860.8,
+    1597.0
+   ],
+   "conf": 0.8534,
+   "src": "ocr"
+  },
+  {
+   "text": "文控中心003",
+   "bbox": [
+    1520.6,
+    1577.1,
+    1636.9,
+    1603.3
+   ],
+   "conf": 0.9861,
+   "src": "ocr"
+  },
+  {
+   "text": "Responsible by / dote",
+   "bbox": [
+    1747.0,
+    1599.5,
+    1875.8,
+    1619.5
+   ],
+   "conf": 0.9115,
+   "src": "ocr"
+  },
+  {
+   "text": "Fornot:",
+   "bbox": [
+    1992.1,
+    1602.0,
+    2035.8,
+    1619.5
+   ],
+   "conf": 0.9294,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    1400.6,
+    1609.5,
+    1420.6,
+    1634.4
+   ],
+   "conf": 0.9918,
+   "src": "ocr"
+  },
+  {
+   "text": "29-0ct -24",
+   "bbox": [
+    1893.3,
+    1619.5,
+    1980.8,
+    1644.4
+   ],
+   "conf": 0.9145,
+   "src": "ocr"
+  },
+  {
+   "text": "A3",
+   "bbox": [
+    2014.6,
+    1619.5,
+    2043.3,
+    1644.4
+   ],
+   "conf": 0.9968,
+   "src": "ocr"
+  },
+  {
+   "text": "binbin.wangl",
+   "bbox": [
+    1749.5,
+    1623.2,
+    1857.0,
+    1644.4
+   ],
+   "conf": 0.8776,
+   "src": "ocr"
+  },
+  {
+   "text": "Envision",
+   "bbox": [
+    2187.1,
+    1624.4,
+    2409.7,
+    1678.0
+   ],
+   "conf": 0.999,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    1403.1,
+    1641.9,
+    1419.3,
+    1663.1
+   ],
+   "conf": 0.9937,
+   "src": "ocr"
+  },
+  {
+   "text": "Scole:",
+   "bbox": [
+    1987.1,
+    1646.9,
+    2032.1,
+    1669.3
+   ],
+   "conf": 0.9706,
+   "src": "ocr"
+  },
+  {
+   "text": "Approved by / dole:",
+   "bbox": [
+    1749.5,
+    1649.4,
+    1860.8,
+    1666.8
+   ],
+   "conf": 0.895,
+   "src": "ocr"
+  },
+  {
+   "text": "Anticorrosion",
+   "bbox": [
+    62.5,
+    1661.8,
+    162.6,
+    1688.0
+   ],
+   "conf": 0.9245,
+   "src": "ocr"
+  },
+  {
+   "text": "DCO/ECO NO.",
+   "bbox": [
+    1511.9,
+    1666.8,
+    1610.6,
+    1691.7
+   ],
+   "conf": 0.9468,
+   "src": "ocr"
+  },
+  {
+   "text": "Mor k",
+   "bbox": [
+    1391.8,
+    1669.3,
+    1436.8,
+    1691.7
+   ],
+   "conf": 0.9397,
+   "src": "ocr"
+  },
+  {
+   "text": "DATE",
+   "bbox": [
+    1661.9,
+    1669.3,
+    1705.7,
+    1693.0
+   ],
+   "conf": 0.9979,
+   "src": "ocr"
+  },
+  {
+   "text": "1 : 1",
+   "bbox": [
+    2019.6,
+    1669.3,
+    2045.8,
+    1690.5
+   ],
+   "conf": 0.7517,
+   "src": "ocr"
+  },
+  {
+   "text": "Counts",
+   "bbox": [
+    1434.3,
+    1670.5,
+    1499.4,
+    1691.7
+   ],
+   "conf": 0.9707,
+   "src": "ocr"
+  },
+  {
+   "text": "guang.yang",
+   "bbox": [
+    1747.0,
+    1670.5,
+    1845.7,
+    1695.5
+   ],
+   "conf": 0.9302,
+   "src": "ocr"
+  },
+  {
+   "text": "2",
+   "bbox": [
+    602.7,
+    1711.6,
+    622.8,
+    1740.3
+   ],
+   "conf": 0.9978,
+   "src": "ocr"
+  },
+  {
+   "text": "5",
+   "bbox": [
+    1842.0,
+    1711.6,
+    1864.5,
+    1741.5
+   ],
+   "conf": 0.9989,
+   "src": "ocr"
+  },
+  {
+   "text": "6",
+   "bbox": [
+    2255.9,
+    1711.6,
+    2275.9,
+    1740.3
+   ],
+   "conf": 0.9988,
+   "src": "ocr"
+  },
+  {
+   "text": "3",
+   "bbox": [
+    1016.7,
+    1712.9,
+    1036.7,
+    1740.3
+   ],
+   "conf": 0.9981,
+   "src": "ocr"
+  },
+  {
+   "text": "4",
+   "bbox": [
+    1430.6,
+    1714.1,
+    1449.3,
+    1739.1
+   ],
+   "conf": 0.9997,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "2 3 4 5 6",
+  "S1129703 S1129703 S1129703",
+  "2xC2 00.8@",
+  "M42-6g M42-6g",
+  "3",
+  "8 B",
+  "3",
+  "Q",
+  "Producer stamp 9+0 1 80+5 80+5 S=32",
+  "Bolt Class",
+  "980±",
+  "在此标记螺柱等级",
+  "Tecnical Requirements:",
+  "技术要求：",
+  "I.Property class l0.9 according to",
+  "强度满足TS-001191510.9SE级；",
+  "tolerance grade B according to GB/T 3l03.|(id+ ISO 4759-l)",
+  "未注公差满足GB/丨3丨03.丨（1SO°4759-丨）B级；",
+  "3.Threads rolled after heat treatment.",
+  "螺纹需要在热处理后加工；",
+  "protection:Delta Tone/Seal acc to lSO l2944 C4 high",
+  "表面防腐：达克罗，满足1SO丨2944C4-H要求； Ra6.3",
+  "the condition of butter lubrication，the torque coefficient shall",
+  "D according to the supplementaryspecification 黄油润滑条件下扭矩系数应满足补充规范TS-7000790； 远景能源有限公司 Item no.: ENCO P710425 Descriplion: M42x980×80/8010.9 SE Confidentia Security Leve1:",
+  "details according to ENViSiON Technical specificationfor 受控文件 Rev.: Stote: We igh (Kg1: Mofer iol: Projestios methe",
+  "其他未注信息符合远术规范TS-00丨丨915. high-duty Joints andSFasterners S 发放日期：2024年11月226 文控中心003 Creoted by / date: liangjun.hua B Approved Poge / of: 9.53 1/ 1 The droving ond content is property of Eayision Energy LTD fmoy saot be 40CrNiMoA",
+  "B Responsible by / dote binbin.wangl 29-0ct -24 Fornot: A3 Envision",
+  "Anticorrosion Mor k A Counts DCO/ECO NO. DATE guang.yang Approved by / dole: Scole: 1 : 1",
+  "2 3 4 5 6"
+ ]
+}

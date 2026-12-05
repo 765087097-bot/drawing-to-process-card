@@ -1,0 +1,28 @@
+【feiwu / DWG-0039_p2】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 变更 A
+----------------------------------------
+Revisions foｒ:
+(the list is indicative only)
+Rev A - New Drawing.
+ReVB－丨.取消外螺纹尖部圆角
+external thread
+2．技术要求变更
+２.Ｔechｎicaｌ ｒequiremenｔ cｈange
+3．材质变更 A
+3 Change
+4.公差调整
+4.Tolerance adjustment
+S1129703
+S1129
+FINEWORK
+2025.12.09
+外来文件
+远景能源有限公司 Item no. : Description: Security Level:
+ENVB1124089 Bolt sleeve Confidential
+受控文件 Rer. Stote: Weight (Kg): Moter iol: Projection metbod:
+发放日期：2025年12月06日 B Approved 13.09
+文控中心003 Created by / dofe: jindong.hul Poge / of: 2/2 permission of the owner. I1moy nolbe used,（opied or published without writfen The drawing and content is property of tnvision Energy LTD.
+B Responsible by / date: jian. 02-Dec-25 Format: A 4 Envision
+A Approved by/ date: Scole:
+Mar k Counts DCO/ECONO DATE weiliang.chen 04-Dec-25 1 : 2
+2

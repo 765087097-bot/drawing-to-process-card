@@ -1,0 +1,65 @@
+﻿文件,TEXT,DIMENSION,LINE,标题栏关键词,机械词,样本,状态
+a3-title-block-cad-block-60fcdc2e,0,0,0,0,0,,ok
+a4-symbol-caution-confined-space-178-x-254-mm-source-8cd50640,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-caution-hot-surface-178-x-254-mm-source-4898f31e,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-danger-high-voltage-178-x-254-mm-source-45bd786c,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-danger-overhead-load-178-x-254-mm-source-ff3da517,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-fire-extinguisher-location-wayfinding-33c4a3cd,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-information-staff-entrance-06a105ae,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-male-toilet-wayfinding-f38f8b50,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-mandatory-hearing-protection-sign-300-mm-disc-fc6cc32d,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-no-food-prohibition-sign-300-mm-disc-f5bd1171,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-no-phones-prohibition-sign-300-mm-disc-98f8041f,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-notice-keep-door-closed-b8b9bfb5,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-notice-switch-off-after-use-590f9b72,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-warning-high-voltage-254-x-356-mm-source-15f8c41b,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-warning-hot-surface-178-x-254-mm-source-a4e16eeb,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-warning-hot-surface-254-x-356-mm-source-27f2464a,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-warning-moving-machinery-254-x-356-mm-source-bd4948fc,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-warning-moving-machinery-356-x-508-mm-source-bcbdc8c2,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-warning-triangle-general-warning-29774af1,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+a4-symbol-warning-triangle-laser-beam-b52e7b05,1,2,0,0,0,MODEL SPACE 1:1 mm / ORIGINAL CC0 SYMBOL / INSERT AT FRAME LOWER LEFT,ok
+accessible-wc-plan-plumbing-and-hvac-cad-symbol-1f508a42,0,0,0,0,0,,ok
+adult-man-seated-plan-person-cad-block-f2f4eb4d,0,0,0,0,0,,ok
+adult-man-wheelchair-plan-person-cad-block-e0fc3ff3,0,0,0,0,0,,ok
+awning-window-1500-mm-cad-block-2de6f5ce,0,0,0,0,0,,ok
+bicycle-side-cad-block-d809975e,0,0,0,0,0,,ok
+campground-with-20-pitches-plan-and-section-640d3dbc,3,0,0,2,0,MAIN / Site plan / exactly 20 numbered pitches / MODEL 1:1 mm | PLAN / Section A-A / pitch profile / MODEL 1:1 mm | JUNCTION / Typical pitch P01 / access and clear spaces / MODEL 1:1 mm,ok
+close-coupled-wc-plan-plumbing-and-hvac-cad-symbol-ec340edd,0,0,0,0,0,,ok
+compass-north-arrow-cad-block-f4914d3b,0,0,0,0,0,,ok
+distribution-panel-cad-block-3b0b98ce,0,0,0,0,0,,ok
+door-frame-head-and-jamb-details-a81b360d,13,0,45,2,0,150 WALL | STOP / SEAL | 44 LEAF | JAMB / PLAN | 150 WALL | STOP / SEAL | 44 LEAF | HEAD / SECTION | PRESSED FRAME / NOMINAL 44 mm LEAF / 1:4 | Wall and leaf are cut short to enlarge the frame / stop ,ok
+dressing-table-plan-cad-block-4f02a242,0,0,0,0,0,,ok
+exit-sign-cad-block-259c22b1,0,0,0,0,0,,ok
+fire-alarm-beacon-cad-block-9b60ba0b,0,0,0,0,0,,ok
+fire-station-bay-plan-and-section-631c548f,3,0,0,2,0,MAIN / Fire station bay Plan / 2 apparatus positions / MODEL 1:1 mm | PLAN / Section A-A / drive-through bay / MODEL 1:1 mm | JUNCTION / Typical door front / clearance study / MODEL 1:1 mm,ok
+gate-valve-symbol-plumbing-and-hvac-cad-symbol-b8fefcfe,0,0,0,0,0,,ok
+globe-valve-symbol-plumbing-and-hvac-cad-symbol-e705ef90,0,0,0,0,0,,ok
+imperial-16ft-scale-bar-cad-block-e1f02bed,0,0,0,0,0,,ok
+intermediate-switch-cad-block-bad8d139,0,0,0,0,0,,ok
+linear-slot-diffuser-plumbing-and-hvac-cad-symbol-be125eb6,0,0,0,0,0,,ok
+microwave-plan-cad-block-1316c7ff,0,0,0,0,0,,ok
+natural-hedge-short-plan-cad-block-48871a7b,0,0,0,0,0,,ok
+nightstand-elevation-cad-block-deed688e,0,0,0,0,0,,ok
+older-man-seated-plan-person-cad-block-475beb92,0,0,0,0,0,,ok
+parking-layout-45-degree-cad-block-a6fa8cbc,0,0,0,0,0,,ok
+pivot-door-900-mm-cad-block-6a9a1a14,0,0,0,0,0,,ok
+plan-people-a3-sheet-people-cad-drawing-ae7d4ba5,0,0,0,0,0,,ok
+pocket-door-900-mm-cad-block-05363ab8,0,0,0,0,0,,ok
+rectangular-coffee-table-elevation-cad-block-15d86552,0,0,0,0,0,,ok
+revolving-door-2000-mm-cad-block-a09b3328,0,0,0,0,0,,ok
+round-deciduous-small-elevation-cad-block-4475e550,0,0,0,0,0,,ok
+rounded-stair-nosing-profile-795eb5e6,8,0,16,0,0,25 projection | 170 | 280 going | R8 eased edge | CLOSED RISER / ROUNDED NOSING | Rounded stair nosing profile | nosing_profile | CC0-1.0 | demand_batch_01 | MODEL SPACE 1:1 mm | PDF 1:2,ok
+sedan-plan-cad-block-88f1cd86,0,0,0,0,0,,ok
+shower-tray-threshold-waterproofing-detail-81f68af0,3,0,0,1,0,MAIN / Tiled tray threshold / raised curb / MODEL 1:1 mm | PLAN / Tray footprint and drainage direction / MODEL 1:1 mm | JUNCTION / Enlarged curb wrap and movement joints / MODEL 1:1 mm,ok
+single-door-800-mm-cad-block-522d9254,0,0,0,0,0,,ok
+slide-dimmer-cad-block-cdbd5e7f,0,0,0,0,0,,ok
+steel-purlin-cleat-detail-fe3040fe,3,0,0,3,2,MAIN / A-A: purlin and cleat section / MODEL 1:1 mm | PLAN / Web elevation / hole setting-out / MODEL 1:1 mm | JUNCTION / C-C: bolt and plate grip / MODEL 1:1 mm,ok
+television-outlet-cad-block-1891da40,0,0,0,0,0,,ok
+thatched-lapa-gazebo-plan-and-section-973ec705,3,0,0,2,0,MAIN / Plan / 8 x 6 m open lapa / MODEL 1:1 mm | PLAN / Section A-A / tied thatch frame / MODEL 1:1 mm | JUNCTION / Post shoe / raised timber seat / MODEL 1:1 mm,ok
+tiled-wet-room-floor-waterproofing-detail-e1c6162a,3,0,0,1,1,MAIN / Wet-room floor and linear channel / MODEL 1:1 mm | PLAN / Wet zone and outlet plan / MODEL 1:1 mm | JUNCTION / Enlarged bonded flange and drain outlet / MODEL 1:1 mm,ok
+torus-architrave-moulding-profile-and-1-m-extrusion-399e4412,0,0,0,0,0,,ok
+track-section-cad-block-0fc1b427,0,0,0,0,0,,ok
+two-way-switch-cad-block-18fec663,0,0,0,0,0,,ok
+vehicle-front-a3-sheet-cad-collection-ec01a65e,0,0,0,0,0,,ok
+window-jamb-plan-detail-insulated-cavity-a670c7c1,7,0,12,3,0,300 wall | 130 reveal | Insulated cavity closer | WINDOW JAMB / PLAN SECTION | Window jamb plan detail - insulated cavity | window_jamb | CC0-1.0 | demand_batch_01 | MODEL SPACE 1:1 mm | PDF 1:10,ok

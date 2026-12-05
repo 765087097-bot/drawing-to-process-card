@@ -1,0 +1,43 @@
+【feiwu / DWG-0007_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] e passivation/(flZnyc)) D
+[材料标准] GB/T1804
+[表面处理] 钝化
+[比例] 1:1
+[图幅] A4
+[通用公差] GB/T1804-m的要求
+----------------------------------------
+2 3 4
+B
+未注倒角1×45°
+A A
+B Sealing gland Dimensions no. table 密封堵头尺寸规格表 B
+Part no. 零件序号 A B C D E F 重量(KG) Weight
+001 37:0.3 11.5 30° Φ26±0.1 1.5 0.079
+002 04.20:3 11.5 30° Φ31.5±0.1 1.5 0.104
+技术要求：
+1.表面不得有毛刺、碰伤等缺陷；
+α）涂层厚度≥10μm，（涂锌片层并经铬酸盐钝化／（f(Znyc))
+b）盐雾试验≥1000h，表面无红锈；
+3、未注尺寸公差应符合GB/T1804-m的要求，未注形位公差应符合GB/T1184-H的要求。
+Instruction:
+1. There must be no defects such as burrs or bumps on the surface;
+2.Dacromet surface,according to GB/T18684-2002
+D a) coating thickness acuity≥Q, (zinc coating layer and the chromate passivation/(flZnyc)) D
+b) salt spray fest≥R, surface withoul red rust;
+3.Non dimensional folerances shall be in accordance with GB/T1804-m,
+and non geometric tolerances shall be in accordance with GB/T1184-H.
+注选用规格标记方法为：密封堵头 Φ42×7.5-002;
+含义为：密封堵头，直径Φ42，厚度为7.5，
+受搁变件 20190320 文计 更新堵头形式 王向连李国勇苏成动杨敬东 2019.3.10
+版次 说明 绘图 校对 审核 工艺标准化批准 日期
+Rev Description Dra'D Chk'D App'D Tec'DStan'DAuth’D Date
+本文件所含信息均为保密信息，仅供特殊用途使用。在没有得到中材科技风电叶片股份有限公司指定授权人的签字不允许透漏给第三方。
+Information Contained In This Document Shall Be Kept Confidential,Lsed Only For The Intended Purpose And
+Vot Be Disclosed To Third Parties Without Express Written Authorization Of Sinoma WindPower Blade Co.,Ltd.
+中材叶片 中材科技风电叶片股份有限公司
+Sinoma Wind Power Blade Co., Ltd.
+中国建材
+图纸名称 密封堵头 Project Name 项目名称 中材叶片通用件图纸 F
+Drawing Yame Sealing gland Drawing No. 图号
+材料Material 重量Weight 阶段Phase 比例Scale 1:1 页码Page 1/1 E
+1 2 3 4 A4

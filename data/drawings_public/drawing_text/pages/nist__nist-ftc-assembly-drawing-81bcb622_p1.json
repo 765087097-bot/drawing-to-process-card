@@ -1,0 +1,53 @@
+{
+ "来源": "nist",
+ "页": "nist-ftc-assembly-drawing-81bcb622_p1",
+ "许可": "US government work (public domain)",
+ "来源URL": "https://www.innerscene.com/tools/library/drawings",
+ "识别方式": "ocr(300dpi)",
+ "尺寸": [
+  3300,
+  2550
+ ],
+ "字段候选": {},
+ "行数": 3,
+ "blocks": [
+  {
+   "text": "O",
+   "bbox": [
+    1460.4,
+    1070.8,
+    1613.4,
+    1251.8
+   ],
+   "conf": 0.5105,
+   "src": "ocr"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    1477.0,
+    1421.1,
+    1600.1,
+    1568.8
+   ],
+   "conf": 0.6486,
+   "src": "ocr"
+  },
+  {
+   "text": "O",
+   "bbox": [
+    1457.1,
+    1744.8,
+    1623.4,
+    1922.5
+   ],
+   "conf": 0.5989,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "O",
+  "C",
+  "O"
+ ]
+}

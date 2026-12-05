@@ -1,0 +1,6 @@
+node_modules/
+.cf_token.txt
+.wrangler/
+login*.log
+card.html
+cookies.txt

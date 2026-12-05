@@ -1,0 +1,22 @@
+【feiwu / DWG-0047_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 为三元乙丙橡胶。
+[材料标准] GB/T5779
+[比例] 1:1
+----------------------------------------
+10.15.02788
+2023.11.23
+外来文件
+技术要求
+Technical requirements
+1, Tolerances without individual tolerance indications acc. to IS0 2768-1 1，未注公差的线性和角度尺寸的公差按照IS0 2768-1中m级执行，形状
+class m and IS0 2768-2 class H; 和位置公差按照IS0 2768-2中H级执行;
+2. Melting point ≥ 280 °℃, density 3. The surface shall be free of burrs, bumps and other defects, and 2、熔点≥280℃，密度为1
+shall meet the requirements of 3、表面不得有毛刺，碰伤等缺陷，应符合GB/T5779.3要求；
+4, A sealing ring with inner diameter of x wire diameter of
+is used, which is made of EPDM. 4，配套使用内径48.7mmx线径2.65mm密封圈，材质为三元乙丙橡胶。
+B This drawing is property of 螺套堵头-M42-PPS 10.15.02788 B
+Xin jiang Science & Technology Co.Ltd
+It is not allowed to copy it or to give it to others without the permission of the owner. 标记larb处数变更文件号Moifiatfin签字 Sin日期 Date 设计  Design 保积结 2023-09-11 Bolt sleeve 阶段标记 Phase mark重量 Weight比例 Scale 1:1
+All rights reserved. 图纸版权归属于新疆金风科技股份有限公司 工艺 Process  审核 校对 Check Review 史起锋 2023-09-11 2023-9-11 2023-09-11 PPS 第1页Sheet1共1页0f1
+未经所有者同意，任何人不得复制或传播! 标准化 Standard.
+批准Approve

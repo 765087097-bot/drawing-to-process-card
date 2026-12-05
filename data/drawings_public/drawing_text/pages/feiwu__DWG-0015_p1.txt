@@ -1,0 +1,39 @@
+【feiwu / DWG-0015_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料标准] GB/T
+3
+[表面处理] 喷砂
+[热处理] 调质
+[比例] 1:1
+----------------------------------------
+10.15.01868
+受控 361 艾郎受控： 秘密
+此文件仅供湖南飞沃新能源科技股份有限公司加工使用，任何形式的外泄，将追究法律责任！
+01
+00.3 B
+B +0.3
+59 Φ39
+艾郎料号：17999
+407±1.25
+技术要求
+Technical Requirements
+J向Jdirection 1、调质硬度按10级, 3098.2) ;
+1. Temper harness is 10 level, refer to IS0898-2(GB/T
+3:1 2、内表面达克罗处理，按照GB/T18684规定执行 3098.2);
+a)涂层厚度≥10μm； 2.Inner surface dacro coating. according to GB/T18684
+alcoating thickness ≥10μm ;
+b)盐雾试验≥1000h，表面无红锈； blsalt spray test >1000h,surface without red rust;
+3、按照GB/T229标准对成品做冲击试验：-40°℃：A/KV≥27J； 3. According to GB/T229 standard, finished product shock
+4、未注公差的线性和角度尺寸的公差按照ISO absorption function test:-40°c:A/KV>27J
+形状和位置公 2768-2中H级执行； 4.The tolerances of linear and angle size without marking
+refer to m level in IS0 2768-1, the shape and position refer
+7(间距) 5、对产品外观进仃有效的防护包装： to H level in IS0 2768-2;
+E 54 6、预埋前24小时内，外表面Sa2.5喷砂。 5. Effective protection packaging for product appearance. 6.Embedded within 24 hours before,outside the 风电科技发展 BRH
+K向K direction sand blasting Sa2.5.
+有限公司
+This drawing is property of 新疆金风科技股份有限公司 叶片预埋螺套 10.15.0
+Xinjiang Science & Technology Co.Ltd 受控 &Technology Co., Ltd
+It is nof allowed to copy it or to give it to others without the permission of the owner. 设计 Design CONTROLLED 保积佑 2020-02-12 Date Blade embedded bolt sleeve 阶段标记 Phase mark 4.28 比例 1:1.5
+All rights reserved. 图纸版权归属于新疆金风科技股份有限公司 校对 工艺 审核 Process Review Check 郝刘峰 李权舟 2020-02-14 2020-02-17 2020-02-19 DIN EN  第1页Sheet 共1页0f
+35 未经所有者同意，任何人不得复制或传播 标准化 Standard. 王肖虎 2020-02-20
+批准 Approve 陈余岳 2020-02-20
+4 6 Y

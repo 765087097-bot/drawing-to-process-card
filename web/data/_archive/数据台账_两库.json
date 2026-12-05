@@ -1,0 +1,752 @@
+{
+  "dev": {
+    "label": "开发库",
+    "projectRef": "kkjcrhhxpqixwcdqtuqi",
+    "rows": [
+      {
+        "drawingId": "e3a5413e-77dd-48c3-a77a-90655c380c24",
+        "drawingNo": "DWG-001",
+        "partName": "法兰盘",
+        "fileName": "演示样例_法兰盘_DWG-001.png",
+        "status": "confirmed",
+        "category": "法兰盘",
+        "fieldCount": 7,
+        "cards": [
+          {
+            "cardId": "4304d917-5b97-4ef7-a9e5-cd5679ec00f0",
+            "cardNo": "FW-DWG001-GK-001",
+            "status": "locked",
+            "steps": 9,
+            "createdBy": "seed-history"
+          }
+        ]
+      },
+      {
+        "drawingId": "bbc5d9e6-fd10-46f1-ad34-11d13e11ab26",
+        "drawingNo": "FLG-001",
+        "partName": "法兰盘",
+        "fileName": "FLG-001.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "96367d1e-c7d8-47e3-86d2-c6dc559f1d6e",
+            "cardNo": "2340-0001",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "b0a0dad1-78d4-42b9-9c1d-ae7df724407a",
+        "drawingNo": "FLG-002",
+        "partName": "法兰盘",
+        "fileName": "FLG-002.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "f8e91e11-0f88-4b46-ac28-80a0c0ae287d",
+            "cardNo": "2340-0002",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "2e8f55db-a635-41b6-8b55-4bf5e70942b0",
+        "drawingNo": "FLG-003",
+        "partName": "法兰盘",
+        "fileName": "FLG-003.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "f3626f12-1e4f-47b8-8650-651db8adb91e",
+            "cardNo": "2340-0003",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "57f86266-419f-4555-97ea-a52e483497dd",
+        "drawingNo": "FLG-004",
+        "partName": "法兰盘",
+        "fileName": "FLG-004.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "d9d9567a-a681-4182-a5c0-4596fef77764",
+            "cardNo": "2340-0004",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "7b854af4-7314-4d21-b081-74c2b763014e",
+        "drawingNo": "FLG-005",
+        "partName": "法兰盘",
+        "fileName": "FLG-005.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "05bbc16d-ebb9-4468-bd6d-0303a7ddbe6c",
+            "cardNo": "2340-0005",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "61b16d8f-b148-40dc-a18d-9806740705a0",
+        "drawingNo": "FLG-006",
+        "partName": "法兰盘",
+        "fileName": "FLG-006.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "0a9e4a5a-97bc-48b1-8cce-30ce4a102bce",
+            "cardNo": "2340-0006",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "94cf2f3c-1082-4a86-bda0-bc9454a4b79b",
+        "drawingNo": "FLG-007",
+        "partName": "法兰盘",
+        "fileName": "FLG-007.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "0d127f81-fe14-456c-a9c3-c57e5f264b57",
+            "cardNo": "2340-0007",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "4e946823-abdf-4d3c-bc37-c433607fef55",
+        "drawingNo": "FLG-008",
+        "partName": "法兰盘",
+        "fileName": "FLG-008.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "c181d07e-1a23-4ebd-9ec9-67a46094eda6",
+            "cardNo": "2340-0008",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "c101263a-d006-483f-b1da-cf41a32b5d8a",
+        "drawingNo": "FLG-009",
+        "partName": "法兰盘",
+        "fileName": "FLG-009.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "ef81b29a-d41a-4279-b576-3985464d2618",
+            "cardNo": "2340-0009",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "a0d06824-8ef2-4c15-b1f9-ebd89225f673",
+        "drawingNo": "FLG-010",
+        "partName": "法兰盘",
+        "fileName": "FLG-010.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "9a862fe7-3bc6-4863-b170-428146b8d2c0",
+            "cardNo": "2340-0010",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "29f11db1-0995-4c49-9345-17f6d84216d9",
+        "drawingNo": "FLG-011",
+        "partName": "法兰盘",
+        "fileName": "FLG-011.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "312c8330-f1e6-45b6-9ff9-3bed1abf76be",
+            "cardNo": "2340-0011",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "6354029a-77c1-4e4f-8a2c-4067980e7f68",
+        "drawingNo": "FLG-012",
+        "partName": "法兰盘",
+        "fileName": "FLG-012.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "18d94269-d8c1-444a-a453-fd356c320d39",
+            "cardNo": "2340-0012",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "94e70f10-7960-45ed-9884-b4f97ebe9624",
+        "drawingNo": "FLG-013",
+        "partName": "法兰盘",
+        "fileName": "FLG-013.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "3c5f58bc-b024-45c6-b4c1-97b66433e2f8",
+            "cardNo": "2340-0013",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "2fa39310-fc99-4741-8d29-fd5065b6549f",
+        "drawingNo": "FLG-014",
+        "partName": "法兰盘",
+        "fileName": "FLG-014.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "0a1088cf-184d-4d5c-9988-3ce4d07c399b",
+            "cardNo": "2340-0014",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "6af34d02-702d-4ca6-9de0-663aa94b36a9",
+        "drawingNo": "FLG-015",
+        "partName": "法兰盘",
+        "fileName": "FLG-015.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "08d77ff4-3efc-404e-817a-fd9b1b90a841",
+            "cardNo": "2340-0015",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "d9d4d81b-f9f6-4c4c-9a4e-0a0faa915c6e",
+        "drawingNo": "FLG-016",
+        "partName": "法兰盘",
+        "fileName": "FLG-016.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "2ce88f1b-b09f-4c18-aec0-83d804bfb85e",
+            "cardNo": "2340-0016",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "8e5d522a-36b6-4db8-99c1-a2a0fc5e4da2",
+        "drawingNo": "FLG-017",
+        "partName": "法兰盘",
+        "fileName": "FLG-017.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "0e6dc370-3b92-4f5a-b1ba-8073b37638a4",
+            "cardNo": "2340-0017",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "e163f4aa-61b8-4341-af57-da533025368f",
+        "drawingNo": "FLG-018",
+        "partName": "法兰盘",
+        "fileName": "FLG-018.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "03d762ef-6614-42a4-8621-f2fac33b298c",
+            "cardNo": "2340-0018",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "3ee83ceb-d92b-4aa4-8d85-9f5f5d3191a3",
+        "drawingNo": "FLG-019",
+        "partName": "法兰盘",
+        "fileName": "FLG-019.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "624a237d-ccc9-4f41-8b67-8b6ffd791b12",
+            "cardNo": "2340-0019",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "ea909d49-e427-4f2a-b05d-07a174e7e2aa",
+        "drawingNo": "FLG-020",
+        "partName": "法兰盘",
+        "fileName": "FLG-020.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "9e36fd96-b482-41d8-b31d-899d42af9a5a",
+            "cardNo": "2340-0020",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "6022452f-f202-4e88-97b5-817d903b5941",
+        "drawingNo": "FLG-021",
+        "partName": "法兰盘",
+        "fileName": "FLG-021.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "9f1442d1-9d15-436b-b7dd-840d5766a507",
+            "cardNo": "2340-0021",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "00fea4c1-054e-47cb-8488-589ca4dee3d5",
+        "drawingNo": "FLG-022",
+        "partName": "法兰盘",
+        "fileName": "FLG-022.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "78031d77-cb9f-4f00-a6fd-1b9ab1f47a05",
+            "cardNo": "2340-0022",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "f395527c-78df-40e4-ae85-7074b63ee864",
+        "drawingNo": "FLG-023",
+        "partName": "法兰盘",
+        "fileName": "FLG-023.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "17ff3072-c5cc-4f51-8917-93f7605bed46",
+            "cardNo": "2340-0023",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "cdacffff-1a14-4100-8992-d50364de74d1",
+        "drawingNo": "FLG-024",
+        "partName": "法兰盘",
+        "fileName": "FLG-024.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "14fe6797-b701-4bf9-a036-a636ac878784",
+            "cardNo": "2340-0024",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "55484cbc-c25c-4ccb-9016-7b94007b1727",
+        "drawingNo": "FLG-025",
+        "partName": "法兰盘",
+        "fileName": "FLG-025.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "d8a48e36-e54f-42c6-a165-55477530ec80",
+            "cardNo": "2340-0025",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "dafc5b0d-3517-4203-9558-561acff5c0ca",
+        "drawingNo": "FLG-026",
+        "partName": "法兰盘",
+        "fileName": "FLG-026.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "77214c79-4062-4e82-a4d7-b79b38f44e11",
+            "cardNo": "2340-0026",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "12ad2a36-15e5-4d7d-bd4c-6c28d353f22a",
+        "drawingNo": "FLG-027",
+        "partName": "法兰盘",
+        "fileName": "FLG-027.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "0d2658fc-404b-4984-b1f1-873aafe20a1b",
+            "cardNo": "2340-0027",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "00a71495-a9ee-4813-894e-5f1a3be35d7f",
+        "drawingNo": "FLG-028",
+        "partName": "法兰盘",
+        "fileName": "FLG-028.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "0b3db077-b41a-459e-9903-8902c205b12d",
+            "cardNo": "2340-0028",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "1a06acb7-fb6f-473e-9821-77e28a5cee70",
+        "drawingNo": "FLG-029",
+        "partName": "法兰盘",
+        "fileName": "FLG-029.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "7e8b253f-8d6a-47ca-b16b-e22c987d4821",
+            "cardNo": "2340-0029",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "d224d9ae-d8e8-4f31-bd8c-113f6147ac09",
+        "drawingNo": "FLG-030",
+        "partName": "法兰盘",
+        "fileName": "FLG-030.png",
+        "status": "reviewed",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "768302ab-fe11-4263-81c3-d3554081e282",
+            "cardNo": "2340-0030",
+            "status": "locked",
+            "steps": 0,
+            "createdBy": "calibration-seed"
+          }
+        ]
+      },
+      {
+        "drawingId": "5edcccaf-0ccb-4b89-b66c-60c15cd986a7",
+        "drawingNo": "FLG-034",
+        "partName": "法兰盘",
+        "fileName": "FLG-034_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "9ada5073-f9df-4dcf-aa57-71b9eea98e2f",
+            "cardNo": "2340-0034",
+            "status": "locked",
+            "steps": 10,
+            "createdBy": "pe01"
+          }
+        ]
+      },
+      {
+        "drawingId": "127ff286-1c9d-4648-b5ca-4eaa1b3d7e3d",
+        "drawingNo": "FLG-035",
+        "partName": "法兰盘",
+        "fileName": "FLG-035_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "5780b537-f243-408e-989d-7bdf0d0e5db0",
+            "cardNo": "2340-0035",
+            "status": "locked",
+            "steps": 9,
+            "createdBy": "pe01"
+          }
+        ]
+      },
+      {
+        "drawingId": "eb6168a5-3bfc-43ea-a0fa-4dd7b40b089b",
+        "drawingNo": "FLG-036",
+        "partName": "法兰盘",
+        "fileName": "FLG-036_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "e3d759b6-2dab-4423-8465-bdd72b939b66",
+            "cardNo": "2340-0036",
+            "status": "locked",
+            "steps": 8,
+            "createdBy": "pe01"
+          }
+        ]
+      },
+      {
+        "drawingId": "a49284f5-5ff9-4fcb-9bc4-f8122cf74cf9",
+        "drawingNo": "FLG-038",
+        "partName": "法兰盘",
+        "fileName": "FLG-038_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "067636f7-73c0-4263-a3e9-de58254dd0d3",
+            "cardNo": "2340-0037",
+            "status": "generated",
+            "steps": 10,
+            "createdBy": "pe01"
+          }
+        ]
+      }
+    ],
+    "orphanCards": [],
+    "byCategory": {
+      "法兰盘": {
+        "drawings": 35,
+        "fields": 755,
+        "cards": 35,
+        "steps": 46
+      }
+    }
+  },
+  "prod": {
+    "label": "生产库",
+    "projectRef": "ijxuflvmgwcggtpdzpaj",
+    "rows": [
+      {
+        "drawingId": "7f6a6fcc-0057-47b0-b9fb-a90f45ec16ac",
+        "drawingNo": "DWG-001",
+        "partName": "法兰盘",
+        "fileName": "演示样例_法兰盘_DWG-001.png",
+        "status": "confirmed",
+        "category": "法兰盘",
+        "fieldCount": 7,
+        "cards": [
+          {
+            "cardId": "69df559b-f851-4d00-b516-8b671995d109",
+            "cardNo": "FW-DWG001-GK-001",
+            "status": "exported",
+            "steps": 9,
+            "createdBy": "seed-history"
+          }
+        ]
+      },
+      {
+        "drawingId": "07bfaa13-f366-431a-9a3e-bc2d4b1be28a",
+        "drawingNo": "FLG-031",
+        "partName": "法兰盘",
+        "fileName": "FLG-031_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "08d1e052-48aa-4d69-8c72-498c7c4fff63",
+            "cardNo": "2340-0004",
+            "status": "locked",
+            "steps": 11,
+            "createdBy": "pe01"
+          }
+        ]
+      },
+      {
+        "drawingId": "9d10d76e-97ad-4ca7-aa93-b641608e0611",
+        "drawingNo": "FLG-032",
+        "partName": "法兰盘",
+        "fileName": "FLG-032_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "b8de534f-f4a5-40ec-a482-938690720c13",
+            "cardNo": "2340-0007",
+            "status": "locked",
+            "steps": 11,
+            "createdBy": "pe01"
+          }
+        ]
+      },
+      {
+        "drawingId": "84e375ac-5a98-4641-ba05-cdc7393548cc",
+        "drawingNo": "FLG-033",
+        "partName": "法兰盘",
+        "fileName": "FLG-033_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "b57d96d5-7170-478f-ae4c-8b43e4417c62",
+            "cardNo": "2340-0006",
+            "status": "locked",
+            "steps": 10,
+            "createdBy": "pe01"
+          }
+        ]
+      },
+      {
+        "drawingId": "55274be7-4c4d-4619-b8ad-d22f4203091d",
+        "drawingNo": "FLG-037",
+        "partName": "法兰盘",
+        "fileName": "FLG-037_演示图.png",
+        "status": "card_generated",
+        "category": "法兰盘",
+        "fieldCount": 22,
+        "cards": [
+          {
+            "cardId": "43d6f8bc-c08c-410b-af9d-dd80307e5bae",
+            "cardNo": "2340-0008",
+            "status": "generated",
+            "steps": 11,
+            "createdBy": "pe01"
+          }
+        ]
+      }
+    ],
+    "orphanCards": [],
+    "byCategory": {
+      "法兰盘": {
+        "drawings": 5,
+        "fields": 95,
+        "cards": 5,
+        "steps": 52
+      }
+    }
+  }
+}

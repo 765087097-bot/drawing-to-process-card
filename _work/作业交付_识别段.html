@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>作业交付：识别段</title>
+<style>
+  @page { size: A4; margin: 18mm 16mm; }
+  * { box-sizing: border-box; }
+  body { font-family: "Microsoft YaHei", "Segoe UI", sans-serif; font-size: 10.5pt; line-height: 1.65; color: #1f2328; margin: 0; }
+  h1 { font-size: 19pt; color: #0b3d6b; border-bottom: 3px solid #0b3d6b; padding-bottom: 6px; margin: 0 0 12px; }
+  h2 { font-size: 14pt; color: #0b3d6b; margin: 22px 0 8px; border-left: 5px solid #2f7dc0; padding-left: 8px; }
+  h3 { font-size: 11.5pt; color: #24476b; margin: 16px 0 6px; }
+  p { margin: 6px 0; }
+  blockquote { margin: 10px 0; padding: 8px 12px; background: #f2f7fc; border-left: 4px solid #7aaed6; color: #33475b; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0 12px; font-size: 9.5pt; page-break-inside: auto; }
+  th, td { border: 1px solid #c9d4de; padding: 5px 7px; vertical-align: top; text-align: left; word-break: break-all; }
+  th { background: #eaf2f9; font-weight: 600; }
+  tr { page-break-inside: avoid; }
+  code { font-family: Consolas, "Courier New", monospace; background: #f3f4f6; padding: 1px 4px; border-radius: 3px; font-size: 9pt; }
+  pre { background: #f6f8fa; border: 1px solid #e1e4e8; border-radius: 4px; padding: 9px 12px; font-size: 8.8pt; line-height: 1.45; page-break-inside: avoid; overflow: hidden; }
+  pre code { background: none; padding: 0; font-size: 8.8pt; }
+  ul, ol { padding-left: 22px; margin: 6px 0; }
+  li { margin: 3px 0; }
+  hr { border: none; border-top: 1px solid #d0d7de; margin: 18px 0; }
+  a { color: #2f7dc0; text-decoration: none; }
+</style></head><body>
+<h1>作业交付：跑通的那一步智能体 · 原型范围 · 本次交付段</h1>
+<blockquote>
+<p>课题：AI 客户图纸识别与工序卡草稿生成
+交付日期：2026-11-25
+一句话结论：<strong>本次只交付「图纸上传 → OCR → 字段抽取 → 证据回填 → 人工核对」这一段</strong>；它是一个受限智能体（单步结构化生成 + 确定性校验 + 人必须在环），不是全流程自动工艺员。后续的出卡、规则校验、三级签审、锁定导出在系统里已实现，但不在本次作业的验收范围。</p>
+</blockquote>
+<hr />
+<h2>一、已跑通的那一步智能体 + 证据</h2>
+<h3>1.1 它到底做了什么（边界先讲清）</h3>
+<table class="t">
+<thead>
+<tr>
+<th>项目</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>是不是"智能体"</td>
+<td>是<strong>受限智能体</strong>：一次请求内完成"取文件 → OCR → 结构化抽取（含第二遍尺寸补抽）→ 证据回填 → 落库"。没有自主多轮决策、不调用外部工具链、不自动放行</td>
+</tr>
+<tr>
+<td>输入</td>
+<td>客户图纸 PDF / PNG / JPG（脱敏样例 3 张）</td>
+</tr>
+<tr>
+<td>输出</td>
+<td><code>drawing_fields</code> 字段行：值、原文、置信度、页码、bbox、是否关键字段、复核状态</td>
+</tr>
+<tr>
+<td>人在哪</td>
+<td>关键字段永不放行；无证据的值置信度压到 0.5；核对页必须逐项确认/改正/标注"图上无此项"</td>
+</tr>
+<tr>
+<td>不允许</td>
+<td>编造图上没有的值；缺数量不默认 1；缺单位不默认 mm；关键字段不由 AI 最终确认</td>
+</tr>
+</tbody>
+</table>
+<h3>1.2 编排链路（本次已跑通的这一段）</h3>
+<pre><code>上传图纸 (PDF/图片)
+   │
+   ├─ Next.js API: POST /api/drawings/[id]/parse
+   │
+   ├─ ① OCR 微服务  FastAPI 127.0.0.1:8001
+   │     · PDF 有文本层 → 直接取词
+   │     · 扫描件/图片 → RapidOCR(PP-OCRv4)；大图按 1500px 分块、每块 2 倍放大，重叠 300px
+   │     · 输出：文本块 + bbox + 置信度（按阅读顺序）
+   │
+   ├─ ② DeepSeek 结构化抽取（第一遍：全字段）
+   │     · 输入：带行号的 OCR 文本（上限 14000 字符，超限优先丢低置信度行）
+   │     · 输出：严格 JSON；只允许字段字典内的键
+   │
+   ├─ ③ 第二遍：只抽尺寸（补第一遍漏掉的无公差尺寸）
+   │     · 与第一遍按「公称值 + 上下偏差」去重合并，重排 seq
+   │     · 失败只告警，不影响主流程
+   │
+   ├─ ④ 服务端硬校验（防幻觉，不靠 prompt）
+   │     · 值必须在 OCR 文本块里找得到证据 → 回填 bbox / 页码
+   │     · 找不到证据 → 置信度 ≤ 0.50，标注&quot;可能是模型推断&quot;
+   │     · 按几何邻近过滤被误当尺寸的位号/编号孤立整数
+   │     · 比例、单位制式做确定性交叉核对
+   │
+   └─ ⑤ 落库 + 分流
+         · 清旧字段 → 写新字段；图纸状态 parsed
+         · 自动 / 标黄 / 强制人工 三档分流
+         · 每次 AI 调用写 ai_logs（模型、token、耗时、成本、脱敏报文）
+</code></pre>
+<p>对应代码位置：</p>
+<ul>
+<li>路由与编排：<code>web/app/api/drawings/[id]/parse/route.ts</code></li>
+<li>字段字典与两套 prompt：<code>web/lib/ai/fields.ts</code></li>
+<li>后处理与防幻觉：<code>web/lib/ai/extract.ts</code></li>
+<li>OCR 服务：<code>services/ocr/main.py</code></li>
+</ul>
+<h3>1.3 现场跑通结果（2026-11-25 实测）</h3>
+<table class="t">
+<thead>
+<tr>
+<th>图纸</th>
+<th>drawing_id</th>
+<th>字段数</th>
+<th>尺寸行</th>
+<th>平均置信度</th>
+<th>解析耗时</th>
+<th>结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BD-001558/B2</td>
+<td><code>3f713b5a-…-2822a22b893a</code></td>
+<td>37</td>
+<td>24</td>
+<td>0.781</td>
+<td>48.4s</td>
+<td>成功</td>
+</tr>
+<tr>
+<td>RJ-M36 Insert（DWG-0002）</td>
+<td><code>453dd212-…-5fb2a4093849</code></td>
+<td>26</td>
+<td>13</td>
+<td>0.762</td>
+<td>31.4s</td>
+<td>成功</td>
+</tr>
+<tr>
+<td>RJ-M36 Insert（DWG-0003）</td>
+<td><code>cbdca627-…-9b224e3da8c1</code></td>
+<td>24</td>
+<td>12</td>
+<td>0.709</td>
+<td>35.8s</td>
+<td>成功</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>2026-11-25 轮换 DeepSeek 密钥后，三张图已用新密钥重新解析并通过（每次解析产生 3 条 <code>ai_logs</code>）。同一图纸两次解析的字段数会因模型返回不同有 ±1～2 条波动，属正常范围。</p>
+</blockquote>
+<p>复现命令（本机）：</p>
+<pre><code class="language-powershell"># 1) OCR 服务
+cd services/ocr
+python -m uvicorn main:app --host 127.0.0.1 --port 8001
+
+# 2) Web 生产模式
+cd web
+npm run build
+npm start
+
+# 3) 重解析一张图纸（口令走 Basic Auth，不写入文档）
+curl.exe -u &quot;guest:&lt;内网口令&gt;&quot; -X POST http://127.0.0.1:3000/api/drawings/&lt;drawing_id&gt;/parse
+
+# 4) 重算指标
+node _work/gt/score_accuracy.mjs
+node _work/gt/dim_recall.mjs
+</code></pre>
+<h3>1.4 证据清单（可当场复核）</h3>
+<table class="t">
+<thead>
+<tr>
+<th>证据</th>
+<th>内容</th>
+<th>在哪看</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AI 调用流水</td>
+<td>每次解析 3 条：<code>ocr</code> + <code>extract</code>（全字段）+ <code>extract</code>（第二遍尺寸）；含 model、token、耗时、成本、完整 prompt 与返回</td>
+<td>Supabase 表 <code>ai_logs</code>，按 <code>trace_id</code> 查</td>
+</tr>
+<tr>
+<td>本次 trace 样例</td>
+<td><code>trace_id = 848c9a7b-3835-47ca-8fc1-92536b716e4a</code>（BD 最后一次解析）</td>
+<td><code>ai_logs.trace_id</code></td>
+</tr>
+<tr>
+<td>字段与证据坐标</td>
+<td>每条字段带 <code>raw_text</code>、<code>confidence</code>、<code>page_no</code>、<code>bbox</code></td>
+<td>表 <code>drawing_fields</code>；核对页可见</td>
+</tr>
+<tr>
+<td>四项准确率</td>
+<td>K1 严格 54.2%、全字段严格 61.0%、漏检 21.3%、编造 0%</td>
+<td><code>_work/gt/accuracy_result.json</code>，跑 <code>score_accuracy.mjs</code> 可复现</td>
+</tr>
+<tr>
+<td>尺寸召回</td>
+<td>合计 65.5%（BD 84%、RJ 46.7% / 53.3%）</td>
+<td><code>_work/gt/dim_recall.json</code></td>
+</tr>
+<tr>
+<td>功能验收</td>
+<td>规则矩阵 54 次判定；签审 29/29；导出 16/16；信任闭环 14/14；修正/澄清 7/7</td>
+<td><code>docs/D2_场景蓝图8块.md</code> 第 8 块</td>
+</tr>
+<tr>
+<td>页面入口</td>
+<td>上传页 / 核对页 / 指标看板</td>
+<td><code>http://192.168.3.15:3000</code>（Basic Auth）</td>
+</tr>
+</tbody>
+</table>
+<h3>1.5 证据的诚实边界</h3>
+<ol>
+<li>目前 105 条 GT 标签是 <strong>AI 预填 + AI 复核</strong>，不是独立人工真值；要作为对外准确率，必须完成人工盲标 + K1 复核。</li>
+<li>三张图纸为脱敏样例，指标是<strong>功能验收</strong>，不是生产绩效，不能宣称"效率提升 X%"。</li>
+<li>RJ 两张的尺寸漏检主要受 OCR 限制（<code>34±0.075</code>、<code>Ø64</code>、<code>R6±0.025</code>、<code>15</code>、<code>27</code>、<code>5°</code> 在 2 倍 / 3 倍 / 分块三种方式下均识别不出），不是提示词问题。</li>
+<li>演示环境无 SSO，签审人姓名为手输，不具法律效力。</li>
+<li>准确率随模型版本与单次调用有 ±1～2 个百分点波动（temperature=0 也不保证完全确定性）；本文数字为 2026-11-25 密钥轮换后的实测值。</li>
+</ol>
+<hr />
+<h2>二、原型范围与主流程</h2>
+<h3>2.1 原型范围（一个场景、一个使用者、一个任务）</h3>
+<p><strong>场景边界</strong>：工艺员把客户图纸变成可签审的工序卡草稿。不含报价、排产执行、采购、CAD 自动建模。</p>
+<p><strong>做</strong></p>
+<ul>
+<li>图纸上传与版本管理（PDF / 图片，单页起）</li>
+<li>OCR + 字段抽取 + 证据回填 + 三档分流</li>
+<li>字段人工核对（确认 / 改正 / "图上无此项"）</li>
+<li>用已确认字段 + 相似历史卡 + 设备清单生成工序卡草稿</li>
+<li>逐道工序编辑与确认（依据可见；无依据必须确认）</li>
+<li>规则校验 R01–R18（确定性程序，不是 AI）</li>
+<li>"无法判定"逐项人工确认（人 + 理由）</li>
+<li>三级签审（提交 ≠ 审核 ≠ 批准）、驳回重提、锁定哈希、改版</li>
+<li>导出 CSV / 打印，导出前校验哈希</li>
+<li>指标看板、修正台账、澄清清单</li>
+</ul>
+<p><strong>不做</strong></p>
+<ul>
+<li>AI 直接下发工序卡、替代签审</li>
+<li>AI 定价、承诺交期</li>
+<li>没有数据源的项靠猜（只允许标"无法判定"并交人）</li>
+<li>订单 / BOM / 工单 / 报价 / 设备台账（无表、无数据，不实现）</li>
+</ul>
+<h3>2.2 主流程（系统中已实现的全链路）</h3>
+<pre><code>上传图纸
+  → OCR + 字段抽取
+  → 字段复核（自动 / 标黄 / 强制人工；空值必须显式&quot;图上无此项&quot;）
+  → 生成工序卡草稿（相似历史卡 + 设备清单 + 修正提醒）
+  → 逐道工序编辑 / 确认
+  → 规则校验 R01–R18
+  → &quot;无法判定&quot;逐项确认（人 + 理由，依据变化自动失效）
+  → 提交审核 → 通过 / 驳回 → 批准 / 锁定（写哈希）
+  → 导出 CSV / 打印（校验哈希）
+  → 驳回重提；锁定后改版（card_version+1，旧版只读）
+</code></pre>
+<p>状态机：<code>draft/generated/editing/rejected → pending_review → pending_approve → locked</code>；<code>locked/exported → 改版新建</code>。</p>
+<p>硬约束：提交人 ≠ 审核人 ≠ 批准人；驳回必须写理由；提交后规则结论冻结；锁定后内容不可改。</p>
+<h3>2.3 角色与数据（本原型已落地）</h3>
+<table class="t">
+<thead>
+<tr>
+<th>角色</th>
+<th>能做什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>工艺员 author</td>
+<td>上传、核对字段、编辑并确认工序、确认"无法判定"、提交审核</td>
+</tr>
+<tr>
+<td>工艺审核员 reviewer</td>
+<td>审核工序与规则结论，通过或驳回（不能是提交人）</td>
+</tr>
+<tr>
+<td>批准人 approver</td>
+<td>批准后锁定（不能是审核人）</td>
+</tr>
+<tr>
+<td>质检 / 车间</td>
+<td>打印 / 导出锁定版，按卡检验</td>
+</tr>
+<tr>
+<td>管理者</td>
+<td>指标看板、修正台账、澄清清单</td>
+</tr>
+</tbody>
+</table>
+<p>核心表：<code>drawings</code>、<code>drawing_fields</code>、<code>process_rules</code>、<code>process_cards</code>、<code>process_steps</code>、<code>card_signoffs</code>、<code>ai_logs</code>；派生视图：<code>v_field_accuracy</code>、<code>v_drawing_overview</code>、<code>match_similar_cards</code>。</p>
+<hr />
+<h2>三、这一次只做哪一段</h2>
+<h3>3.1 本次交付段（作业验收范围）</h3>
+<p><strong>只做第 1 段：图纸识别与字段抽取（含证据与人工核对入口）。</strong></p>
+<pre><code>上传 → OCR → 第一遍全字段抽取 → 第二遍尺寸补抽 → 证据回填/过滤 → 落库分流 → 核对页
+</code></pre>
+<p>这一段之外的出卡、规则、签审、导出，系统中已实现并可演示，但<strong>不作为本次作业的交付物与验收口径</strong>。</p>
+<h3>3.2 本次交付物</h3>
+<table class="t">
+<thead>
+<tr>
+<th>交付物</th>
+<th>路径 / 形式</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>可运行系统（识别段）</td>
+<td><code>http://192.168.3.15:3000</code>（Basic Auth）</td>
+</tr>
+<tr>
+<td>识别段代码</td>
+<td><code>web/app/api/drawings/[id]/parse/route.ts</code>、<code>web/lib/ai/fields.ts</code>、<code>web/lib/ai/extract.ts</code>、<code>services/ocr/main.py</code></td>
+</tr>
+<tr>
+<td>AI 调用台账</td>
+<td><code>ai_logs</code>（每次解析 3 条，可按 trace_id 追溯）</td>
+</tr>
+<tr>
+<td>准确率与召回证据</td>
+<td><code>_work/gt/accuracy_result.json</code>、<code>_work/gt/dim_recall.json</code></td>
+</tr>
+<tr>
+<td>三张样图与 GT</td>
+<td><code>AI原生人才计划/…/图纸图像</code>、<code>_work/gt/*.csv</code></td>
+</tr>
+<tr>
+<td>说明文档</td>
+<td>本文 + <code>docs/D2_场景蓝图8块.md</code></td>
+</tr>
+</tbody>
+</table>
+<h3>3.3 验收标准（本段）</h3>
+<ol>
+<li>三张脱敏图纸均能上传并解析成功，状态进入 <code>parsed</code>；</li>
+<li>每条字段都有原文、置信度、页码和 bbox；找不到证据的必须降置信度并提示人工；</li>
+<li>关键字段（材料、版本、粗糙度、螺纹、数量、单位制式）永不被自动放行；</li>
+<li>每次 AI 调用在 <code>ai_logs</code> 有记录，可按 trace_id 复现完整 prompt 与返回；</li>
+<li>指标可一键复算：K1 / 全字段 / 漏检率 / 编造率；尺寸召回单独可算；</li>
+<li>核对页能完成"确认 / 改正 / 图上无此项"三种动作并留痕。</li>
+</ol>
+<h3>3.4 本次明确不做（避免范围蔓延）</h3>
+<ul>
+<li>不追求 90% 以上的尺寸召回（RJ 受 OCR 限制，当前 46.7%–53.3%；换更强 OCR/VLM 另立任务）；</li>
+<li>不把 AI 预填标签当作人工真值对外发布；</li>
+<li>不交付生产级基线（无 20–30 张真实图纸的人工耗时/改错记录）；</li>
+<li>不承诺签审法律效力（无 SSO）。</li>
+</ul>
+</body></html>

@@ -1,0 +1,33 @@
+【feiwu / DWG-0008_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] Material 数量 QTY. 1 1 1 单重Single总重Total 质
+[材料标准] GB/T3452
+[螺纹] M36X364
+[表面处理] 喷砂
+[比例] 1:2
+[图幅] A4
+----------------------------------------
+2 6
+出厂编号
+3:1
+Manufacturing_No.
+螺套等级 生产厂家
+Strength Level Manufacturer
+B B
+B
+3
+预埋螺套组件尺寸规格表
+Bushing module Dmensions no. toble
+Dimensions no. 规格序号 A B C D E F G H
+001 364 65 M36 120 042X7.5-002 M36X364-001
+D 003 006 007 008 010 362.5 362.5 322.5 362.5 364 ?65 65 63 63 55 M36 M36 M36 M36 M30 110.5 110. 5 110.5 80 120 04,2005 42X7.5-002 42X7.5-002 42X7.5-002 Φ42X7.5-002 37X7.5-001 36.5X2.65-A-S M36X362.5-003 M36X3625-006 M36X362.5-007 M30X322.5-008 M36X364-010 件号 I t em. no. 2 3 1 GB/T3452.1-2005 Dwg. no. or stand. no. 图号或标准号 O形圈G 0-ringG 密封堵头F Seoling qiand F 预埋螺套H BushingH 名称及规格 Name & Size 42CrMoA 三元乙丙橡胶 材料 Material 数量 QTY. 1 1 1 单重Single总重Total 质量 Mass (kg) Remarks 备注
+技术要求： 版次 A4 更新密封方式、螺套规格和标识位置 说明 绘图 校对
+1.将部2和件3压入件1中，通过过盈配合方式达到密封效果； Rev Description Dra'D Chk'D App'D
+2.保证气密性良好，保证无漏胶漏气；
+3.预埋前24小时内，外表面（除图示左侧端面）喷砂Sa2.5，喷砂完成后表面粗糙度上限值Ra12.5，下限值Ra6.3。
+Instruction:
+1. Press the department 2 and 3 into 1, achieving the sealing effect by the interference fit; 天顺风能 TITAN WIND 濮阳天顺风电叶片有限公司
+L 3. Embedded within 24 hours before, the outer surface sand blasting 2. To ensure good air tightness, ensure no resin and air leakage; (except the leff side of the face in the drawing) 图纸名称 预埋螺套组件 Project Name 项目名称 运达80.5根部预埋件 F
+after completion of sandblasting surface roughness Ra max 12.5 and Ra min 6.3. Draing Name Bushing module 图号
+Drawing No.
+材料Material 重量Weight 阶段Phase 比例Scale 1:2 页码Page 1/1
+2 3 4 5 6 7 8 A3

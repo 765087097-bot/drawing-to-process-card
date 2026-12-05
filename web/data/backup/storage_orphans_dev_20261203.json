@@ -1,0 +1,43 @@
+{
+  "env": "dev",
+  "projectRef": "kkjcrhhxpqixwcdqtuqi",
+  "bucket": "drawings",
+  "date": "20261203",
+  "orphans": [
+    {
+      "path": "3a33afc5-e51f-4420-9104-623fdf486060/DWG-0001_p1.png",
+      "size": 1108110,
+      "updated": "2026-11-27T16:43:31.287Z"
+    },
+    {
+      "path": "3e930b0a-64eb-4ca5-a488-d029e1348c4c/DWG-0011_p1.png",
+      "size": 829728,
+      "updated": "2026-11-28T04:04:36.148Z"
+    },
+    {
+      "path": "5fbb04ae-7c6a-4cae-872c-f1f6cda4566b/DWG-0012_p1.png",
+      "size": 1118127,
+      "updated": "2026-11-27T19:26:24.964Z"
+    },
+    {
+      "path": "63ed5815-23d4-4093-ba8e-98963daff609/DWG-0006_p1.png",
+      "size": 912052,
+      "updated": "2026-11-27T16:45:04.982Z"
+    },
+    {
+      "path": "75bfd9f3-9fac-495e-94bd-7823a85b0ac2/DWG-0010_p1.png",
+      "size": 477328,
+      "updated": "2026-11-28T01:01:20.703Z"
+    },
+    {
+      "path": "866e50e9-6a9f-404a-a97c-5cc1fd9183ca/DWG-0020_p1.png",
+      "size": 292832,
+      "updated": "2026-11-28T03:54:08.482Z"
+    },
+    {
+      "path": "974f656d-99fe-4e5c-afdd-ccf9aa2e3435/DWG-0006_p1.png",
+      "size": 912052,
+      "updated": "2026-11-27T18:41:56.565Z"
+    }
+  ]
+}

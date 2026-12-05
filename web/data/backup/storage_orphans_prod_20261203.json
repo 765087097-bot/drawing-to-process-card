@@ -1,0 +1,33 @@
+{
+  "env": "prod",
+  "projectRef": "ijxuflvmgwcggtpdzpaj",
+  "bucket": "drawings",
+  "date": "20261203",
+  "orphans": [
+    {
+      "path": "2026/11/1d249a6599d04917-DWG-0052_p1.png",
+      "size": 359563,
+      "updated": "2026-11-13T16:35:27.827Z"
+    },
+    {
+      "path": "2026/11/90e05831b8234c8a-e2e-1794586979551.png",
+      "size": 70,
+      "updated": "2026-11-13T16:23:02.049Z"
+    },
+    {
+      "path": "3f713b5a-bb9e-460c-a25d-2822a22b893a/DWG-0001_p1.png",
+      "size": 1108110,
+      "updated": "2026-11-24T12:33:11.922Z"
+    },
+    {
+      "path": "453dd212-d081-451c-b0e7-5fb2a4093849/DWG-0002_p1.png",
+      "size": 492095,
+      "updated": "2026-11-24T12:33:41.403Z"
+    },
+    {
+      "path": "cbdca627-9737-4cef-afe6-9b224e3da8c1/DWG-0003_p1.png",
+      "size": 494844,
+      "updated": "2026-11-24T12:34:03.848Z"
+    }
+  ]
+}

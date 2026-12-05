@@ -1,0 +1,234 @@
+[
+  {
+    "code": "R01",
+    "name": "版本有效性",
+    "category": "consistency",
+    "severity": "block",
+    "condition": { "scope": "drawing" },
+    "assertion": { "expr": "drawing_version 与 PDM 当前有效版本一致", "requires": "PDM" },
+    "message": "图纸版本必须与 PDM 有效版本一致",
+    "hint": "接入 PDM 前，版本以工艺员人工确认为准；版本缺失时禁止出卡",
+    "source": "02_Goal与Gate §规则表 R01"
+  },
+  {
+    "code": "R02",
+    "name": "图纸质量",
+    "category": "format",
+    "severity": "block",
+    "condition": { "scope": "drawing" },
+    "assertion": { "expr": "清晰度/DPI/倾斜/缺页满足识别下限", "requires": "图像质量指标" },
+    "message": "图纸质量不达标时识别结果不可作为工序依据",
+    "hint": "重新扫描或向客户索取矢量 PDF；当前只能用识别平均置信度做代理指标",
+    "source": "02_Goal与Gate §规则表 R02"
+  },
+  {
+    "code": "R03",
+    "name": "单位与比例",
+    "category": "format",
+    "severity": "warn",
+    "condition": { "scope": "fields", "fields": ["unit_system", "scale"] },
+    "assertion": { "expr": "unit_system 为 metric/inch 且 scale 明确" },
+    "message": "单位制式与比例必须明确",
+    "hint": "公制图纸可省略 mm；比例缺失时在标题栏补确认",
+    "source": "02_Goal与Gate §规则表 R03"
+  },
+  {
+    "code": "R04",
+    "name": "投影视角",
+    "category": "format",
+    "severity": "warn",
+    "condition": { "scope": "drawing" },
+    "assertion": { "expr": "第一/第三角与图纸标准一致", "requires": "投影符号识别" },
+    "message": "投影视角需与图纸标注标准一致",
+    "hint": "当前字段字典未抽取投影符号，按人工确认处理",
+    "source": "02_Goal与Gate §规则表 R04"
+  },
+  {
+    "code": "R05",
+    "name": "材料完整性",
+    "category": "material",
+    "severity": "block",
+    "condition": { "scope": "fields", "fields": ["material"] },
+    "assertion": { "expr": "材料牌号存在；铝合金牌号带状态（T4/T6/O 等）" },
+    "message": "材料牌号必须完整，不能只写族名",
+    "hint": "例如 6061 需补 T6；45# 可归一为 45#钢",
+    "source": "02_Goal与Gate §规则表 R05"
+  },
+  {
+    "code": "R06",
+    "name": "热处理完整",
+    "category": "material",
+    "severity": "warn",
+    "condition": { "scope": "fields", "fields": ["heat_treatment"] },
+    "assertion": { "expr": "热处理状态与硬度/温度区间同时存在" },
+    "message": "热处理必须写明状态和硬度或温度区间",
+    "hint": "例如调质 HB220-250；只写“调质”无法检验",
+    "source": "02_Goal与Gate §规则表 R06"
+  },
+  {
+    "code": "R07",
+    "name": "GD&T 完整",
+    "category": "format",
+    "severity": "block",
+    "condition": { "scope": "drawing" },
+    "assertion": { "expr": "形位公差符号/基准/最大实体条件完整", "requires": "GD&T 抽取" },
+    "message": "形位公差必须完整可读，否则无法确定基准与检验方法",
+    "hint": "当前字段字典未结构化 GD&T，按人工确认处理",
+    "source": "02_Goal与Gate §规则表 R07"
+  },
+  {
+    "code": "R08",
+    "name": "粗糙度精度",
+    "category": "format",
+    "severity": "block",
+    "condition": { "scope": "fields", "fields": ["surface_roughness"] },
+    "assertion": { "expr": "Ra/Rz 数值可解析，带比较符时完整" },
+    "message": "表面粗糙度必须可解析，不能是模糊描述",
+    "hint": "如 Ra1.6、Rz10；只写“较光”不可执行",
+    "source": "02_Goal与Gate §规则表 R08"
+  },
+  {
+    "code": "R09",
+    "name": "孔数与均布",
+    "category": "consistency",
+    "severity": "block",
+    "condition": { "scope": "drawing" },
+    "assertion": { "expr": "孔数/均布/孔距与视图一致", "requires": "孔特征抽取" },
+    "message": "孔系特征的数量与分布必须与视图一致",
+    "hint": "当前字段字典未结构化孔系，按人工确认处理",
+    "source": "02_Goal与Gate §规则表 R09"
+  },
+  {
+    "code": "R10",
+    "name": "尺寸链闭合",
+    "category": "range",
+    "severity": "block",
+    "condition": { "scope": "dimensions" },
+    "assertion": { "expr": "每个尺寸的上偏差 ≥ 下偏差，偏差方向不反转" },
+    "message": "尺寸偏差方向反转会导致加工与检验判据失效",
+    "hint": "核对识别值与人工修正值；闭环求解暂未实现",
+    "source": "02_Goal与Gate §规则表 R10"
+  },
+  {
+    "code": "R11",
+    "name": "公差能力",
+    "category": "equipment",
+    "severity": "warn",
+    "condition": { "scope": "dimensions" },
+    "assertion": { "expr": "最紧公差带 ≥ 0.02mm；更紧时需明确设备与量具" },
+    "message": "公差带小于常规车削能力时，必须指定磨削或在线测量",
+    "hint": "设备能力表暂未含定位精度，0.02mm 为提示性阈值，不构成放行结论",
+    "source": "02_Goal与Gate §规则表 R11"
+  },
+  {
+    "code": "R12",
+    "name": "设备能力",
+    "category": "equipment",
+    "severity": "block",
+    "condition": { "scope": "steps" },
+    "assertion": { "expr": "每道工序设备在设备能力清单内且状态为可用" },
+    "message": "保养/故障设备不能排产，清单外设备不能直接使用",
+    "hint": "改派同型号可用设备；外协工序填“外协”",
+    "source": "02_Goal与Gate §规则表 R12"
+  },
+  {
+    "code": "R13",
+    "name": "工序顺序",
+    "category": "sequence",
+    "severity": "warn",
+    "condition": { "scope": "steps" },
+    "assertion": { "expr": "下料→粗加工→精加工→特征→去毛刺→表面处理→终检 单调不倒退" },
+    "message": "工序顺序倒退会导致返工或表面处理后再切削",
+    "hint": "调整工序顺序；缺失下料/去毛刺/终检时应补齐",
+    "source": "02_Goal与Gate §规则表 R13"
+  },
+  {
+    "code": "R14",
+    "name": "表面处理",
+    "category": "consistency",
+    "severity": "warn",
+    "condition": { "scope": "fields", "fields": ["surface_treatment"] },
+    "assertion": { "expr": "表面处理写明工艺类型（镀/喷/氧化/钝化/发黑等）" },
+    "message": "表面处理必须写明工艺类型，不能只写“表面处理”",
+    "hint": "如热喷锌、阳极氧化、钝化；具体膜厚要求由 R17 校验",
+    "source": "02_Goal与Gate §规则表 R14"
+  },
+  {
+    "code": "R15",
+    "name": "检验配置",
+    "category": "required",
+    "severity": "block",
+    "condition": { "scope": "steps" },
+    "assertion": { "expr": "精加工/螺纹/表面处理/终检工序必须有检验项，关键工序首件=是" },
+    "message": "关键工序没有检验项，等于质量不可控",
+    "hint": "补检验项与量具；首件检验必须勾选",
+    "source": "02_Goal与Gate §规则表 R15"
+  },
+  {
+    "code": "R16",
+    "name": "工时合理",
+    "category": "range",
+    "severity": "warn",
+    "condition": { "scope": "steps", "fields": ["quantity"] },
+    "assertion": { "expr": "准备工时 < 单件工时 × 批量" },
+    "message": "准备工时与批量不匹配时，计划排产会失真",
+    "hint": "数量缺失时本规则无法判定，不得默认按 1 件计算",
+    "source": "02_Goal与Gate §规则表 R16"
+  },
+  {
+    "code": "R17",
+    "name": "表面处理补偿",
+    "category": "required",
+    "severity": "block",
+    "condition": { "scope": "fields", "fields": ["surface_treatment"] },
+    "assertion": {
+      "expr": "图纸有表面处理时：工序卡必须有表面处理工序（外协），且检验项含膜厚/外观"
+    },
+    "message": "表面处理不可放行：缺工序或缺膜厚/外观检验",
+    "hint": "补“表面处理（外协）”工序，并加膜厚与外观检验项",
+    "source": "补偿规则 R17（表面处理）"
+  },
+  {
+    "code": "R18",
+    "name": "热处理补偿",
+    "category": "required",
+    "severity": "block",
+    "condition": { "scope": "fields", "fields": ["heat_treatment"] },
+    "assertion": { "expr": "图纸有热处理时：工序卡必须有热处理工序或外协，且区间完整" },
+    "message": "热处理不可放行：缺工序或区间不完整",
+    "hint": "补热处理工序/外协，并写明硬度或温度区间",
+    "source": "补偿规则 R18（热处理）"
+  },
+  {
+    "code": "R19",
+    "name": "关键尺寸公差完整性",
+    "category": "range",
+    "severity": "warn",
+    "condition": {
+      "scope": "dimensions",
+      "expr": "带上下偏差的尺寸数 / 尺寸总数；以及是否写明通用公差标准"
+    },
+    "assertion": {
+      "expr": "withTol=0，或 (withTol/total<0.3 且 general_tolerance 为空) → WARN；否则 PASS"
+    },
+    "message": "公差信息不足：只能按一般公差执行，必须由客户书面确认等级",
+    "hint": "关键配合面/密封面/螺纹必须逐项补标；其余可确认按 ISO 2768-m（≈GB/T 1804-m）执行",
+    "source": "ISO 2768-1/2 一般公差；缺失公差的处理见 KTSU《Missing Tolerances on a Parts Drawing》与 SR MFG technical clarification 指南"
+  },
+  {
+    "code": "R20",
+    "name": "工序重复与编号唯一性",
+    "category": "consistency",
+    "severity": "block",
+    "condition": {
+      "scope": "steps",
+      "expr": "同一 step_no 出现次数；同一 step_name 出现次数及其 step_content"
+    },
+    "assertion": {
+      "expr": "同 step_no 重复 → BLOCK；同 step_name 重复且内容相同/为空 → BLOCK；同 step_name 重复但内容不同 → WARN（须在名称上区分，如「调质」「去应力」）"
+    },
+    "message": "同一道工序被排了两次：要么删掉，要么把两道写成不同名称的不同工艺",
+    "hint": "热处理允许出现两次（如调质 + 去应力），但必须在工序名称或内容里写清是哪一种，不能都叫「热处理（外协）」",
+    "source": "JB/T 9165.2 工艺规程格式（工序号唯一）；GB/T 24737.5 工艺规程编制要求"
+  }
+]

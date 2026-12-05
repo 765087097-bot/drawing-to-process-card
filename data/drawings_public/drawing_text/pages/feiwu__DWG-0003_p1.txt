@@ -1,0 +1,46 @@
+【feiwu / DWG-0003_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] Scale 1:1 1.7225 6.172 kg Weight ERP-no.
+[材料标准] ISO 13715
+[螺纹] M36x4
+[比例] 5:1
+[图幅] A3
+[重量] 6.172 kg
+----------------------------------------
+SECTION A-A * * ± 0.5
+(312) 387.48
+M 450
+0.2 A
+79
+B
+0.05A 28.67± 0.2 ± 0.025 ± 0.075
+R125.65 24.1 ± 0.2 R410 R939.03
+0.75 × 45° 63.8± 0.05 Rb 7E
+3S '07 6G 62.6
+038 ± 0.2 9E THRU ALL 38 ±0.2
+Rz 10 M
+paumo
+08
+0.25 × 45° O 0.2/23
+No gritblasting needed-
+ 0.5 A
+Joud Nordex 0.2
+DE TAIL B
+SCALE 5:1 FINEWORK
+contains 2025.11.10
+Machinedto outerdiameter-
+外来文件
+pasn B B
+Rz40 Rz10
+00.04 0511-2025 MWA D-6Dimension added
+S.A.AII 00.03 11092025 MWA Titelblock changed
+00.02 11122024 MWA Port nome changed
+S0′0  Rev. Date Name IndexSheetAreaModification
+notbe herein O General welding ISO tolerances tolerances Type of document Created 06-11-2025 MWA Material Scale 1:1 1.7225 6.172 kg Weight ERP-no. 8033995-00
+Casting tolerances Checked 06-11-2025 Name RJ-M36 Insert
+Edges of workpiece 3 .3 Description
+Specification for Manufacturer: 9042704 ISO 13715 Released 06-11-2025 Insert
+I/ ￥M36x4 Thread according to DIN 13-1/ DIN 336 - M36 6G before coating. M36 6H after coating.
+关￥ Theoretical length af full thread- NOT to be meassured. iona Windpower Part Number Major Rev. Minor Rev. Format Sheet
+00 04 A3 1/1
+6 4
+Rer6

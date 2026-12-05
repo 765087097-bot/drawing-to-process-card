@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ES2022",
+    "moduleResolution": "node",
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "baseUrl": "..",
+    "paths": { "@/*": ["*"] },
+    "outDir": "out"
+  },
+  "files": ["../lib/ai/fields.ts", "../lib/ai/image-size.ts", "../lib/ai/doubao-extract.ts"]
+}

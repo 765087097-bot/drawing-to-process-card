@@ -1,0 +1,76 @@
+﻿
+===== BD-001558-B2.csv | BD-001558/B2 =====
+已标注 42（present 36 / absent 6 / 未标注 0）
+K1 严格准确率：15/30 = 50.0%
+全字段严格准确率：23/42 = 54.8%
+漏检率：12/36 = 33.3%
+编造率：0/6 = 0.0%
+多余尺寸：1（6）
+
+===== RJ-M36-Insert-2.csv | RJ-M36 Insert =====
+已标注 31（present 26 / absent 5 / 未标注 0）
+K1 严格准确率：8/21 = 38.1%
+全字段严格准确率：15/31 = 48.4%
+漏检率：11/26 = 42.3%
+编造率：0/5 = 0.0%
+多余尺寸：0
+
+===== RJ-M36-Insert.csv | RJ-M36 Insert =====
+已标注 32（present 27 / absent 5 / 未标注 0）
+K1 严格准确率：7/21 = 33.3%
+全字段严格准确率：15/32 = 46.9%
+漏检率：11/27 = 40.7%
+编造率：0/5 = 0.0%
+多余尺寸：0
+
+===== 汇总 =====
+已标注：105（present 89 / absent 16）
+K1 严格准确率：30/72 = 41.7%
+全字段严格准确率：53/105 = 50.5%
+漏检率：34/89 = 38.2%
+编造率：0/16 = 0.0%
+多余尺寸：1
+
+===== 差异清单（最多 40 条）=====
+[值错误] BD-001558/B2 part_name | GT=BUSHING METALLIZED | AI=Test-Bolt M30 Bushing
+[值错误] BD-001558/B2 surface_roughness | GT=Ra 6.3 | AI=Ra 12.5
+[值错误] BD-001558/B2 thread | GT=M30×3.5-6H (ISO 965-1) | AI=M30×3.5-6H
+[值错误] BD-001558/B2 unit_system | GT=mm | AI=metric
+[值错误] BD-001558/B2 scale | GT=1:1 | AI=2:1
+[值错误] BD-001558/B2 notes | GT=1.根据参考文件的要求和规范做；2.所有的外部尺寸及公差都是在喷砂和金属化之前的；3.喷砂前把孔堵上；4.喷砂时表面被保护；5.根据ISO1502用通止规检验螺纹，同心度用LM检具038878检验；6.喷砂工序后，热喷锌应用于B到C的整个外表面；7.操作时使用干净无油污的手套。 | AI=1.根据参考文件的要求和规范做；2，所有的外部尺寸及公差都是在喷砂和金属化之前的；3，喷砂前把孔堵上；4，喷砂时表面被保护；5，根据ISO1502用通止规检验螺纹。同心度用LM检具038878检验。6，喷砂工序后，热喷锌应用于B到C的整个外表面。7，操作时使用干净无油污的手套。
+[漏检] BD-001558/B2 dimension 46 | GT=46
+[漏检] BD-001558/B2 dimension 5 | GT=5
+[漏检] BD-001558/B2 dimension 5 | GT=5
+[漏检] BD-001558/B2 dimension 40.8 | GT=40.8
+[漏检] BD-001558/B2 dimension 17.4 | GT=17.4
+[漏检] BD-001558/B2 dimension 58 | GT=58
+[值错误] BD-001558/B2 dimension 2.6 | GT=2.6 0.5/0 mm | AI=2.6 0.5/ mm
+[漏检] BD-001558/B2 dimension 32 | GT=32
+[漏检] BD-001558/B2 dimension 2.0 | GT=2.0
+[漏检] BD-001558/B2 dimension 31.6 | GT=31.6
+[漏检] BD-001558/B2 dimension 7 | GT=7
+[漏检] BD-001558/B2 dimension 32 | GT=32
+[漏检] BD-001558/B2 dimension 46 | GT=46
+[多余尺寸] BD-001558/B2 dimension 6 | AI=6 0.3/-0.3 mm
+[值错误] RJ-M36 Insert drawing_no | GT=8033995-00 | AI=RJ-M36 Insert
+[值错误] RJ-M36 Insert part_name | GT=RJ-M36 Insert | AI=Insert
+[值错误] RJ-M36 Insert drawing_version | GT=00.04 | AI=00
+[值错误] RJ-M36 Insert unit_system | GT=mm | AI=metric
+[值错误] RJ-M36 Insert notes | GT=No grit blasting needed; Specification for Manufacturer: 9042704; *M36x4 Thread according to DIN 13-1 / DIN 336 - M36 6G before coating, M36 6H after coating; **Theoretical length of full thread- NOT to be measured. | AI=M36x4 Thread according to DIN 13-1/ DIN 336 - M36 6G before coating. M36 6H after coating. Theoretical length of full thread - NOT to be measured. No gritblasting needed. Machined to outer diameter.
+[漏检] RJ-M36 Insert dimension 10 | GT=10
+[漏检] RJ-M36 Insert dimension 15 | GT=15
+[漏检] RJ-M36 Insert dimension 27 | GT=27
+[漏检] RJ-M36 Insert dimension 387.48 | GT=387.48
+[漏检] RJ-M36 Insert dimension 450 | GT=450
+[漏检] RJ-M36 Insert dimension 0.75 | GT=0.75
+[漏检] RJ-M36 Insert dimension 5 | GT=5
+[漏检] RJ-M36 Insert dimension 125.65 | GT=125.65
+[漏检] RJ-M36 Insert dimension 64 | GT=64
+[漏检] RJ-M36 Insert dimension 34 | GT=34
+[漏检] RJ-M36 Insert dimension 6 | GT=6
+[值错误] RJ-M36 Insert drawing_no | GT=8033995-00 | AI=RJ-M36 Insert
+[值错误] RJ-M36 Insert part_name | GT=RJ-M36 Insert | AI=Insert
+[值错误] RJ-M36 Insert drawing_version | GT=00.03 | AI=00
+[值错误] RJ-M36 Insert thread | GT=M36x4 | AI=M36x4 6G before coating, M36 6H after coating
+
+明细已写入 _work/gt/accuracy_result.json

@@ -1,0 +1,20 @@
+field_id,field_key,field_label,is_key,truth_status,truth_value,truth_num,truth_tol_upper,truth_tol_lower,truth_unit,图中依据,备注
+,material,材料牌号,Y,present,45#钢,,,,,标题栏材料栏被脱敏涂白，按客户确认件补录,AI 原值为空→漏识
+,unit_system,单位制式,Y,present,metric,,,,,尺寸全部为公制 mm,
+,dimension,尺寸与公差(内孔 E 列 001),Y,present,Φ26±0.1,26,0.1,-0.1,mm,尺寸表 001 行 E 列,
+,part_name,零件名称,N,present,密封堵头,,,,,标题栏图纸名称,
+,surface_treatment,表面处理,N,present,达克罗,,,,,技术要求第2条 GB/T18684-2002,
+,general_tolerance,通用公差标准,N,present,GB/T1804-m,,,,,技术要求第3条,
+,scale,比例,N,present,1:1,,,,,标题栏比例,
+,sheet_size,图幅,N,present,A4,,,,,图框右下角,
+,notes,技术要求,N,present,"1.表面不得有毛刺、碰伤等缺陷；2.按照GB/T18684-2002执行 a）涂层厚度≥10μm，(涂锌片层并经铬酸盐钝化) b）盐雾试验≥1000h，表面无红锈；3.未注形位公差应符合GB/T1184-H的要求。",,,,,技术要求正文,AI 原串把 μm 识别成 um
+,thread,螺纹/连接规格,Y,absent,,,,,,图上无任何螺纹标注,
+,drawing_version,图纸版本,Y,present,A1,,,,,标题栏版次 Rev,AI 原值为空→漏识
+,quantity,数量/批量,Y,absent,,,,,,图纸不标批量,
+,surface_roughness,表面粗糙度,Y,present,Ra6.3,,,,,右上角 全部 6.3,
+,dimension,尺寸与公差(内孔 E 列 002),Y,present,Φ31.5±0.1,31.5,0.1,-0.1,mm,尺寸表 002 行 E 列,AI 识别为 Φ315±0.1→值错
+,dimension,尺寸与公差(台阶 C),N,present,11.5,11.5,,,mm,尺寸表 C 列,
+,dimension,尺寸与公差(厚度 F),N,present,1.5,1.5,,,mm,尺寸表 F 列,
+,dimension,角度(D),N,present,30°,30,,,°,尺寸表 D 列,AI 单位记成 mm→单位错
+,dimension,尺寸(6.3),N,present,6.3,6.3,,,,右上角粗糙度值 6.3,与 Ra 重复抽取
+,dimension,未注倒角,N,present,未注倒角1×45°,,,,,右上角 未注倒角1×45°,

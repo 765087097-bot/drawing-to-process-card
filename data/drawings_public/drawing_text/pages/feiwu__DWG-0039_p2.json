@@ -1,0 +1,715 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0039_p2",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  1241,
+  1754
+ ],
+ "字段候选": {
+  "材料": "变更 A"
+ },
+ "行数": 25,
+ "blocks": [
+  {
+   "text": "Revisions foｒ:",
+   "bbox": [
+    187.7,
+    103.4,
+    524.4,
+    144.1
+   ],
+   "conf": 0.8096,
+   "src": "ocr"
+  },
+  {
+   "text": "(the list is indicative only)",
+   "bbox": [
+    186.0,
+    157.4,
+    618.7,
+    186.5
+   ],
+   "conf": 0.9204,
+   "src": "ocr"
+  },
+  {
+   "text": "Rev A - New Drawing.",
+   "bbox": [
+    125.2,
+    229.0,
+    473.3,
+    265.2
+   ],
+   "conf": 0.9462,
+   "src": "ocr"
+  },
+  {
+   "text": "ReVB－丨.取消外螺纹尖部圆角",
+   "bbox": [
+    126.0,
+    262.6,
+    464.5,
+    291.7
+   ],
+   "conf": 0.8988,
+   "src": "ocr"
+  },
+  {
+   "text": "external thread",
+   "bbox": [
+    267.9,
+    326.2,
+    534.1,
+    355.4
+   ],
+   "conf": 0.851,
+   "src": "ocr"
+  },
+  {
+   "text": "2．技术要求变更",
+   "bbox": [
+    269.7,
+    358.9,
+    410.7,
+    382.8
+   ],
+   "conf": 0.9909,
+   "src": "ocr"
+  },
+  {
+   "text": "２.Ｔechｎicaｌ ｒequiremenｔ cｈange",
+   "bbox": [
+    266.2,
+    384.6,
+    793.3,
+    420.8
+   ],
+   "conf": 0.7585,
+   "src": "ocr"
+  },
+  {
+   "text": "3．材质变更",
+   "bbox": [
+    267.9,
+    418.2,
+    375.5,
+    447.3
+   ],
+   "conf": 0.9378,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    1203.1,
+    427.9,
+    1216.3,
+    446.5
+   ],
+   "conf": 0.9979,
+   "src": "ocr"
+  },
+  {
+   "text": "Change",
+   "bbox": [
+    474.2,
+    446.5,
+    585.2,
+    487.1
+   ],
+   "conf": 0.9957,
+   "src": "ocr"
+  },
+  {
+   "text": "3",
+   "bbox": [
+    267.9,
+    449.1,
+    289.1,
+    476.5
+   ],
+   "conf": 0.9988,
+   "src": "ocr"
+  },
+  {
+   "text": "4.公差调整",
+   "bbox": [
+    268.8,
+    480.9,
+    375.5,
+    507.5
+   ],
+   "conf": 0.9334,
+   "src": "ocr"
+  },
+  {
+   "text": "4.Tolerance adjustment",
+   "bbox": [
+    267.1,
+    509.2,
+    653.1,
+    543.7
+   ],
+   "conf": 0.9775,
+   "src": "ocr"
+  },
+  {
+   "text": "S1129703",
+   "bbox": [
+    423.9,
+    827.5,
+    620.5,
+    946.0
+   ],
+   "conf": 0.9973,
+   "src": "ocr"
+  },
+  {
+   "text": "S1129",
+   "bbox": [
+    1052.4,
+    859.3,
+    1178.4,
+    944.2
+   ],
+   "conf": 0.9981,
+   "src": "ocr"
+  },
+  {
+   "text": "FINEWORK",
+   "bbox": [
+    836.4,
+    1143.1,
+    1008.3,
+    1172.3
+   ],
+   "conf": 0.9991,
+   "src": "ocr"
+  },
+  {
+   "text": "2025.12.09",
+   "bbox": [
+    816.2,
+    1216.5,
+    1027.7,
+    1243.0
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "外来文件",
+   "bbox": [
+    849.7,
+    1280.1,
+    996.0,
+    1318.2
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "Item no. :",
+   "bbox": [
+    505.9,
+    1448.1,
+    565.9,
+    1465.8
+   ],
+   "conf": 0.9079,
+   "src": "ocr"
+  },
+  {
+   "text": "Description:",
+   "bbox": [
+    749.2,
+    1448.1,
+    824.1,
+    1465.8
+   ],
+   "conf": 0.9624,
+   "src": "ocr"
+  },
+  {
+   "text": "Security Level:",
+   "bbox": [
+    1081.5,
+    1450.8,
+    1172.3,
+    1465.8
+   ],
+   "conf": 0.9636,
+   "src": "ocr"
+  },
+  {
+   "text": "远景能源有限公司",
+   "bbox": [
+    250.3,
+    1454.3,
+    432.8,
+    1478.2
+   ],
+   "conf": 0.9933,
+   "src": "ocr"
+  },
+  {
+   "text": "ENVB1124089",
+   "bbox": [
+    537.6,
+    1472.0,
+    707.8,
+    1498.5
+   ],
+   "conf": 0.9385,
+   "src": "ocr"
+  },
+  {
+   "text": "Bolt sleeve",
+   "bbox": [
+    749.2,
+    1472.0,
+    872.6,
+    1501.2
+   ],
+   "conf": 0.9914,
+   "src": "ocr"
+  },
+  {
+   "text": "Confidential",
+   "bbox": [
+    1079.7,
+    1479.9,
+    1181.1,
+    1500.3
+   ],
+   "conf": 0.9867,
+   "src": "ocr"
+  },
+  {
+   "text": "受控文件",
+   "bbox": [
+    274.1,
+    1497.6,
+    402.8,
+    1531.2
+   ],
+   "conf": 0.999,
+   "src": "ocr"
+  },
+  {
+   "text": "Stote:",
+   "bbox": [
+    567.6,
+    1506.5,
+    605.5,
+    1525.0
+   ],
+   "conf": 0.9024,
+   "src": "ocr"
+  },
+  {
+   "text": "Moter iol:",
+   "bbox": [
+    837.3,
+    1506.5,
+    894.6,
+    1524.1
+   ],
+   "conf": 0.8491,
+   "src": "ocr"
+  },
+  {
+   "text": "Weight (Kg):",
+   "bbox": [
+    749.2,
+    1507.3,
+    823.2,
+    1525.0
+   ],
+   "conf": 0.8495,
+   "src": "ocr"
+  },
+  {
+   "text": "Projection metbod:",
+   "bbox": [
+    1081.5,
+    1507.3,
+    1180.2,
+    1525.0
+   ],
+   "conf": 0.8993,
+   "src": "ocr"
+  },
+  {
+   "text": "Rer.",
+   "bbox": [
+    511.2,
+    1509.1,
+    532.4,
+    1522.4
+   ],
+   "conf": 0.7932,
+   "src": "ocr"
+  },
+  {
+   "text": "13.09",
+   "bbox": [
+    764.2,
+    1526.8,
+    815.3,
+    1548.0
+   ],
+   "conf": 0.9991,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    525.3,
+    1527.7,
+    539.4,
+    1545.4
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "Approved",
+   "bbox": [
+    568.5,
+    1527.7,
+    643.4,
+    1548.9
+   ],
+   "conf": 0.9941,
+   "src": "ocr"
+  },
+  {
+   "text": "发放日期：2025年12月06日",
+   "bbox": [
+    216.8,
+    1539.2,
+    464.5,
+    1565.7
+   ],
+   "conf": 0.9525,
+   "src": "ocr"
+  },
+  {
+   "text": "Created by / dofe:",
+   "bbox": [
+    506.8,
+    1554.2,
+    615.2,
+    1571.9
+   ],
+   "conf": 0.8305,
+   "src": "ocr"
+  },
+  {
+   "text": "Poge / of:",
+   "bbox": [
+    749.2,
+    1554.2,
+    812.6,
+    1572.8
+   ],
+   "conf": 0.9027,
+   "src": "ocr"
+  },
+  {
+   "text": "The drawing and content is property of tnvision Energy LTD.",
+   "bbox": [
+    841.7,
+    1558.6,
+    1178.4,
+    1573.6
+   ],
+   "conf": 0.9376,
+   "src": "ocr"
+  },
+  {
+   "text": "I1moy nolbe used,（opied or published without writfen",
+   "bbox": [
+    840.0,
+    1570.1,
+    1160.8,
+    1586.0
+   ],
+   "conf": 0.878,
+   "src": "ocr"
+  },
+  {
+   "text": "jindong.hul",
+   "bbox": [
+    507.7,
+    1573.6,
+    608.2,
+    1596.6
+   ],
+   "conf": 0.9757,
+   "src": "ocr"
+  },
+  {
+   "text": "2/2",
+   "bbox": [
+    777.4,
+    1574.5,
+    809.1,
+    1595.8
+   ],
+   "conf": 0.9807,
+   "src": "ocr"
+  },
+  {
+   "text": "文控中心003",
+   "bbox": [
+    279.4,
+    1577.2,
+    397.5,
+    1603.7
+   ],
+   "conf": 0.9685,
+   "src": "ocr"
+  },
+  {
+   "text": "permission of the owner.",
+   "bbox": [
+    837.3,
+    1580.7,
+    979.2,
+    1599.3
+   ],
+   "conf": 0.9476,
+   "src": "ocr"
+  },
+  {
+   "text": "Responsible by / date:",
+   "bbox": [
+    507.7,
+    1601.9,
+    639.9,
+    1619.6
+   ],
+   "conf": 0.9053,
+   "src": "ocr"
+  },
+  {
+   "text": "Format:",
+   "bbox": [
+    750.1,
+    1602.8,
+    794.1,
+    1617.9
+   ],
+   "conf": 0.9151,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    162.2,
+    1609.9,
+    180.7,
+    1631.1
+   ],
+   "conf": 0.9977,
+   "src": "ocr"
+  },
+  {
+   "text": "02-Dec-25",
+   "bbox": [
+    653.1,
+    1621.4,
+    738.6,
+    1642.6
+   ],
+   "conf": 0.9894,
+   "src": "ocr"
+  },
+  {
+   "text": "A 4",
+   "bbox": [
+    778.3,
+    1622.3,
+    800.3,
+    1641.7
+   ],
+   "conf": 0.846,
+   "src": "ocr"
+  },
+  {
+   "text": "jian.",
+   "bbox": [
+    508.6,
+    1624.9,
+    553.5,
+    1643.5
+   ],
+   "conf": 0.9883,
+   "src": "ocr"
+  },
+  {
+   "text": "Envision",
+   "bbox": [
+    950.1,
+    1625.8,
+    1170.5,
+    1673.5
+   ],
+   "conf": 0.9995,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    166.6,
+    1643.5,
+    177.2,
+    1658.5
+   ],
+   "conf": 0.9961,
+   "src": "ocr"
+  },
+  {
+   "text": "Scole:",
+   "bbox": [
+    749.2,
+    1647.9,
+    789.7,
+    1666.5
+   ],
+   "conf": 0.9392,
+   "src": "ocr"
+  },
+  {
+   "text": "Approved by/ date:",
+   "bbox": [
+    508.6,
+    1649.7,
+    619.6,
+    1664.7
+   ],
+   "conf": 0.9141,
+   "src": "ocr"
+  },
+  {
+   "text": "DATE",
+   "bbox": [
+    422.2,
+    1668.2,
+    463.6,
+    1691.2
+   ],
+   "conf": 0.9991,
+   "src": "ocr"
+  },
+  {
+   "text": "1 : 2",
+   "bbox": [
+    778.3,
+    1668.2,
+    810.0,
+    1689.5
+   ],
+   "conf": 0.8525,
+   "src": "ocr"
+  },
+  {
+   "text": "Mar k",
+   "bbox": [
+    151.6,
+    1669.1,
+    192.1,
+    1691.2
+   ],
+   "conf": 0.9607,
+   "src": "ocr"
+  },
+  {
+   "text": "Counts",
+   "bbox": [
+    201.8,
+    1670.0,
+    261.8,
+    1691.2
+   ],
+   "conf": 0.9975,
+   "src": "ocr"
+  },
+  {
+   "text": "DCO/ECONO",
+   "bbox": [
+    274.1,
+    1670.0,
+    369.3,
+    1690.3
+   ],
+   "conf": 0.9939,
+   "src": "ocr"
+  },
+  {
+   "text": "weiliang.chen",
+   "bbox": [
+    507.7,
+    1670.0,
+    628.4,
+    1690.3
+   ],
+   "conf": 0.9892,
+   "src": "ocr"
+  },
+  {
+   "text": "04-Dec-25",
+   "bbox": [
+    654.9,
+    1670.0,
+    736.8,
+    1688.6
+   ],
+   "conf": 0.9716,
+   "src": "ocr"
+  },
+  {
+   "text": "2",
+   "bbox": [
+    904.3,
+    1710.7,
+    926.3,
+    1739.9
+   ],
+   "conf": 0.785,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "Revisions foｒ:",
+  "(the list is indicative only)",
+  "Rev A - New Drawing.",
+  "ReVB－丨.取消外螺纹尖部圆角",
+  "external thread",
+  "2．技术要求变更",
+  "２.Ｔechｎicaｌ ｒequiremenｔ cｈange",
+  "3．材质变更 A",
+  "3 Change",
+  "4.公差调整",
+  "4.Tolerance adjustment",
+  "S1129703",
+  "S1129",
+  "FINEWORK",
+  "2025.12.09",
+  "外来文件",
+  "远景能源有限公司 Item no. : Description: Security Level:",
+  "ENVB1124089 Bolt sleeve Confidential",
+  "受控文件 Rer. Stote: Weight (Kg): Moter iol: Projection metbod:",
+  "发放日期：2025年12月06日 B Approved 13.09",
+  "文控中心003 Created by / dofe: jindong.hul Poge / of: 2/2 permission of the owner. I1moy nolbe used,（opied or published without writfen The drawing and content is property of tnvision Energy LTD.",
+  "B Responsible by / date: jian. 02-Dec-25 Format: A 4 Envision",
+  "A Approved by/ date: Scole:",
+  "Mar k Counts DCO/ECONO DATE weiliang.chen 04-Dec-25 1 : 2",
+  "2"
+ ]
+}

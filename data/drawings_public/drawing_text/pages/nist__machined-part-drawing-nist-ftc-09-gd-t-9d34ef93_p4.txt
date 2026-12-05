@@ -1,0 +1,12 @@
+【nist / machined-part-drawing-nist-ftc-09-gd-t-9d34ef93_p4】US government work (public domain)
+----------------------------------------
+PMI Fully-Toleranced Test Case 9 - View D
+Includes Atomic Test Cases - 81, 95, 98
+NIST PMI Test Models - 2014
+Rev D
+nist_ftc_09_asme1_rd
+Notes -
+Dual units used for 2X Ø.315 holes.
+Supplemental geometry used to
+define directions for rectangular
+coordinate tolerance zones.

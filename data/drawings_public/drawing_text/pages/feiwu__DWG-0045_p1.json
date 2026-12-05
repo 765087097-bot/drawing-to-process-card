@@ -1,0 +1,499 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0045_p1",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  2480,
+  1753
+ ],
+ "字段候选": {
+  "材料": "为三元乙丙橡胶",
+  "材料标准": "GB/T5779"
+ },
+ "行数": 17,
+ "blocks": [
+  {
+   "text": "2023.12.05",
+   "bbox": [
+    1998.8,
+    358.6,
+    2317.5,
+    403.4
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "外来文件",
+   "bbox": [
+    2045.0,
+    466.9,
+    2267.5,
+    524.2
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "技术要求",
+   "bbox": [
+    1375.0,
+    765.7,
+    1558.8,
+    845.4
+   ],
+   "conf": 0.9993,
+   "src": "ocr"
+  },
+  {
+   "text": "echnical requiremenfs",
+   "bbox": [
+    506.2,
+    823.0,
+    871.2,
+    875.3
+   ],
+   "conf": 0.9594,
+   "src": "ocr"
+  },
+  {
+   "text": "1。未注公差的线性和角度尺寸的公差按照IS0 2768-1中m级执行。形状",
+   "bbox": [
+    1343.8,
+    856.6,
+    2321.2,
+    908.9
+   ],
+   "conf": 0.983,
+   "src": "ocr"
+  },
+  {
+   "text": "1. Tolerances without individual tolerance indications acc. to IS0 2768-1",
+   "bbox": [
+    468.8,
+    874.0,
+    1282.5,
+    912.6
+   ],
+   "conf": 0.9676,
+   "src": "ocr"
+  },
+  {
+   "text": "2768-2 class H",
+   "bbox": [
+    663.8,
+    915.1,
+    847.5,
+    948.7
+   ],
+   "conf": 0.9967,
+   "src": "ocr"
+  },
+  {
+   "text": "和位置公差按照IS0 2768-2中H级执行；",
+   "bbox": [
+    1348.8,
+    918.8,
+    1900.0,
+    967.4
+   ],
+   "conf": 0.9572,
+   "src": "ocr"
+  },
+  {
+   "text": "2. Melting point ≥ 280 °℃, density",
+   "bbox": [
+    466.2,
+    959.9,
+    847.5,
+    997.3
+   ],
+   "conf": 0.9408,
+   "src": "ocr"
+  },
+  {
+   "text": "2、熔点≥280℃，密度为1.36g/cm²；",
+   "bbox": [
+    1342.5,
+    981.1,
+    1868.8,
+    1034.6
+   ],
+   "conf": 0.9303,
+   "src": "ocr"
+  },
+  {
+   "text": "3. The surface shall be free of burrs, bumps and other defects, and",
+   "bbox": [
+    465.0,
+    996.0,
+    1252.5,
+    1034.6
+   ],
+   "conf": 0.9851,
+   "src": "ocr"
+  },
+  {
+   "text": "shall meet the requirements of GB/T5779.3.",
+   "bbox": [
+    486.2,
+    1034.6,
+    991.2,
+    1073.2
+   ],
+   "conf": 0.9799,
+   "src": "ocr"
+  },
+  {
+   "text": "3、表面不得有毛刺。碰伤等缺陷。应符合GB/T5779.3要求；",
+   "bbox": [
+    1338.8,
+    1040.8,
+    2186.2,
+    1091.9
+   ],
+   "conf": 0.9766,
+   "src": "ocr"
+  },
+  {
+   "text": "4, A sealing ring with inner diameter of 47mm wire diameter of",
+   "bbox": [
+    465.0,
+    1072.0,
+    1190.0,
+    1114.3
+   ],
+   "conf": 0.9837,
+   "src": "ocr"
+  },
+  {
+   "text": "4，配套使用内径4. 7mmx线径3.55mm密封圈。材质为三元乙丙橡胶",
+   "bbox": [
+    1343.8,
+    1105.6,
+    2270.0,
+    1150.4
+   ],
+   "conf": 0.9411,
+   "src": "ocr"
+  },
+  {
+   "text": "used, which is made of EPDM.",
+   "bbox": [
+    465.0,
+    1120.5,
+    797.5,
+    1160.4
+   ],
+   "conf": 0.9973,
+   "src": "ocr"
+  },
+  {
+   "text": "10.15.02788",
+   "bbox": [
+    1971.2,
+    1301.1,
+    2261.2,
+    1355.8
+   ],
+   "conf": 0.9867,
+   "src": "ocr"
+  },
+  {
+   "text": "螺套堵头-M42-PPS",
+   "bbox": [
+    1447.5,
+    1314.8,
+    1910.0,
+    1385.7
+   ],
+   "conf": 0.9989,
+   "src": "ocr"
+  },
+  {
+   "text": "This drawing is property of",
+   "bbox": [
+    338.8,
+    1316.0,
+    653.8,
+    1362.1
+   ],
+   "conf": 0.9951,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    2342.5,
+    1330.9,
+    2371.2,
+    1370.8
+   ],
+   "conf": 0.9999,
+   "src": "ocr"
+  },
+  {
+   "text": "[Science & Technology Co. Ltd",
+   "bbox": [
+    436.2,
+    1360.8,
+    778.8,
+    1401.9
+   ],
+   "conf": 0.9471,
+   "src": "ocr"
+  },
+  {
+   "text": "阶段标记 Phase mark丨重量Weigh|比例 Scale",
+   "bbox": [
+    1957.5,
+    1403.1,
+    2407.5,
+    1444.2
+   ],
+   "conf": 0.9209,
+   "src": "ocr"
+  },
+  {
+   "text": "It is not allowed to copy it or to give it",
+   "bbox": [
+    336.2,
+    1404.4,
+    783.8,
+    1445.5
+   ],
+   "conf": 0.9555,
+   "src": "ocr"
+  },
+  {
+   "text": "标记arh处数m 变更文件号 Modfcalion签字 Signd日期 Date",
+   "bbox": [
+    945.0,
+    1411.9,
+    1430.0,
+    1452.9
+   ],
+   "conf": 0.8171,
+   "src": "ocr"
+  },
+  {
+   "text": "Boltf sleeve",
+   "bbox": [
+    1463.8,
+    1428.0,
+    1696.2,
+    1481.6
+   ],
+   "conf": 0.9236,
+   "src": "ocr"
+  },
+  {
+   "text": "设计   Desin",
+   "bbox": [
+    941.2,
+    1448.0,
+    1088.8,
+    1499.0
+   ],
+   "conf": 0.8685,
+   "src": "ocr"
+  },
+  {
+   "text": "fo others without the permission of the owner",
+   "bbox": [
+    338.8,
+    1449.2,
+    868.8,
+    1487.8
+   ],
+   "conf": 0.9578,
+   "src": "ocr"
+  },
+  {
+   "text": "保积结",
+   "bbox": [
+    1130.0,
+    1452.9,
+    1227.5,
+    1494.0
+   ],
+   "conf": 0.7747,
+   "src": "ocr"
+  },
+  {
+   "text": "2023-11-30",
+   "bbox": [
+    1286.2,
+    1457.9,
+    1386.2,
+    1482.8
+   ],
+   "conf": 0.9981,
+   "src": "ocr"
+  },
+  {
+   "text": "All rights reserved.",
+   "bbox": [
+    337.5,
+    1492.8,
+    563.8,
+    1530.1
+   ],
+   "conf": 0.9868,
+   "src": "ocr"
+  },
+  {
+   "text": "校对Check",
+   "bbox": [
+    943.8,
+    1492.8,
+    1073.8,
+    1535.1
+   ],
+   "conf": 0.9261,
+   "src": "ocr"
+  },
+  {
+   "text": "第1 页 Sheet1 共1 页 Of ",
+   "bbox": [
+    1942.5,
+    1523.9,
+    2352.5,
+    1561.3
+   ],
+   "conf": 0.8309,
+   "src": "ocr"
+  },
+  {
+   "text": "PPS",
+   "bbox": [
+    1622.5,
+    1525.2,
+    1737.5,
+    1596.1
+   ],
+   "conf": 0.9777,
+   "src": "ocr"
+  },
+  {
+   "text": "钟瑶冰",
+   "bbox": [
+    1125.0,
+    1530.1,
+    1237.5,
+    1577.5
+   ],
+   "conf": 0.9515,
+   "src": "ocr"
+  },
+  {
+   "text": "审核Review",
+   "bbox": [
+    945.0,
+    1533.9,
+    1082.5,
+    1575.0
+   ],
+   "conf": 0.9706,
+   "src": "ocr"
+  },
+  {
+   "text": "2023.12.1",
+   "bbox": [
+    1297.5,
+    1543.8,
+    1377.5,
+    1570.0
+   ],
+   "conf": 0.9999,
+   "src": "ocr"
+  },
+  {
+   "text": "图纸版权归属于金风科技股份有限公司",
+   "bbox": [
+    340.0,
+    1560.0,
+    857.5,
+    1608.6
+   ],
+   "conf": 0.9993,
+   "src": "ocr"
+  },
+  {
+   "text": "工艺  Process",
+   "bbox": [
+    946.2,
+    1572.5,
+    1091.2,
+    1618.5
+   ],
+   "conf": 0.9401,
+   "src": "ocr"
+  },
+  {
+   "text": "2023-11-30",
+   "bbox": [
+    1287.5,
+    1584.9,
+    1388.8,
+    1611.1
+   ],
+   "conf": 0.999,
+   "src": "ocr"
+  },
+  {
+   "text": "标准化 Standard",
+   "bbox": [
+    945.0,
+    1616.0,
+    1100.0,
+    1658.4
+   ],
+   "conf": 0.9803,
+   "src": "ocr"
+  },
+  {
+   "text": "未经所有者同意，任何人不得复制或传播",
+   "bbox": [
+    342.5,
+    1618.5,
+    887.5,
+    1672.1
+   ],
+   "conf": 0.9914,
+   "src": "ocr"
+  },
+  {
+   "text": "批准Approve",
+   "bbox": [
+    943.8,
+    1658.4,
+    1095.0,
+    1699.5
+   ],
+   "conf": 0.9949,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "2023.12.05",
+  "外来文件",
+  "技术要求",
+  "echnical requiremenfs",
+  "1. Tolerances without individual tolerance indications acc. to IS0 2768-1 1。未注公差的线性和角度尺寸的公差按照IS0 2768-1中m级执行。形状",
+  "2768-2 class H 和位置公差按照IS0 2768-2中H级执行；",
+  "3. The surface shall be free of burrs, bumps and other defects, and 2. Melting point ≥ 280 °℃, density 2、熔点≥280℃，密度为1.36g/cm²；",
+  "shall meet the requirements of GB/T5779.3. 3、表面不得有毛刺。碰伤等缺陷。应符合GB/T5779.3要求；",
+  "4, A sealing ring with inner diameter of 47mm wire diameter of",
+  "used, which is made of EPDM. 4，配套使用内径4. 7mmx线径3.55mm密封圈。材质为三元乙丙橡胶",
+  "This drawing is property of 螺套堵头-M42-PPS 10.15.02788 B",
+  "[Science & Technology Co. Ltd",
+  "It is not allowed to copy it or to give it fo others without the permission of the owner 设计   Desin 标记arh处数m 变更文件号 Modfcalion签字 Signd日期 Date 保积结 2023-11-30 Boltf sleeve 阶段标记 Phase mark丨重量Weigh|比例 Scale",
+  "All rights reserved. 校对Check",
+  "图纸版权归属于金风科技股份有限公司 审核Review 工艺  Process 钟瑶冰 2023-11-30 2023.12.1 PPS 第1 页 Sheet1 共1 页 Of ",
+  "未经所有者同意，任何人不得复制或传播 标准化 Standard",
+  "批准Approve"
+ ]
+}

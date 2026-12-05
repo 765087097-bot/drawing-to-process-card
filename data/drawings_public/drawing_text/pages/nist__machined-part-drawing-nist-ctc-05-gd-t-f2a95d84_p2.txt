@@ -1,0 +1,13 @@
+【nist / machined-part-drawing-nist-ctc-05-gd-t-f2a95d84_p2】US government work (public domain)
+----------------------------------------
+PMI Complex Test Case 5 - View 2 (of 2)
+Includes Atomic Test Cases - 25, 38, 42
+NIST PMI Test Models - 2012
+Test Model 5
+Rev D
+Notes
+Datum feature A defined in
+View 1 (of 2).
+Datum target D1 referenced
+in View 1 (of 2).
+nist_ctc_05_asme1_rd

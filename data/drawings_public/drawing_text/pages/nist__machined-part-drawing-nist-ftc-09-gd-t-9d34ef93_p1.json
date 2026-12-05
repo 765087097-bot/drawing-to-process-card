@@ -1,0 +1,1633 @@
+{
+ "来源": "nist",
+ "页": "machined-part-drawing-nist-ftc-09-gd-t-9d34ef93_p1",
+ "许可": "US government work (public domain)",
+ "来源URL": "https://www.innerscene.com/tools/library/drawings",
+ "识别方式": "pdf_text",
+ "尺寸": [
+  792.0,
+  612.0
+ ],
+ "字段候选": {
+  "材料": "(.1195 THICK) 11 GA 304",
+  "材料标准": "ASTM A240",
+  "通用公差": "ASME Y14.5M-1994"
+ },
+ "行数": 26,
+ "blocks": [
+  {
+   "text": "PMI",
+   "bbox": [
+    41.0,
+    280.3,
+    54.4,
+    301.8
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Fully-Toleranced",
+   "bbox": [
+    41.0,
+    305.2,
+    54.4,
+    395.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    41.0,
+    398.6,
+    54.4,
+    422.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Case",
+   "bbox": [
+    41.0,
+    425.4,
+    54.4,
+    453.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "9",
+   "bbox": [
+    41.0,
+    456.8,
+    54.4,
+    463.5
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    41.0,
+    466.8,
+    54.4,
+    470.8
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "View",
+   "bbox": [
+    41.0,
+    474.1,
+    54.4,
+    500.1
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    41.0,
+    503.4,
+    54.4,
+    511.5
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Includes",
+   "bbox": [
+    26.4,
+    300.1,
+    39.9,
+    345.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Atomic",
+   "bbox": [
+    26.4,
+    348.3,
+    39.9,
+    385.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    26.4,
+    388.6,
+    39.9,
+    412.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Cases",
+   "bbox": [
+    26.4,
+    415.4,
+    39.9,
+    449.6
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    26.4,
+    452.9,
+    39.9,
+    456.9
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "59,",
+   "bbox": [
+    26.4,
+    460.2,
+    39.9,
+    477.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "61",
+   "bbox": [
+    26.4,
+    480.2,
+    39.9,
+    493.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "NIST",
+   "bbox": [
+    568.6,
+    45.7,
+    591.1,
+    91.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PMI",
+   "bbox": [
+    568.6,
+    97.0,
+    591.1,
+    132.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    568.6,
+    138.4,
+    591.1,
+    177.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Models",
+   "bbox": [
+    568.6,
+    183.0,
+    591.1,
+    247.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    568.6,
+    253.4,
+    591.1,
+    260.1
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2014",
+   "bbox": [
+    568.6,
+    265.7,
+    591.1,
+    310.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Rev",
+   "bbox": [
+    23.2,
+    722.6,
+    34.4,
+    740.4
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    23.2,
+    743.2,
+    34.4,
+    750.4
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "nist_ftc_09_asme1_rd",
+   "bbox": [
+    32.2,
+    760.9,
+    130.8,
+    772.0
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "NOTES",
+   "bbox": [
+    551.2,
+    43.3,
+    561.2,
+    74.3
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "(UNLESS",
+   "bbox": [
+    551.2,
+    76.8,
+    561.2,
+    115.9
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "OTHERWISE",
+   "bbox": [
+    551.2,
+    118.4,
+    561.2,
+    172.9
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "SPECIFIED):",
+   "bbox": [
+    551.2,
+    175.4,
+    561.2,
+    228.3
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "1.",
+   "bbox": [
+    529.5,
+    43.0,
+    539.5,
+    50.5
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "CAD",
+   "bbox": [
+    529.5,
+    56.5,
+    539.5,
+    75.5
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "MODEL",
+   "bbox": [
+    529.5,
+    78.0,
+    539.5,
+    110.0
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "___________",
+   "bbox": [
+    529.5,
+    112.5,
+    539.5,
+    167.6
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "REV.",
+   "bbox": [
+    529.5,
+    170.1,
+    539.5,
+    191.2
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "__",
+   "bbox": [
+    529.5,
+    193.6,
+    539.5,
+    203.6
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "IS",
+   "bbox": [
+    529.5,
+    206.1,
+    539.5,
+    214.6
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "REQUIRED",
+   "bbox": [
+    529.5,
+    217.2,
+    539.5,
+    264.7
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "TO",
+   "bbox": [
+    529.5,
+    267.1,
+    539.5,
+    279.6
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "COMPLETE",
+   "bbox": [
+    518.5,
+    56.5,
+    528.6,
+    106.0
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PRODUCT",
+   "bbox": [
+    518.5,
+    108.5,
+    528.6,
+    153.0
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DEFINITION.",
+   "bbox": [
+    518.5,
+    155.5,
+    528.6,
+    209.0
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2.",
+   "bbox": [
+    496.8,
+    43.7,
+    506.9,
+    51.2
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIRECTLY-TOLERANCED",
+   "bbox": [
+    496.8,
+    56.2,
+    506.9,
+    165.3
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIMENSIONS",
+   "bbox": [
+    496.8,
+    167.8,
+    506.9,
+    224.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "AND",
+   "bbox": [
+    496.8,
+    227.2,
+    506.9,
+    246.2
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "BASIC",
+   "bbox": [
+    496.8,
+    248.7,
+    506.9,
+    275.7
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIMENSIONS",
+   "bbox": [
+    486.0,
+    56.2,
+    496.0,
+    113.3
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DEFINED",
+   "bbox": [
+    486.0,
+    115.9,
+    496.0,
+    155.4
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ON",
+   "bbox": [
+    486.0,
+    157.9,
+    496.0,
+    171.4
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "THE",
+   "bbox": [
+    486.0,
+    173.9,
+    496.0,
+    191.9
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DRAWING",
+   "bbox": [
+    486.0,
+    194.4,
+    496.0,
+    237.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "TAKE",
+   "bbox": [
+    486.0,
+    240.2,
+    496.0,
+    263.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PRECEDENCE",
+   "bbox": [
+    475.0,
+    56.2,
+    485.1,
+    118.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "OVER",
+   "bbox": [
+    475.0,
+    121.3,
+    485.1,
+    146.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIMENSIONAL",
+   "bbox": [
+    475.0,
+    149.3,
+    485.1,
+    211.3
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DATA",
+   "bbox": [
+    475.0,
+    213.8,
+    485.1,
+    237.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DEFINED",
+   "bbox": [
+    475.0,
+    240.3,
+    485.1,
+    279.7
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "BY",
+   "bbox": [
+    475.0,
+    282.2,
+    485.1,
+    294.2
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "THE",
+   "bbox": [
+    464.1,
+    56.7,
+    474.2,
+    74.7
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "MODEL.",
+   "bbox": [
+    464.1,
+    77.2,
+    474.2,
+    111.7
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "OBTAIN",
+   "bbox": [
+    464.1,
+    116.7,
+    474.2,
+    150.1
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ALL",
+   "bbox": [
+    464.1,
+    152.6,
+    474.2,
+    168.7
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "OTHER",
+   "bbox": [
+    464.1,
+    171.2,
+    474.2,
+    202.7
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIMENSIONAL",
+   "bbox": [
+    464.1,
+    205.2,
+    474.2,
+    267.2
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DATA",
+   "bbox": [
+    464.1,
+    269.7,
+    474.2,
+    293.6
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "FROM",
+   "bbox": [
+    453.2,
+    56.2,
+    463.2,
+    82.6
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "THE",
+   "bbox": [
+    453.2,
+    85.1,
+    463.2,
+    103.1
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "MODEL.",
+   "bbox": [
+    453.2,
+    105.6,
+    463.2,
+    140.1
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "THE",
+   "bbox": [
+    453.2,
+    145.1,
+    463.2,
+    163.1
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "MODEL",
+   "bbox": [
+    453.2,
+    165.6,
+    463.2,
+    197.6
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "REPRESENTS",
+   "bbox": [
+    453.2,
+    200.1,
+    463.2,
+    261.2
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "BASIC",
+   "bbox": [
+    453.2,
+    263.6,
+    463.2,
+    290.6
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIMENSIONAL",
+   "bbox": [
+    442.3,
+    56.2,
+    452.3,
+    118.3
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 5,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DATA",
+   "bbox": [
+    442.3,
+    120.8,
+    452.3,
+    144.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 5,
+   "src": "pdf_text"
+  },
+  {
+   "text": "UNLESS",
+   "bbox": [
+    442.3,
+    147.3,
+    452.3,
+    183.4
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 5,
+   "src": "pdf_text"
+  },
+  {
+   "text": "OTHERWISE",
+   "bbox": [
+    442.3,
+    185.9,
+    452.3,
+    240.4
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 5,
+   "src": "pdf_text"
+  },
+  {
+   "text": "SPECIFIED.",
+   "bbox": [
+    442.3,
+    242.8,
+    452.3,
+    292.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 5,
+   "src": "pdf_text"
+  },
+  {
+   "text": "3.",
+   "bbox": [
+    420.6,
+    43.6,
+    430.6,
+    51.1
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "APPLICABLE",
+   "bbox": [
+    420.6,
+    56.9,
+    430.6,
+    112.0
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "STANDARDS:",
+   "bbox": [
+    420.6,
+    114.4,
+    430.6,
+    172.5
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ASME",
+   "bbox": [
+    409.6,
+    56.9,
+    419.7,
+    82.5
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Y14.41-2003",
+   "bbox": [
+    409.6,
+    85.0,
+    419.7,
+    136.5
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "APPLIES",
+   "bbox": [
+    409.6,
+    139.1,
+    419.7,
+    176.7
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "TO",
+   "bbox": [
+    409.6,
+    179.2,
+    419.7,
+    191.6
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DATASET.",
+   "bbox": [
+    409.6,
+    194.1,
+    419.7,
+    238.0
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ASME",
+   "bbox": [
+    398.7,
+    56.9,
+    408.8,
+    82.5
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Y14.5M-1994",
+   "bbox": [
+    398.7,
+    85.0,
+    408.8,
+    139.0
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "APPLIES",
+   "bbox": [
+    398.7,
+    141.5,
+    408.8,
+    179.2
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "TO",
+   "bbox": [
+    398.7,
+    181.7,
+    408.8,
+    194.2
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIMENSIONING",
+   "bbox": [
+    398.7,
+    196.6,
+    408.8,
+    263.6
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "AND",
+   "bbox": [
+    398.7,
+    266.0,
+    408.8,
+    285.0
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "TOLERANCING.",
+   "bbox": [
+    387.8,
+    56.7,
+    397.8,
+    124.3
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "4.",
+   "bbox": [
+    366.1,
+    43.9,
+    376.2,
+    51.4
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "DIMENSION",
+   "bbox": [
+    366.1,
+    56.2,
+    376.2,
+    107.3
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "AND",
+   "bbox": [
+    366.1,
+    109.8,
+    376.2,
+    128.8
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "TOLERANCE",
+   "bbox": [
+    366.1,
+    131.3,
+    376.2,
+    186.2
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "VALUES",
+   "bbox": [
+    355.2,
+    56.9,
+    365.3,
+    92.4
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "SHOWN",
+   "bbox": [
+    355.2,
+    94.9,
+    365.3,
+    129.4
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "IN",
+   "bbox": [
+    355.2,
+    131.9,
+    365.3,
+    140.9
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "SQUARE",
+   "bbox": [
+    355.2,
+    143.4,
+    365.3,
+    181.4
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "BRACKETS",
+   "bbox": [
+    355.2,
+    183.9,
+    365.3,
+    232.4
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "[XXX]",
+   "bbox": [
+    344.3,
+    56.3,
+    354.3,
+    79.4
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ARE",
+   "bbox": [
+    344.3,
+    81.9,
+    354.3,
+    100.5
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "MILLIMETERS.",
+   "bbox": [
+    344.3,
+    103.0,
+    354.3,
+    165.4
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "5.",
+   "bbox": [
+    322.6,
+    43.6,
+    332.6,
+    51.2
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "MATERIAL:",
+   "bbox": [
+    322.6,
+    56.3,
+    332.6,
+    103.9
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "(.1195",
+   "bbox": [
+    322.6,
+    106.3,
+    332.6,
+    131.9
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "THICK)",
+   "bbox": [
+    322.6,
+    134.4,
+    332.6,
+    164.4
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "11",
+   "bbox": [
+    322.6,
+    166.9,
+    332.6,
+    176.9
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "GA",
+   "bbox": [
+    322.6,
+    179.4,
+    332.6,
+    192.4
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "304",
+   "bbox": [
+    322.6,
+    194.9,
+    332.6,
+    209.9
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "SST",
+   "bbox": [
+    311.7,
+    56.5,
+    321.7,
+    74.1
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "SHT,",
+   "bbox": [
+    311.7,
+    76.6,
+    321.7,
+    97.1
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ASTM",
+   "bbox": [
+    311.7,
+    99.6,
+    321.7,
+    124.6
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A240.",
+   "bbox": [
+    311.7,
+    127.1,
+    321.7,
+    150.6
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "6.",
+   "bbox": [
+    289.9,
+    43.6,
+    300.0,
+    51.1
+   ],
+   "conf": null,
+   "block": 10,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "UNITS:",
+   "bbox": [
+    289.9,
+    56.2,
+    300.0,
+    85.7
+   ],
+   "conf": null,
+   "block": 10,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "INCHES",
+   "bbox": [
+    289.9,
+    88.2,
+    300.0,
+    122.3
+   ],
+   "conf": null,
+   "block": 10,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Feature",
+   "bbox": [
+    552.0,
+    606.1,
+    563.2,
+    640.6
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "and",
+   "bbox": [
+    552.0,
+    643.4,
+    563.2,
+    660.1
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Specification",
+   "bbox": [
+    552.0,
+    662.9,
+    563.2,
+    719.8
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Index",
+   "bbox": [
+    552.0,
+    722.5,
+    563.2,
+    747.0
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "nist_ftc_09_asme1_rd_fsi.pdf",
+   "bbox": [
+    539.4,
+    606.1,
+    551.0,
+    732.2
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 1,
+   "src": "pdf_text"
+  }
+ ],
+ "lines": [
+  "PMI Fully-Toleranced Test Case 9 - View A",
+  "Includes Atomic Test Cases - 59, 61",
+  "NIST PMI Test Models - 2014",
+  "Rev D",
+  "nist_ftc_09_asme1_rd",
+  "NOTES (UNLESS OTHERWISE SPECIFIED):",
+  "1. CAD MODEL ___________ REV. __ IS REQUIRED TO",
+  "COMPLETE PRODUCT DEFINITION.",
+  "2. DIRECTLY-TOLERANCED DIMENSIONS AND BASIC",
+  "DIMENSIONS DEFINED ON THE DRAWING TAKE",
+  "PRECEDENCE OVER DIMENSIONAL DATA DEFINED BY",
+  "THE MODEL. OBTAIN ALL OTHER DIMENSIONAL DATA",
+  "FROM THE MODEL. THE MODEL REPRESENTS BASIC",
+  "DIMENSIONAL DATA UNLESS OTHERWISE SPECIFIED.",
+  "3. APPLICABLE STANDARDS:",
+  "ASME Y14.41-2003 APPLIES TO DATASET.",
+  "ASME Y14.5M-1994 APPLIES TO DIMENSIONING AND",
+  "TOLERANCING.",
+  "4. DIMENSION AND TOLERANCE",
+  "VALUES SHOWN IN SQUARE BRACKETS",
+  "[XXX] ARE MILLIMETERS.",
+  "5. MATERIAL: (.1195 THICK) 11 GA 304",
+  "SST SHT, ASTM A240.",
+  "6. UNITS: INCHES",
+  "Feature and Specification Index",
+  "nist_ftc_09_asme1_rd_fsi.pdf"
+ ]
+}

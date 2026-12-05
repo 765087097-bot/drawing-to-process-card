@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>图纸工艺助手 · D2 数字原型</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mark">
+        <div class="logo">PE</div>
+        <div>
+          <h1>图纸工艺助手</h1>
+          <p>D2 数字原型 · 演示环境</p>
+        </div>
+      </div>
+    </div>
+    <nav class="nav" id="nav">
+      <div class="nav-label">工作流</div>
+      <button data-nav="workbench" class="active"><span class="idx">01</span><span class="txt">工作台</span><span class="dot"></span></button>
+      <button data-nav="analyze"><span class="idx">02</span><span class="txt">识别与校验</span><span class="dot"></span></button>
+      <button data-nav="draft"><span class="idx">03</span><span class="txt">工序卡草稿</span><span class="dot"></span></button>
+      <button data-nav="review"><span class="idx">04</span><span class="txt">复核签审</span><span class="dot"></span></button>
+      <div class="nav-label">证据</div>
+      <button data-nav="metrics"><span class="idx">05</span><span class="txt">指标看板</span><span class="dot"></span></button>
+      <button data-nav="tests"><span class="idx">06</span><span class="txt">四类测试</span><span class="dot"></span></button>
+      <div class="nav-label">交付物</div>
+      <a href="viewer.html"><span class="idx">07</span><span class="txt">文档查看</span><span class="dot"></span></a>
+    </nav>
+    <div class="side-foot">
+      <b>数据口径</b><br>
+      5 个零件 · 20 条版本记录<br>
+      3 零件 24 道工序 · 12 台设备
+    </div>
+  </aside>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="crumb" id="crumb"></div>
+      <div class="spacer"></div>
+      <div class="svc" id="svc">
+        <span class="lamp"></span>
+        <span id="svcText">AI 识别服务正常</span>
+        <button data-action="toggle-ai" id="svcBtn">模拟宕机</button>
+      </div>
+      <button class="btn sm" data-action="reset">重置演示</button>
+    </div>
+    <div class="content" id="view"></div>
+  </div>
+</div>
+<div id="toast"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

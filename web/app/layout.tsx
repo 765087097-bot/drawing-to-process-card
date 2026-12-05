@@ -1,0 +1,80 @@
+import type { Metadata } from 'next';
+import Link from 'next/link';
+import { headers } from 'next/headers';
+import NavLink from '@/components/NavLink';
+import { currentRole, uploadEnabled } from '@/lib/env';
+import { authMode } from '@/lib/auth/config';
+import { ROLE_LABEL, can, type Role } from '@/lib/auth/roles';
+import './globals.css';
+
+export const metadata: Metadata = {
+  title: '客户图纸识别 · 工序卡草稿',
+  description: 'AI 只出草稿，确认必须由人完成',
+};
+
+const ROLE_STYLE: Record<Role, string> = {
+  sales: 'border-sky-200 bg-sky-50 text-sky-700',
+  engineer: 'border-indigo-200 bg-indigo-50 text-indigo-700',
+  reviewer: 'border-amber-200 bg-amber-50 text-amber-700',
+  approver: 'border-emerald-200 bg-emerald-50 text-emerald-700',
+  guest: 'border-slate-200 bg-slate-50 text-slate-600',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // middleware 只在认证通过后才写 x-demo-role；用它判断「已登录」，
+  // 避免登录页也顶着一个角色徽章
+  const roleHeader = headers().get('x-demo-role');
+  const signedIn = Boolean(roleHeader) || authMode() === 'demo';
+  const role = currentRole();
+
+  return (
+    <html lang="zh-CN">
+      <body>
+        <header className="sticky top-0 z-40 border-b border-line bg-white/85 backdrop-blur">
+          <div className="mx-auto flex max-w-[1400px] items-center gap-5 px-5 py-2.5">
+            <Link href="/" className="flex items-center gap-2.5">
+              <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent text-[13px] font-bold text-white shadow-card">
+                PC
+              </span>
+              <span className="leading-tight">
+                <span className="block text-[15px] font-semibold tracking-tight">图纸 → 工序卡</span>
+                <span className="block text-[10px] uppercase tracking-[0.14em] text-slate-400">
+                  Drawing to Routing
+                </span>
+              </span>
+            </Link>
+            <nav className="flex items-center gap-1">
+              <NavLink href="/">工作台</NavLink>
+              <NavLink href="/desk">总控台</NavLink>
+              {can(role, 'upload') && uploadEnabled() && <NavLink href="/upload">上传图纸</NavLink>}
+              {can(role, 'viewMetrics') && <NavLink href="/metrics">指标看板</NavLink>}
+              {can(role, 'viewMetrics') && <NavLink href="/corrections">修正台账</NavLink>}
+            </nav>
+            <div className="ml-auto flex items-center gap-2">
+              <span className="hidden rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 sm:inline">
+                AI 仅出草稿 · 人工确认后生效
+              </span>
+              {signedIn && (
+                <>
+                  <span className={`rounded-lg border px-2.5 py-1 text-xs font-medium ${ROLE_STYLE[role]}`}>
+                    {ROLE_LABEL[role]}
+                  </span>
+                  <a
+                    href="/api/auth/logout"
+                    className="rounded-lg px-2 py-1 text-xs text-slate-400 transition hover:bg-slate-100 hover:text-ink"
+                  >
+                    退出
+                  </a>
+                </>
+              )}
+            </div>
+          </div>
+        </header>
+        <main className="mx-auto max-w-[1400px] px-5 py-6">{children}</main>
+        <footer className="mx-auto max-w-[1400px] px-5 pb-8 pt-2 text-[11px] text-slate-400">
+          每张工序卡都留有人工签审轨迹：工艺员核对 → 审核员复核 → 主管批准锁定。
+        </footer>
+      </body>
+    </html>
+  );
+}

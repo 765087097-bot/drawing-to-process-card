@@ -1,0 +1,18 @@
+【nist / machined-part-drawing-nist-ftc-07-gd-t-6424b1ee_p4】US government work (public domain)
+----------------------------------------
+Y
+Z
+X
+INNER AND OUTER WALL
+OF ENTIRE GROOVE
+.030 A B C
+.005 A B C
+R.012 - .022
+INNER AND OUTER RADII
+OF ENTIRE GROOVE
+.006 A B C
+PMI Fully-Toleranced Test Case 7 - View D
+No Atomic Test Cases Included in This View
+NIST PMI Test Models - 2014
+Rev D
+nist_ftc_07_asme1_rd

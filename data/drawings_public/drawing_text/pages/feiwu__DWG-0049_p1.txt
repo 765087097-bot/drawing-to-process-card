@@ -1,0 +1,33 @@
+【feiwu / DWG-0049_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料标准] GB/T 3098
+[表面处理] 喷砂
+[热处理] 调质
+----------------------------------------
+其余
+0.1
+00.05 00.1
+0+5 +0. B +0.3 0loso $69±0.1
+050 C1
+0.03 [2 00.1
+(100)
+00.1 B
+490±1.25
+FINEWORK
+H 3:1  Teper haressis 10 level,refer ho S08982]GB/T 3098.21; Technical Requirements 1、调质硬度被10级，参图IS0898-2CGB/T3098.2)； 技术要求 2025.08.18 外来文件
+2.her ndtersurfaedr cotgacoingGB/T684 akoating Ihiness >11m; 2、内外表面达克罗处理，按照
+bisall sprayst>hsufaceit drst; a]除层厚度>10cm;
+3. Accoring to GB/T229 shandard, hrished protuct sheck atsorpfion functiun b)雾试验>1000h，表面元红锈；
+test-40e:A/Kv>27) .The halerances of linear and ange size vithou marlingrefer mlevel in S0 2768-1, Ihe shape and posifion refer to Hlevel in IS0 2768-2; 4、不江公本时减性和角度尺寸的公差按酬IS02768-1中m级执行，形状和位置公差按 3、 9标准对成品做冲击试验：-40℃：A/KV>27J；
+5. Effechive protection packang for protut aearance. ISO
+5.对产品外观进行有效的防护包装，
+Thread vrapping Ireanent: 注：螺套需配制堵头（图纸编号：10.15.02788（B））并通过密封试验
+Theoerufaceand astigSa.fferlefif salasfinsurcerughessRaax anRa
+63and store adyerntent. mustbe sed h 24 hoursaffe sanlstng:
+2.Tbl shalhlleed
+and f hl rface shall te wreape vih layrs f sik thread; No meta eposure,
+3.Use 螺栓勃理现处理： mdinary untvisted yan fr ining, Fhe surfaceirregularity affer winting shal nof exceed 2nm, 名称 反份公 42CrMoA 成飞新材
+1、外表面喷砂Sa2.5.喷砂完成后表面粗糙度上展值Ra12.5.下限值Ra6.3，并在于燥环境下保存，喷 编制 泰神恒2025.08.11 CFWindPower
+砂后24小耐之内必须完成使用： 校对 李查 2025.08.11 防料水记 重量 比例 GWBD-A试验螺套（M42-490)
+2、螺栓套继纱处理，将纱线缠满环槽，之后凸台及整个表面增加锥绕2层丝线；不得出现金属外露； 窄核 谢 点2025.08.11 4.28 1:2
+3、使用24.00Fex普通无提纱线继纱，链纱后表面不平直度不超过2mm.
+营准 本2025.08.11 共1页 第1页

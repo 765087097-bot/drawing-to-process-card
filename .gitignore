@@ -1,0 +1,73 @@
+# 项目根 .gitignore
+# 作用：兜底防止「根目录或任意子目录」的密钥、依赖、构建缓存进入版本库。
+# 说明：web/.gitignore 已覆盖 web/ 下的 .env*，此处再兜一层，防止将来在根目录
+#       或 services/、scripts/ 里放密钥文件时漏掉。
+
+# ---------- 密钥与凭证（最高优先级） ----------
+.env
+.env.*
+!.env.example
+*.env
+.env.local.*
+.env*.bak*
+# Cloudflare Pages 部署令牌（仅本机临时使用，永不入库）
+.cf_token*
+# 复测用的 cookie / 登录日志 / 抓取页面
+cookies.txt
+login*.log
+# SSL 私钥
+*.pem
+*.key
+!next-env.d.ts
+
+# ---------- 依赖 ----------
+node_modules/
+.pnp
+.pnp.js
+.yarn/
+.pnpm-store/
+
+# ---------- Python 虚拟环境与缓存 ----------
+services/**/.venv
+services/**/.venv*/
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+*.pyo
+
+# ---------- 体积过大的过程物（非源码，可再生成） ----------
+_work/pdf_samples/
+_work/shots/
+_work/ppt/
+_work/course_zips/
+_work/charts/
+
+# ---------- 构建产物与缓存 ----------
+web/.next/
+web/.next-*/
+web/out/
+web/.turbo/
+web/.vercel/
+**/.wrangler/
+*.tsbuildinfo
+.history/
+
+# ---------- 日志与临时文件 ----------
+*.log
+*.tmp
+*.temp
+~$*
+*.swp
+
+# ---------- 操作系统 ----------
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 注意：以下内容**故意不忽略**，属于项目交付物，需入库：
+#   docs/            文档与归档
+#   data/            数据集与台账
+#   deploy/pages-proxy/dist/   反代 Worker 源（dist 里只有 _worker.js + index.html）
+#   deploy/pages-proxy/package.json / package-lock.json
+# 若将来需要忽略某个具体子目录，请写全路径，不要用笼统的 dist/。

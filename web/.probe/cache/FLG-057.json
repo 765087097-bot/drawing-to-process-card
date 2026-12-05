@@ -1,0 +1,156 @@
+{
+  "drawing_no": "FLG-057",
+  "dimensions": [
+    {
+      "nominal": 190,
+      "up": null,
+      "lo": null,
+      "raw": "φ190 h8"
+    },
+    {
+      "nominal": 80,
+      "up": null,
+      "lo": null,
+      "raw": "φ80 H8"
+    },
+    {
+      "nominal": 11,
+      "up": null,
+      "lo": null,
+      "raw": "4-φ11"
+    },
+    {
+      "nominal": 0.2,
+      "up": null,
+      "lo": null,
+      "raw": "位置度 φ0.2"
+    },
+    {
+      "nominal": 154,
+      "up": 0.1,
+      "lo": -0.1,
+      "raw": "分布圆 φ154±0.1"
+    },
+    {
+      "nominal": 20,
+      "up": 0.1,
+      "lo": -0.1,
+      "raw": "20±0.1"
+    },
+    {
+      "nominal": 0.08,
+      "up": null,
+      "lo": null,
+      "raw": "端面跳动 0.08"
+    },
+    {
+      "nominal": 0.5,
+      "up": null,
+      "lo": null,
+      "raw": "未注倒角 C0.5"
+    }
+  ],
+  "rows": [
+    {
+      "label": "图号",
+      "value": "FLG-057",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "零件名称",
+      "value": "法兰盘",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "图纸版本",
+      "value": "v3",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "材料牌号",
+      "value": "45#钢",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "比例",
+      "value": "1:1",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    },
+    {
+      "label": "通用公差标准",
+      "value": "GB/T1804-m",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "热处理",
+      "value": "调质 HB220-250",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "表面处理",
+      "value": "发黑处理，膜厚 3-5μm",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "表面粗糙度",
+      "value": "Ra1.6",
+      "num": "",
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.9
+    },
+    {
+      "label": "数量/批量",
+      "value": "800",
+      "num": 800,
+      "up": "",
+      "lo": "",
+      "unit": "",
+      "conf": 0.95
+    }
+  ],
+  "usage": {
+    "completion_tokens": 1938,
+    "prompt_tokens": 3148,
+    "total_tokens": 5086,
+    "prompt_tokens_details": {
+      "cached_tokens": 1592
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  }
+}

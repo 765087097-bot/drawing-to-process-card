@@ -1,0 +1,37 @@
+【feiwu / DWG-0038_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] ched Plug Drawing Number: traceability n
+[材料标准] GB/T3098
+[热处理] HRC26
+[图幅] A3
+----------------------------------------
+=
+Q0.8 Ra6.3 Root clearing 清根
+83±0.  440.2 45°倾角
+Ra6.3 C2
+265±0.5 8. 7,0.2 145. 3+0.5
+B
+83±0 0+8
+R0.8
+S112
+560.2
+565+!
+技术要求：
+Technical requirement:
+1.强度等级：丨0级，HRC26-36，其余机械性能按GB/T3098.2执行；
+I.Strength grade: l0, the other mechanical properties should be FINEWORK
+comply with°GB/T 3098.2;
+2.表面处理：达克罗按GB/T丨8684执行，满足1000小时盐雾试验； surface， according toGB/T 18584，salt spray test 2025.12.09 R
+R1
+ly wi+h GB5779.2-2000; 外来文件
+4.低温冲击：-40°C冲击功≥27J;
+cryogenic impact: the average impact absorption Akv acuity 27J work;
+5.螺纹镀后实际轮廓上的任何点均不应超越H规定的最大实体牙型，保证螺栓能够顺利旋入；
+5.After the thread is plated，any point on the actual contour should not exceed
+the maximum solid tooth profile specified by H to ensure that thebolt 远景能源有限公司 Iten 60. Descriplion Security Leve1:
+can be screwed in smoothy Bolt sleeve Confidential
+受控文件 Stote: We ight (Kg): Mofer iol: Projestiosmethet
+发放日期：2025年12月086 B Appr oved 13. 09 42CrMoA
+7.螺栓套匹配的堵头图号<ENVB丨|0093|>，追溯号标刻在堵头上 文控中心003 Creoted by / date: jiｎdoｎg.hul 02-Dec-25 Poge / of: 1/2 permission of the ovser. The draving ond costent 11moy sotbe isproperty of Eavision Energy LTD.
+is engraved on the plug. 7.Bolt Sleeve Matched Plug Drawing Number: traceability number B 04-Dec-25 jian.zh] Responsible by dole Fornot: A3 Envision
+Anficorrosion Mar k Counts DCO/ECO NO. DATE weiliang.chen Approved by / dole: Scole: 1 : 2
+2 4 5 6

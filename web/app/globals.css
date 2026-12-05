@@ -1,0 +1,98 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+body {
+  @apply bg-canvas text-ink antialiased;
+}
+
+/* ---------- 基础元件 ---------- */
+
+.card {
+  @apply rounded-xl border border-line bg-white shadow-card;
+}
+.card-head {
+  @apply flex items-center justify-between gap-3 border-b border-line px-4 py-3;
+}
+.card-title {
+  @apply text-sm font-semibold tracking-tight text-ink;
+}
+.card-body {
+  @apply p-4;
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-1.5 rounded-lg border border-line bg-white px-3 py-1.5 text-sm font-medium text-ink transition hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40;
+}
+.btn-primary {
+  @apply border-transparent bg-brand text-white hover:bg-brand-700;
+}
+.btn-ghost {
+  @apply border-transparent bg-transparent text-muted hover:bg-slate-100 hover:text-ink;
+}
+.btn-sm {
+  @apply px-2 py-1 text-xs;
+}
+.btn:focus-visible,
+.field:focus-visible {
+  @apply outline-none ring-2 ring-brand/30 ring-offset-1;
+}
+
+.field {
+  @apply w-full rounded-lg border border-line bg-white px-2.5 py-1.5 text-sm transition placeholder:text-slate-400 focus:border-brand/60;
+}
+
+.chip {
+  @apply inline-flex items-center gap-1 rounded-md border border-line bg-slate-50 px-2 py-0.5 text-xs font-medium text-muted;
+}
+
+/* ---------- 表格 ---------- */
+.tbl {
+  @apply w-full border-collapse text-sm;
+}
+.tbl th {
+  @apply border border-line bg-slate-50 px-2 py-2 text-left font-medium text-slate-500;
+}
+.tbl td {
+  @apply border border-line px-2 py-2 align-top;
+}
+
+/* ---------- 置信度三档 ---------- */
+.tag {
+  @apply inline-flex items-center rounded px-1.5 py-0.5 text-xs font-medium;
+}
+.tag-auto {
+  @apply bg-emerald-50 text-emerald-700;
+}
+.tag-yellow {
+  @apply bg-amber-50 text-amber-700;
+}
+.tag-manual {
+  @apply bg-rose-50 text-rose-700;
+}
+
+/* ---------- 视觉细节 ---------- */
+.hairline {
+  @apply border-line;
+}
+.mono {
+  @apply font-mono text-[11px] tracking-tight;
+}
+.sheen {
+  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0));
+}
+
+/* 图纸定位框：选中时脉冲，帮助人眼在密集线条里找到它 */
+.box-active {
+  animation: box-pulse 1.6s ease-in-out infinite;
+}
+
+/* 滚动条细一点，右侧字段长列表更安静 */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 transparent;
+}

@@ -1,0 +1,12 @@
+【nist / machined-part-drawing-nist-ctc-03-gd-t-e0e5d85d_p1】US government work (public domain)
+----------------------------------------
+PMI Complex Test Case 3
+Includes Atomic Test Cases - 6, 13, 14, 20, 27, 32, 36, 39, 45, 46
+NIST PMI Test Models - 2012
+Test Model 3
+Rev C
+Datum Feature F not
+referenced - justifies
+placing MCS at center
+of large hole on flange
+nist_ctc_03_asme1_rc

@@ -1,0 +1,29 @@
+{
+  "scope": "drawings.uploaded_by='seed-history'",
+  "repaired": [
+    {
+      "card_no": "FW-DWG002-GK-001",
+      "card_version": 1,
+      "status": "locked",
+      "old_hash": "6d8c29699a5149055fd36817d8b2ebfd2ffbff91c36ef4e5dc76568aea51e42e",
+      "new_hash": "f702127c7411ea157db9c276143de871df79349b470ca9272c63ad41ecf9a57a",
+      "repaired_at": "2026-11-24T15:57:30.932Z"
+    },
+    {
+      "card_no": "FW-DWG003-GK-001",
+      "card_version": 1,
+      "status": "locked",
+      "old_hash": "66a20b30da7d19cd811bf8a973c89845942748ce0f7a6ebf80663deaafa86180",
+      "new_hash": "14906e7eafeefc8b5fa03a4a4f8261529a4a2f7b5f2ae995c2c299f35e5968bc",
+      "repaired_at": "2026-11-24T15:57:32.435Z"
+    },
+    {
+      "card_no": "FW-DWG001-GK-001",
+      "card_version": 1,
+      "status": "locked",
+      "old_hash": "a1ffa6e90929f7f92ffc80c6ae52d82557e83452e27f7cdc9d6870f640372e7d",
+      "new_hash": "88336f20fdcd790f99e9a58adda336de30ce170fcf4e4df7d4763495a228cd47",
+      "repaired_at": "2026-11-24T15:57:34.253Z"
+    }
+  ]
+}

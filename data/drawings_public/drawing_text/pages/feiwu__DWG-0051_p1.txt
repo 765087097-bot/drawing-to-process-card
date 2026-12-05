@@ -1,0 +1,28 @@
+【feiwu / DWG-0051_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] req. Purch.spec. Mass
+[材料标准] DIN976-1-
+[螺纹] M42x4
+[图幅] A3
+[重量] 1kg
+----------------------------------------
+保密文件
+外泄 12601406 2025-11
+保密文件 请勿外泄 12601406 2025-11-
+D
+470±2 (M42x4,5)
+100±2 100±2
+件请勿外泄126014
+Marking
+受控
+刃外泄 12601406 2025-11-25
+B
+Thebolt/nut assemblyshall ineveryaspectbeinaccordancewithDlN976-1
+Item Qty Dimension Alt. Dim. 1 Alt. Dim. 2 Mat.req. Purch.spec. Mass
+1 042 042 Weight app:5,1kg S/TR: Area: A (See PO) 10.9 ZPS 1009554 EC2 5.1kg
+Part: Draw. format:
+ISO
+Bolt/nutM42x470-10.9-FZV-DIN976-1-Special
+A3
+SIEMENS Draw.scale Sheet no.:
+nondestructivetesting,surfacetreatmentetc.seesubmitted technicalspecificationsgivenbythepurchaseorder.- defined in appendix E1.1in Additionaltechnicalrequirements Technicalinformation-,anddrawingrelatedrequirementsare Additionalrequirementsregardingbase-material,welding, 220610 Date: ECNno. 52583 DSE Init: +459942 Phone: 2882 The contents must be used only as agreed with us. third party without our written permission. Rrearh nf the above will cause legal action. Wind Power A/S Borupvej16 Tel. +45 9942 2222 WindPowerA/S Brande 1013336 Draw. no.: 1/ 1
+6 5 4 3 2

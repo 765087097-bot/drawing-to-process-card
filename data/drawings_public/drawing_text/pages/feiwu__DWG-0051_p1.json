@@ -1,0 +1,814 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0051_p1",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  1755,
+  1240
+ ],
+ "字段候选": {
+  "材料": "req. Purch.spec. Mass",
+  "材料标准": "DIN976-1-",
+  "螺纹": "M42x4",
+  "图幅": "A3",
+  "重量": "1kg"
+ },
+ "行数": 21,
+ "blocks": [
+  {
+   "text": "保密文件",
+   "bbox": [
+    747.5,
+    43.2,
+    880.2,
+    170.0
+   ],
+   "conf": 0.9983,
+   "src": "ocr"
+  },
+  {
+   "text": "外泄 12601406 2025-11",
+   "bbox": [
+    1401.2,
+    66.9,
+    1679.8,
+    343.5
+   ],
+   "conf": 0.9957,
+   "src": "ocr"
+  },
+  {
+   "text": "保密文件 请勿外泄 12601406 2025-11-",
+   "bbox": [
+    129.1,
+    80.1,
+    576.7,
+    527.5
+   ],
+   "conf": 0.9912,
+   "src": "ocr"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    28.3,
+    148.0,
+    39.8,
+    162.0
+   ],
+   "conf": 0.9974,
+   "src": "ocr"
+  },
+  {
+   "text": "470±2",
+   "bbox": [
+    814.7,
+    334.7,
+    877.5,
+    355.8
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "(M42x4,5)",
+   "bbox": [
+    1386.1,
+    338.2,
+    1415.3,
+    434.2
+   ],
+   "conf": 0.9626,
+   "src": "ocr"
+  },
+  {
+   "text": "100±2",
+   "bbox": [
+    1201.3,
+    391.0,
+    1263.2,
+    412.2
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "100±2",
+   "bbox": [
+    429.9,
+    398.9,
+    491.8,
+    421.0
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "件请勿外泄126014",
+   "bbox": [
+    699.7,
+    528.4,
+    957.1,
+    782.9
+   ],
+   "conf": 0.9973,
+   "src": "ocr"
+  },
+  {
+   "text": "Marking",
+   "bbox": [
+    201.7,
+    557.5,
+    276.9,
+    582.1
+   ],
+   "conf": 0.9982,
+   "src": "ocr"
+  },
+  {
+   "text": "受控",
+   "bbox": [
+    517.5,
+    721.3,
+    669.6,
+    819.9
+   ],
+   "conf": 0.9911,
+   "src": "ocr"
+  },
+  {
+   "text": "刃外泄 12601406 2025-11-25",
+   "bbox": [
+    152.1,
+    752.1,
+    472.4,
+    1070.9
+   ],
+   "conf": 0.9927,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    27.4,
+    764.4,
+    41.6,
+    782.9
+   ],
+   "conf": 0.9993,
+   "src": "ocr"
+  },
+  {
+   "text": "Thebolt/nut assemblyshall ineveryaspectbeinaccordancewithDlN976-1",
+   "bbox": [
+    939.4,
+    818.2,
+    1625.0,
+    841.1
+   ],
+   "conf": 0.9761,
+   "src": "ocr"
+  },
+  {
+   "text": "Mat.req.",
+   "bbox": [
+    1309.2,
+    892.1,
+    1374.6,
+    916.8
+   ],
+   "conf": 0.9954,
+   "src": "ocr"
+  },
+  {
+   "text": "Mass",
+   "bbox": [
+    1644.4,
+    892.1,
+    1688.7,
+    915.9
+   ],
+   "conf": 0.9956,
+   "src": "ocr"
+  },
+  {
+   "text": "Dimension",
+   "bbox": [
+    861.6,
+    893.0,
+    935.0,
+    913.3
+   ],
+   "conf": 0.9978,
+   "src": "ocr"
+  },
+  {
+   "text": "Qty",
+   "bbox": [
+    784.6,
+    893.9,
+    812.0,
+    914.1
+   ],
+   "conf": 0.999,
+   "src": "ocr"
+  },
+  {
+   "text": "Alt. Dim. 1",
+   "bbox": [
+    1021.7,
+    893.9,
+    1092.5,
+    912.4
+   ],
+   "conf": 0.9787,
+   "src": "ocr"
+  },
+  {
+   "text": "Alt. Dim. 2",
+   "bbox": [
+    1180.0,
+    893.9,
+    1252.6,
+    912.4
+   ],
+   "conf": 0.9634,
+   "src": "ocr"
+  },
+  {
+   "text": "Purch.spec.",
+   "bbox": [
+    1462.2,
+    893.9,
+    1547.1,
+    913.3
+   ],
+   "conf": 0.9949,
+   "src": "ocr"
+  },
+  {
+   "text": "Item",
+   "bbox": [
+    740.4,
+    895.7,
+    773.1,
+    912.4
+   ],
+   "conf": 0.9736,
+   "src": "ocr"
+  },
+  {
+   "text": "5.1kg",
+   "bbox": [
+    1617.9,
+    912.4,
+    1667.4,
+    936.2
+   ],
+   "conf": 0.8938,
+   "src": "ocr"
+  },
+  {
+   "text": "042",
+   "bbox": [
+    819.1,
+    914.1,
+    853.6,
+    933.5
+   ],
+   "conf": 0.9323,
+   "src": "ocr"
+  },
+  {
+   "text": "042",
+   "bbox": [
+    978.3,
+    914.1,
+    1012.0,
+    933.5
+   ],
+   "conf": 0.8989,
+   "src": "ocr"
+  },
+  {
+   "text": "10.9",
+   "bbox": [
+    1295.9,
+    914.1,
+    1331.3,
+    933.5
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "ZPS 1009554",
+   "bbox": [
+    1437.4,
+    915.9,
+    1530.3,
+    933.5
+   ],
+   "conf": 0.9619,
+   "src": "ocr"
+  },
+  {
+   "text": "1",
+   "bbox": [
+    794.3,
+    918.6,
+    802.3,
+    929.1
+   ],
+   "conf": 0.9986,
+   "src": "ocr"
+  },
+  {
+   "text": "S/TR: Area: A (See PO)",
+   "bbox": [
+    1244.6,
+    930.0,
+    1449.8,
+    965.2
+   ],
+   "conf": 0.9417,
+   "src": "ocr"
+  },
+  {
+   "text": "Weight app:5,1kg",
+   "bbox": [
+    1002.2,
+    930.9,
+    1136.7,
+    961.7
+   ],
+   "conf": 0.8711,
+   "src": "ocr"
+  },
+  {
+   "text": "EC2",
+   "bbox": [
+    1614.4,
+    937.9,
+    1664.8,
+    965.2
+   ],
+   "conf": 0.996,
+   "src": "ocr"
+  },
+  {
+   "text": "Part:",
+   "bbox": [
+    1002.2,
+    962.6,
+    1037.6,
+    982.8
+   ],
+   "conf": 0.9923,
+   "src": "ocr"
+  },
+  {
+   "text": "Draw. format:",
+   "bbox": [
+    1525.0,
+    965.2,
+    1599.3,
+    980.2
+   ],
+   "conf": 0.9937,
+   "src": "ocr"
+  },
+  {
+   "text": "ISO",
+   "bbox": [
+    1650.6,
+    978.4,
+    1674.5,
+    996.1
+   ],
+   "conf": 0.9702,
+   "src": "ocr"
+  },
+  {
+   "text": "Bolt/nutM42x470-10.9-FZV-DIN976-1-Special",
+   "bbox": [
+    1036.7,
+    991.6,
+    1456.9,
+    1014.5
+   ],
+   "conf": 0.9818,
+   "src": "ocr"
+  },
+  {
+   "text": "A3",
+   "bbox": [
+    1540.9,
+    1026.9,
+    1581.6,
+    1055.1
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "Draw.scale",
+   "bbox": [
+    1528.5,
+    1058.6,
+    1594.9,
+    1078.0
+   ],
+   "conf": 0.9947,
+   "src": "ocr"
+  },
+  {
+   "text": "Sheet no.:",
+   "bbox": [
+    1632.9,
+    1059.5,
+    1691.3,
+    1076.2
+   ],
+   "conf": 0.9648,
+   "src": "ocr"
+  },
+  {
+   "text": "SIEMENS",
+   "bbox": [
+    1256.1,
+    1070.0,
+    1502.9,
+    1115.8
+   ],
+   "conf": 0.956,
+   "src": "ocr"
+  },
+  {
+   "text": "Additionaltechnicalrequirements",
+   "bbox": [
+    50.4,
+    1092.9,
+    287.5,
+    1111.4
+   ],
+   "conf": 0.9953,
+   "src": "ocr"
+  },
+  {
+   "text": "1/ 1",
+   "bbox": [
+    1629.4,
+    1100.9,
+    1676.3,
+    1120.2
+   ],
+   "conf": 0.9164,
+   "src": "ocr"
+  },
+  {
+   "text": "third party without our written permission.",
+   "bbox": [
+    1007.5,
+    1108.8,
+    1171.2,
+    1122.9
+   ],
+   "conf": 0.963,
+   "src": "ocr"
+  },
+  {
+   "text": "Additionalrequirementsregardingbase-material,welding,",
+   "bbox": [
+    51.3,
+    1110.5,
+    423.7,
+    1128.2
+   ],
+   "conf": 0.9768,
+   "src": "ocr"
+  },
+  {
+   "text": "The contents must be used only as agreed with us.",
+   "bbox": [
+    1006.6,
+    1118.5,
+    1207.4,
+    1132.6
+   ],
+   "conf": 0.9953,
+   "src": "ocr"
+  },
+  {
+   "text": "Draw. no.:",
+   "bbox": [
+    1582.5,
+    1126.4,
+    1640.9,
+    1144.9
+   ],
+   "conf": 0.9496,
+   "src": "ocr"
+  },
+  {
+   "text": "nondestructivetesting,surfacetreatmentetc.seesubmitted",
+   "bbox": [
+    49.5,
+    1127.3,
+    443.2,
+    1144.9
+   ],
+   "conf": 0.9833,
+   "src": "ocr"
+  },
+  {
+   "text": "Rrearh nf the above will cause legal action.",
+   "bbox": [
+    1008.4,
+    1129.9,
+    1178.3,
+    1141.4
+   ],
+   "conf": 0.9766,
+   "src": "ocr"
+  },
+  {
+   "text": "WindPowerA/S",
+   "bbox": [
+    1354.3,
+    1135.2,
+    1464.9,
+    1155.5
+   ],
+   "conf": 0.9956,
+   "src": "ocr"
+  },
+  {
+   "text": "Wind Power A/S",
+   "bbox": [
+    1051.8,
+    1139.6,
+    1131.4,
+    1151.9
+   ],
+   "conf": 0.9738,
+   "src": "ocr"
+  },
+  {
+   "text": "DSE",
+   "bbox": [
+    884.6,
+    1143.1,
+    920.8,
+    1163.4
+   ],
+   "conf": 0.9959,
+   "src": "ocr"
+  },
+  {
+   "text": "technicalspecificationsgivenbythepurchaseorder.-",
+   "bbox": [
+    49.5,
+    1144.0,
+    398.1,
+    1161.6
+   ],
+   "conf": 0.9905,
+   "src": "ocr"
+  },
+  {
+   "text": "220610",
+   "bbox": [
+    743.0,
+    1144.0,
+    796.1,
+    1162.5
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "52583",
+   "bbox": [
+    812.9,
+    1144.0,
+    859.8,
+    1163.4
+   ],
+   "conf": 0.9995,
+   "src": "ocr"
+  },
+  {
+   "text": "2882",
+   "bbox": [
+    950.0,
+    1144.0,
+    989.0,
+    1163.4
+   ],
+   "conf": 0.9993,
+   "src": "ocr"
+  },
+  {
+   "text": "1013336",
+   "bbox": [
+    1533.0,
+    1151.1,
+    1691.3,
+    1188.9
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "Borupvej16",
+   "bbox": [
+    1282.6,
+    1153.7,
+    1365.8,
+    1172.2
+   ],
+   "conf": 0.997,
+   "src": "ocr"
+  },
+  {
+   "text": "Brande",
+   "bbox": [
+    1425.1,
+    1154.6,
+    1475.5,
+    1170.4
+   ],
+   "conf": 0.9974,
+   "src": "ocr"
+  },
+  {
+   "text": "Technicalinformation-,anddrawingrelatedrequirementsare",
+   "bbox": [
+    50.4,
+    1160.7,
+    447.6,
+    1177.5
+   ],
+   "conf": 0.9878,
+   "src": "ocr"
+  },
+  {
+   "text": "Date:",
+   "bbox": [
+    747.5,
+    1163.4,
+    789.9,
+    1184.5
+   ],
+   "conf": 0.9793,
+   "src": "ocr"
+  },
+  {
+   "text": "ECNno.",
+   "bbox": [
+    802.3,
+    1163.4,
+    866.9,
+    1182.8
+   ],
+   "conf": 0.9192,
+   "src": "ocr"
+  },
+  {
+   "text": "Init:",
+   "bbox": [
+    887.2,
+    1164.3,
+    918.2,
+    1184.5
+   ],
+   "conf": 0.9241,
+   "src": "ocr"
+  },
+  {
+   "text": "Phone:",
+   "bbox": [
+    943.8,
+    1164.3,
+    996.0,
+    1182.8
+   ],
+   "conf": 0.9853,
+   "src": "ocr"
+  },
+  {
+   "text": "Tel. +45 9942 2222",
+   "bbox": [
+    1311.8,
+    1167.8,
+    1445.4,
+    1189.8
+   ],
+   "conf": 0.951,
+   "src": "ocr"
+  },
+  {
+   "text": "defined in appendix E1.1in",
+   "bbox": [
+    49.5,
+    1176.6,
+    230.0,
+    1194.2
+   ],
+   "conf": 0.9641,
+   "src": "ocr"
+  },
+  {
+   "text": "+459942",
+   "bbox": [
+    937.7,
+    1181.9,
+    1002.2,
+    1196.8
+   ],
+   "conf": 0.9987,
+   "src": "ocr"
+  },
+  {
+   "text": "6",
+   "bbox": [
+    139.8,
+    1197.7,
+    154.8,
+    1216.2
+   ],
+   "conf": 0.9973,
+   "src": "ocr"
+  },
+  {
+   "text": "2",
+   "bbox": [
+    1308.3,
+    1197.7,
+    1323.3,
+    1216.2
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "5",
+   "bbox": [
+    433.4,
+    1199.5,
+    444.9,
+    1213.6
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "4",
+   "bbox": [
+    726.2,
+    1200.4,
+    737.7,
+    1212.7
+   ],
+   "conf": 0.9997,
+   "src": "ocr"
+  },
+  {
+   "text": "3",
+   "bbox": [
+    1017.3,
+    1200.4,
+    1028.8,
+    1213.6
+   ],
+   "conf": 0.9989,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "保密文件",
+  "外泄 12601406 2025-11",
+  "保密文件 请勿外泄 12601406 2025-11-",
+  "D",
+  "470±2 (M42x4,5)",
+  "100±2 100±2",
+  "件请勿外泄126014",
+  "Marking",
+  "受控",
+  "刃外泄 12601406 2025-11-25",
+  "B",
+  "Thebolt/nut assemblyshall ineveryaspectbeinaccordancewithDlN976-1",
+  "Item Qty Dimension Alt. Dim. 1 Alt. Dim. 2 Mat.req. Purch.spec. Mass",
+  "1 042 042 Weight app:5,1kg S/TR: Area: A (See PO) 10.9 ZPS 1009554 EC2 5.1kg",
+  "Part: Draw. format:",
+  "ISO",
+  "Bolt/nutM42x470-10.9-FZV-DIN976-1-Special",
+  "A3",
+  "SIEMENS Draw.scale Sheet no.:",
+  "nondestructivetesting,surfacetreatmentetc.seesubmitted technicalspecificationsgivenbythepurchaseorder.- defined in appendix E1.1in Additionaltechnicalrequirements Technicalinformation-,anddrawingrelatedrequirementsare Additionalrequirementsregardingbase-material,welding, 220610 Date: ECNno. 52583 DSE Init: +459942 Phone: 2882 The contents must be used only as agreed with us. third party without our written permission. Rrearh nf the above will cause legal action. Wind Power A/S Borupvej16 Tel. +45 9942 2222 WindPowerA/S Brande 1013336 Draw. no.: 1/ 1",
+  "6 5 4 3 2"
+ ]
+}

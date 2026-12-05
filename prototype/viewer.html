@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>文档查看 · 图纸工艺助手</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  body{background:var(--bg,#f4f6f8)}
+  .doc-shell{display:flex;height:100vh;overflow:hidden}
+  .doc-list{width:300px;flex:0 0 300px;background:#0f2744;color:#dbe6f5;overflow:auto;padding:18px 0}
+  .doc-list h2{font-size:14px;letter-spacing:.08em;color:#8fa9cc;margin:0 20px 12px;font-weight:600}
+  .doc-list button{display:block;width:100%;text-align:left;background:none;border:0;color:#dbe6f5;
+    padding:12px 20px;font:13px/1.6 inherit;cursor:pointer;border-left:3px solid transparent}
+  .doc-list button:hover{background:rgba(255,255,255,.06)}
+  .doc-list button.on{background:rgba(59,130,246,.18);border-left-color:#60a5fa;color:#fff}
+  .doc-list .kind{display:inline-block;font-size:10px;padding:1px 5px;border:1px solid #4b6789;
+    border-radius:3px;margin-right:6px;color:#9db8d8}
+  .doc-main{flex:1;display:flex;flex-direction:column;min-width:0}
+  .doc-bar{height:52px;flex:0 0 52px;display:flex;align-items:center;gap:12px;padding:0 18px;
+    background:#fff;border-bottom:1px solid #e3e8ef}
+  .doc-bar b{font-size:14px;color:#1f2937}
+  .doc-bar .sp{flex:1}
+  .doc-bar a,.doc-bar button{font-size:12px;color:#1d4ed8;text-decoration:none;border:1px solid #c7d7f5;
+    background:#f4f8ff;padding:6px 10px;border-radius:4px;cursor:pointer}
+  .doc-body{flex:1;overflow:auto;background:#eef2f6;padding:18px}
+  .doc-body img{display:block;width:100%;max-width:1100px;margin:0 auto 14px;background:#fff;
+    box-shadow:0 1px 4px rgba(0,0,0,.12)}
+  .doc-body iframe{width:100%;height:100%;border:0;background:#fff;border-radius:4px}
+  .hint{padding:10px 20px;font-size:12px;color:#7b8ca3;line-height:1.7;border-bottom:1px solid rgba(255,255,255,.08)}
+</style>
+</head>
+<body>
+<div class="doc-shell">
+  <aside class="doc-list">
+    <h2>文档库</h2>
+    <div class="hint">PDF 逐页转图、Word 转 HTML，全部离线渲染，不发外部请求。</div>
+    <div id="list"></div>
+  </aside>
+  <main class="doc-main">
+    <div class="doc-bar">
+      <b id="title">正在载入…</b>
+      <span class="sp"></span>
+      <span id="meta" style="font-size:12px;color:#6b7c93"></span>
+      <a href="index.html">← 返回原型</a>
+    </div>
+    <div class="doc-body" id="body"></div>
+  </main>
+</div>
+<script>
+(async function () {
+  const list = document.getElementById('list');
+  const body = document.getElementById('body');
+  const title = document.getElementById('title');
+  const meta = document.getElementById('meta');
+  let data;
+  try {
+    data = await (await fetch('viewer/manifest.json', {cache: 'no-store'})).json();
+  } catch (e) {
+    body.innerHTML = '<p style="padding:20px;color:#b91c1c">未找到 viewer/manifest.json，请先运行 <code>python _work/viewer/build_viewer.py</code> 生成文档资源。</p>';
+    title.textContent = '文档未生成'; return;
+  }
+  if (!data.items || !data.items.length) {
+    body.innerHTML = '<p style="padding:20px;color:#b91c1c">文档库为空。</p>'; return;
+  }
+  const show = (it, btn) => {
+    [...list.querySelectorAll('button')].forEach(b => b.classList.toggle('on', b === btn));
+    title.textContent = it.title;
+    meta.textContent = it.type === 'pdf' ? (it.count + ' 页 · 只读') : 'Word 转换视图';
+    if (it.type === 'pdf') {
+      body.innerHTML = it.pages.map(p => `<img src="${p}" loading="lazy" alt="">`).join('');
+      body.scrollTop = 0;
+    } else {
+      body.innerHTML = `<iframe src="${it.url}" title="${it.title}"></iframe>`;
+    }
+  };
+  data.items.forEach((it, i) => {
+    const b = document.createElement('button');
+    b.innerHTML = `<span class="kind">${it.type === 'pdf' ? 'PDF' : 'DOCX'}</span>${it.title}`;
+    b.onclick = () => show(it, b);
+    list.appendChild(b);
+    if (i === 0) show(it, b);
+  });
+})();
+</script>
+</body>
+</html>

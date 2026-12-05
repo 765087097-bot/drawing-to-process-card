@@ -1,0 +1,7 @@
+【nist / machined-part-drawing-nist-ftc-08-gd-t-08f54df8_p4】US government work (public domain)
+----------------------------------------
+PMI Fully-Toleranced Test Case 8 - View D
+Includes Atomic Test Cases - 76, 77, 99
+NIST PMI Test Models - 2014
+Rev C
+nist_ftc_08_asme1_rc

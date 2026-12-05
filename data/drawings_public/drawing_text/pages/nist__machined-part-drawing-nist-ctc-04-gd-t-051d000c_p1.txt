@@ -1,0 +1,15 @@
+【nist / machined-part-drawing-nist-ctc-04-gd-t-051d000c_p1】US government work (public domain)
+----------------------------------------
+PMI Complex Test Case 4
+Includes Atomic Test Cases - 5, 9, 10, 12, 15, 16, 22, 30, 40, 49
+NIST PMI Test Models - 2012
+Test Model 4
+Rev D
+This tolerance applies
+to the top surfaces
+above datum features
+G and H. The string "2
+SURFACES" does not
+clarify which surfaces.
+Associativity will.
+nist_ctc_04_asme1_rd

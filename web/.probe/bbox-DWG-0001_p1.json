@@ -1,0 +1,275 @@
+{
+  "name": "真实脱敏 DWG-0001",
+  "file": "AI原生人才计划\\飞沃-客户图纸图像数据集-脱敏版-v0.1\\飞沃-客户图纸图像数据集-脱敏版-v0.1\\图纸图像\\DWG-0001_p1.png",
+  "imageSize": {
+    "width": 4967,
+    "height": 3508
+  },
+  "model": "doubao-seed-2-1-lite-260915",
+  "latencyMs": 27732,
+  "usage": {
+    "completion_tokens": 4055,
+    "prompt_tokens": 3149,
+    "total_tokens": 7204,
+    "prompt_tokens_details": {
+      "cached_tokens": 1592
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "counts": {
+    "fields": 10,
+    "fieldsWithValue": 10,
+    "dimensions": 0,
+    "bboxCount": 10
+  },
+  "oversize": [],
+  "slivers": [],
+  "drawerChecks": [
+    {
+      "key": "drawing_no",
+      "scale": 0.616,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        59
+      ],
+      "fits": true
+    },
+    {
+      "key": "part_name",
+      "scale": 0.888,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        77
+      ],
+      "fits": true
+    },
+    {
+      "key": "drawing_version",
+      "scale": 2.013,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        191
+      ],
+      "fits": true
+    },
+    {
+      "key": "surface_treatment",
+      "scale": 0.247,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        17
+      ],
+      "fits": true
+    },
+    {
+      "key": "surface_roughness",
+      "scale": 1.508,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        106
+      ],
+      "fits": true
+    },
+    {
+      "key": "thread",
+      "scale": 0.754,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        53
+      ],
+      "fits": true
+    },
+    {
+      "key": "weight",
+      "scale": 2.013,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        93
+      ],
+      "fits": true
+    },
+    {
+      "key": "scale",
+      "scale": 2.013,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        70
+      ],
+      "fits": true
+    },
+    {
+      "key": "sheet_size",
+      "scale": 4,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        208
+      ],
+      "fits": true
+    },
+    {
+      "key": "notes",
+      "scale": 0.232,
+      "mappedTopLeft": [
+        0,
+        0
+      ],
+      "boxInWindow": [
+        300,
+        82
+      ],
+      "fits": true
+    }
+  ],
+  "drawerBadFit": 0,
+  "rows": [
+    {
+      "key": "drawing_no",
+      "value": "BD-001558",
+      "conf": 0.9,
+      "bbox": [
+        4356,
+        2852,
+        4843,
+        2947
+      ]
+    },
+    {
+      "key": "part_name",
+      "value": "M30 BUSHING METALLIZED \"TULIP\"",
+      "conf": 0.9,
+      "bbox": [
+        4058,
+        3368,
+        4396,
+        3455
+      ]
+    },
+    {
+      "key": "drawing_version",
+      "value": "B2",
+      "conf": 0.9,
+      "bbox": [
+        4694,
+        2852,
+        4843,
+        2947
+      ]
+    },
+    {
+      "key": "surface_treatment",
+      "value": "热喷锌",
+      "conf": 0.9,
+      "bbox": [
+        2036,
+        2684,
+        3253,
+        2754
+      ]
+    },
+    {
+      "key": "surface_roughness",
+      "value": "Ra 6.3",
+      "conf": 0.9,
+      "bbox": [
+        124,
+        3350,
+        323,
+        3420
+      ]
+    },
+    {
+      "key": "thread",
+      "value": "M 30 x 3.5 - 6H",
+      "conf": 0.9,
+      "bbox": [
+        2210,
+        965,
+        2608,
+        1035
+      ]
+    },
+    {
+      "key": "weight",
+      "value": "2.86 kg",
+      "conf": 0.9,
+      "bbox": [
+        4644,
+        3385,
+        4793,
+        3431
+      ]
+    },
+    {
+      "key": "scale",
+      "value": "1:2",
+      "conf": 0.9,
+      "bbox": [
+        3974,
+        2964,
+        4123,
+        2999
+      ]
+    },
+    {
+      "key": "sheet_size",
+      "value": "A1",
+      "conf": 0.9,
+      "bbox": [
+        4793,
+        3438,
+        4868,
+        3490
+      ]
+    },
+    {
+      "key": "notes",
+      "value": "1,根据参考文件的要求和规范做； 2，所有的外部尺寸及公差都是在喷砂和金属化之前的； 3，喷砂前把孔堵上； 4，喷砂时表面被保护； 5，根据ISO1502用通止规检验螺纹。同心度用LM检具038878检验。 6，喷砂工序后，热喷锌应用于B到C的整个外表面。 7，操作时使用干净无油污的手套。",
+      "conf": 0.9,
+      "bbox": [
+        2012,
+        2438,
+        3303,
+        2789
+      ]
+    }
+  ],
+  "raw": "{\"fields\": {\"drawing_no\": {\"value\": \"BD-001558\", \"raw\": \"BD-001558/ B2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [877, 813, 975, 840]}, \"part_name\": {\"value\": \"M30 BUSHING METALLIZED \\\"TULIP\\\"\", \"raw\": \"M30 BUSHING METALLIZED \\\"TULIP\\\"\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [817, 960, 885, 985]}, \"drawing_version\": {\"value\": \"B2\", \"raw\": \"BD-001558/ B2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [945, 813, 975, 840]}, \"material\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"material_standard\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"heat_treatment\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"surface_treatment\": {\"value\": \"热喷锌\", \"raw\": \"6，喷砂工序后，热喷锌应用于B到C的整个外表面。\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [410, 765, 655, 785]}, \"surface_roughness\": {\"value\": \"Ra 6.3\", \"raw\": \"Ra 6,3\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [25, 955, 65, 975]}, \"thread\": {\"value\": \"M 30 x 3.5 - 6H\", \"raw\": \"M 30 x 3.5 - 6H (ISO 965-1)\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [445, 275, 525, 295]}, \"quantity\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"unit_system\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"general_tolerance\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"hardness\": {\"value\": null, \"raw\": null, \"confidence\": null, \"page\": 1, \"bbox\": null}, \"weight\": {\"value\": \"2.86 kg\", \"raw\": \"2.86 kg\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [935, 965, 965, 978]}, \"scale\": {\"value\": \"1:2\", \"raw\": \"SCALE 1:2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [800, 845, 830, 855]}, \"sheet_size\": {\"value\": \"A1\", \"raw\": \"A1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [965, 980, 980, 995]}, \"notes\": {\"value\": \"1,根据参考文件的要求和规范做； 2，所有的外部尺寸及公差都是在喷砂和金属化之前的； 3，喷砂前把孔堵上； 4，喷砂时表面被保护； 5，根据ISO1502用通止规检验螺纹。同心度用LM检具038878检验。 6，喷砂工序后，热喷锌应用于B到C的整个外表面。 7，操作时使用干净无油污的手套。\", \"raw\": \"1,根据参考文件的要求和规范做； 2，所有的外部尺寸及公差都是在喷砂和金属化之前的； 3，喷砂前把孔堵上； 4，喷砂时表面被保护； 5，根据ISO1502用通止规检验螺纹。同心度用LM检具038878检验。 6，喷砂工序后，热喷锌应用于B到C的整个外表面。 7，操作时使用干净无油污的手套。\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [405, 695, 665  , 795]}, \"dimensions\": [{\"nominal\": 229, \"tol_upper\": 1, \"tol_lower\": -1, \"unit\": null, \"raw\": \"229 ±1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [285, 55, 310, 70]}, {\"nominal\": 105, \"tol_upper\": 5, \"tol_lower\": -5, \"unit\": null, \"raw\": \"105 ±5\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [210, 95, 240, 108]}, {\"nominal\": 4.6, \"tol_upper\": 3, \"tol_lower\": -1, \"unit\": null, \"raw\": \"4.6 +3/-1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [450, 85, 470, 105]}, {\"nominal\": 4, \"tol_upper\": 0.5, \"tol_lower\": -0.5, \"unit\": null, \"raw\": \"R 4 ±0.5\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [525, 95, 555, 108]}, {\"nominal\": 12, \"tol_upper\": 0.2, \"tol_lower\": -0.2, \"unit\": null, \"raw\": \"12° ±0.2°\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [595, 98, 630, 110]}, {\"nominal\": 45.9, \"tol_upper\": 0.2, \"tol_lower\": -0.2, \"unit\": null, \"raw\": \"Ø 45.9 ±0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [675, 80, 715, 95]}, {\"nominal\": 0.2, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"Ø 0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [55, 118, 85, 130]}, {\"nominal\": 40.8, \"tol_upper\": 0.2, \"tol_lower\": -0.2, \"unit\": null, \"raw\": \"Ø 40.8 ±0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [75, 165, 95, 225]}, {\"nominal\": 17.4, \"tol_upper\": 1, \"tol_lower\": -1, \"unit\": null, \"raw\": \"17.4° ±1°\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [55, 238, 90, 255]}, {\"nominal\": 5, \"tol_upper\": 0.25, \"tol_lower\": -0.25, \"unit\": null, \"raw\": \"5 ±0.25\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [180, 280, 210, 295]}, {\"nominal\": 318.4, \"tol_upper\": 0.4, \"tol_lower\": -0.4, \"unit\": null, \"raw\": \"Ø 318.4 ±0.4\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [265, 270, 315, 285]}, {\"nominal\": 0.1, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"Ø 0.1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [275, 290, 305, 305]}, {\"nominal\": 32, \"tol_upper\": 0, \"tol_lower\": -0.8, \"unit\": null, \"raw\": \"Ø 32 -0.8\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [610, 268, 645, 285]}, {\"nominal\": 0.4, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"Ø 0.4\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [625, 290, 655, 305]}, {\"nominal\": 0.5, \"tol_upper\": 0.2, \"tol_lower\": -0.2, \"unit\": null, \"raw\": \"R 0.5 ±0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [105, 325, 145, 340]}, {\"nominal\": 6, \"tol_upper\": 0.3, \"tol_lower\": -0.3, \"unit\": null, \"raw\": \"R 6 ±0.3\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [185, 360, 220, 375]}, {\"nominal\": 50, \"tol_upper\": 0.2, \"tol_lower\": -0.2, \"unit\": null, \"raw\": \"Ø 50 ±0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [685, 340, 715, 355]}, {\"nominal\": 0.4, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"Ø 0.4\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [685, 358, 715, 373]}, {\"nominal\": 58, \"tol_upper\": 0.1, \"tol_lower\": -0.1, \"unit\": null, \"raw\": \"Ø 58 ±0.1\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [95, 420, 115, 460]}, {\"nominal\": 6, \"tol_upper\": 0.3, \"tol_lower\": -0.3, \"unit\": null, \"raw\": \"25x R 6 ±0.3\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [210, 490, 260, 505]}, {\"nominal\": 6, \"tol_upper\": 0.3, \"tol_lower\": -0.3, \"unit\": null, \"raw\": \"25x R 6 ±0.3\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [375, 490, 425, 505]}, {\"nominal\": 46, \"tol_upper\": 0.2, \"tol_lower\": -0.2, \"unit\": null, \"raw\": \"25x Ø 46 ±0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [640, 490, 690, 505]}, {\"nominal\": 0.4, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"Ø 0.4\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [645, 510, 675, 525]}, {\"nominal\": 28.4, \"tol_upper\": 0.5, \"tol_lower\": -0.5, \"unit\": null, \"raw\": \"28.4 ±0.5\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [115, 515, 155, 530]}, {\"nominal\": 13.27, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"PITCH 13.27 TYP\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [215, 510, 275, 525]}, {\"nominal\": 318.4, \"tol_upper\": 1, \"tol_lower\": -1, \"unit\": null, \"raw\": \"318.4 ±1 ( = PITCH x 24 )\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [335, 530, 455, 545]}, {\"nominal\": 0.05, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"⊥ 0.05 A\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [100, 550, 145, 568]}, {\"nominal\": 0.5, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"⊥ 0.5 A\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [615, 545, 655, 563]}, {\"nominal\": 356, \"tol_upper\": 2, \"tol_lower\": -2, \"unit\": null, \"raw\": \"356 ±2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [355, 565, 385, 578]}, {\"nominal\": 2.6, \"tol_upper\": 0.5, \"tol_lower\": 0, \"unit\": null, \"raw\": \"2.6 +0.5/-0\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [165, 605, 190, 620]}, {\"nominal\": 32, \"tol_upper\": 0.2, \"tol_lower\": -0.2, \"unit\": null, \"raw\": \"Ø 32 ±0.2\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [75, 765, 95, 805]}, {\"nominal\": 0.4, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"◻ 0.4 A\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [875, 400, 915, 418]}, {\"nominal\": 7, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"R 7\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [895, 430, 915, 445]}, {\"nominal\": 0.2, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"-0.2 / -0.5\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [105, 955, 125, 978]}, {\"nominal\": 0.2, \"tol_upper\": null, \"tol_lower\": null, \"unit\": null, \"raw\": \"+0.2 / +0.5\", \"confidence\": 0.9, \"page\": 1, \"bbox\": [175, 955, 195, 978]}]}}"
+}

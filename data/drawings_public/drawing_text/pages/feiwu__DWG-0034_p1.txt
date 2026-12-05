@@ -1,0 +1,34 @@
+【feiwu / DWG-0034_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 科技股份有限
+[材料标准] GB/T3098
+[热处理] HRC26
+----------------------------------------
+2 6
+部件类型 半成品 -60301 Ra6.3 Root clearing 清根 Rα6.3
+M 4 2
+45°倾角
+Ra6 .
+560.9
+5650
+技术要求
+echnical reguirement
+.强度等级：10级，HRC26-36，其余机械性能按GB/T3098.2执行；
+comply wi+h GB/T 3098.2; I.Strength grade: l0，HRC26-36,+he other mechanical properties should be FINEWORK
+2.表面处理：达克罗按GB/T丨8684执行，满足|000小时盐雾试验；
+2.Dacromet surface， according to GB/T l8584， salt spray +est l000h; 2026.01.08
+3.表面缺陷符合GB5779.2-2000要求；
+3.Defects should be comply with GB5779.2-2000; 外来文件
+4.低温冲击：-40°C冲击功≥27J；
+4.-40°C cryogenic impact: the average impact absorption Akv acuity 27J work;
+5.螺纹镀后实际轮廓上的任何点均不应超越H规定的最大实体牙型，保证螺栓能够顺利旋入；
+原图版本号 5.After the thread is plated， any point on the actual contour should not exceed
+the maximum solid tooth profile specified by H to ensure that the bolt
+Can be screwed in smoothly
+提交客户图号及版本号 6.未注公差按GB/T|804-m执行；
+ENVB1124089_B 6.Unlabelled tollerance should be comply with GB 株洲时代新材料科技股份有限
+客户图号及版本号 7.螺栓套匹配的堵头图号<ENVB丨丨0093丨>，追溯号标刻在堵头上 7.Bolt Sleeve Matched Plug Drawing Number: traceability number 公司
+物资编码 is engraved on the plug. 标记处数分区 设计帅志宏20260107工艺 变更文件号 签名年月日 版本号 重 量 比例 预埋螺栓套
+校核张文伟 B 13.09 1 :2
+审核肖琼 标准化邵兵
+工作令号 批准冯学斌 第1张 共 张 投影符号
+3 5 6 8 9 10

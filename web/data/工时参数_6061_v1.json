@@ -1,0 +1,58 @@
+{
+  "version": "v1",
+  "createdAt": "2026-12-05",
+  "note": "6061-T6 铝合金切削参数（页面灰字参考值用，不写入 unit_time_min）。公式复用工时参数_45钢_v1.json 的 formulas 段。铝件转速受机床上限约束，计算时按 D 反算 n，若 n 超机床最高转速需按 n_max 重算并标注。",
+  "material": {
+    "key": "6061",
+    "match": "6061|6063|Al6061|铝",
+    "hardness": "T6 约 95HB",
+    "tool": "整体硬质合金（锋利刃、大前角），禁用涂层钛类（易粘刀）",
+    "note": "铝合金 vc 高、切深大，但本厂 CK6150 最高转速有限；vc=400 时 D130 对应 n≈980 r/min，尚在机床上限内"
+  },
+  "operations": {
+    "粗车外圆": { "ap": 2, "f": 0.25, "vc": 400, "formula": "turningOdId" },
+    "精车外圆": { "ap": 0.3, "f": 0.1, "vc": 500, "formula": "turningOdId" },
+    "车内孔": { "ap": 1, "f": 0.1, "vc": 300, "formula": "turningOdId" },
+    "车端面": { "ap": 1, "f": 0.2, "vc": 400, "formula": "facing" },
+    "钻孔": { "f": 0.15, "vc": 80, "formula": "drilling", "tool": "高速钢麻花钻（抛光排屑槽）" },
+    "下料": { "formula": "sawing", "bladeSpeed": [300, 600], "Q": [120, 200], "note": "铝切削率约为碳钢 3–4 倍" },
+    "去毛刺": { "formula": "deburring", "coef": 0.75, "note": "DZ 57.5 表 8 铜铝系数 0.75" },
+    "热处理": { "formula": "heatTreatment", "process": "T6 固溶+人工时效（来料已 T6 时不重复）", "setupPerBatchMin": 60 },
+    "表面处理": { "formula": "surfaceTreatment", "process": "阳极氧化（客户要求时）", "bathMin": [20, 40], "bathTempC": [18, 22] }
+  },
+  "sources": [
+    {
+      "claim": "6061-T6 车削（硬质合金）Vc 500–1000 m/min；钻孔 200–350 m/min；攻丝 30–60 m/min",
+      "doc": "Aluminum Machining & CNC Guide: Speeds, Feeds & Tool Selection（铝型材厂工艺资料）",
+      "url": "https://www.hxm-aluminum.com/news-blog/blog/aluminum-machining-cnc-guide.html",
+      "how": "粗车取区间下沿再降 20%（受 CK6150 转速上限约束）→ 400；精车 500；钻孔折算到高速钢 → 80"
+    },
+    {
+      "claim": "6061 粗车 4000–6000 r/min、f 0.20–0.35、ap 0.3–0.8；精车 6000–8000 r/min、f 0.08–0.15、ap 0.1–0.2",
+      "doc": "Precision Machining Process for Aluminum CNC Turning Parts（工艺参数矩阵）",
+      "url": "https://www.yumeihardware.com/ru/precision-machining-process-for-aluminum-cnc-turning-parts/",
+      "how": "进给与切深取该区间：粗车 f 0.25、精车 f 0.1；转速按本厂机床折算为 vc"
+    },
+    {
+      "claim": "ISO N 类（铝）钻孔起始值 Vc 150–300、f 0.15–0.30（整体硬质合金）",
+      "doc": "Carbide Insert Cutting Parameters Reference Guide（刀具商参考）",
+      "url": "https://hooguu.com/carbide-insert-cutting-parameters-reference-guide-starting-values-for-iso-p-m-k-n-s-h-material-groups/",
+      "how": "本厂高速钢钻头，按 150×0.55≈80 m/min 取，f 取 0.15"
+    },
+    {
+      "claim": "铜铝去毛刺系数 0.75（相对碳素钢）",
+      "doc": "DZ 57.5—87 表 8",
+      "url": "https://img.antpedia.com/standard/files/pdfs_ora/CN-DZ/309/DZ%2057.5-1987.pdf",
+      "how": "表内 coef.copperAlu = 0.75，直接乘砂布轮面积法结果"
+    }
+  ],
+  "confidence": {
+    "粗车外圆": "中（多源区间宽，按机床能力取保守值）",
+    "精车外圆": "中",
+    "车内孔": "中（按外圆降 25%）",
+    "车端面": "中",
+    "钻孔": "中（硬质合金值折算高速钢）",
+    "下料": "中（按铝对碳钢 3–4 倍折算）",
+    "去毛刺": "高（表值直接取）"
+  }
+}

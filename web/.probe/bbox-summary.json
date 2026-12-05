@@ -1,0 +1,1067 @@
+[
+  {
+    "name": "合成主集 FLG-001",
+    "ok": true,
+    "file": "AI原生人才计划\\法兰盘合成数据集-v1\\images\\FLG-001_v1.png",
+    "imageSize": {
+      "width": 1754,
+      "height": 1240
+    },
+    "model": "doubao-seed-2-1-lite-260915",
+    "latencyMs": 13668,
+    "usage": {
+      "completion_tokens": 1836,
+      "prompt_tokens": 3148,
+      "total_tokens": 4984,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "counts": {
+      "fields": 12,
+      "fieldsWithValue": 12,
+      "dimensions": 7,
+      "bboxCount": 19
+    },
+    "oversize": [],
+    "slivers": [],
+    "drawerChecks": [
+      {
+        "key": "drawing_no",
+        "scale": 3.093,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          87
+        ],
+        "fits": true
+      },
+      {
+        "key": "part_name",
+        "scale": 3.797,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          106
+        ],
+        "fits": true
+      },
+      {
+        "key": "drawing_version",
+        "scale": 3.093,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          87
+        ],
+        "fits": true
+      },
+      {
+        "key": "material",
+        "scale": 4,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          244,
+          100
+        ],
+        "fits": true
+      },
+      {
+        "key": "heat_treatment",
+        "scale": 1.911,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          59
+        ],
+        "fits": true
+      },
+      {
+        "key": "surface_treatment",
+        "scale": 1.224,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          38
+        ],
+        "fits": true
+      },
+      {
+        "key": "surface_roughness",
+        "scale": 0.591,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          18
+        ],
+        "fits": true
+      },
+      {
+        "key": "quantity",
+        "scale": 3.409,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          106
+        ],
+        "fits": true
+      },
+      {
+        "key": "general_tolerance",
+        "scale": 0.713,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          50
+        ],
+        "fits": true
+      },
+      {
+        "key": "hardness",
+        "scale": 2.857,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          89
+        ],
+        "fits": true
+      },
+      {
+        "key": "scale",
+        "scale": 3.125,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          88
+        ],
+        "fits": true
+      },
+      {
+        "key": "notes",
+        "scale": 0.561,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          136
+        ],
+        "fits": true
+      },
+      {
+        "key": "dimension",
+        "scale": 3.125,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          109
+        ],
+        "fits": true
+      },
+      {
+        "key": "dimension",
+        "scale": 3.093,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          108
+        ],
+        "fits": true
+      },
+      {
+        "key": "dimension",
+        "scale": 1.316,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          46
+        ],
+        "fits": true
+      },
+      {
+        "key": "dimension",
+        "scale": 1.899,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          59
+        ],
+        "fits": true
+      },
+      {
+        "key": "dimension",
+        "scale": 3.409,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          106
+        ],
+        "fits": true
+      },
+      {
+        "key": "dimension",
+        "scale": 3.448,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "key": "dimension",
+        "scale": 2.29,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          71
+        ],
+        "fits": true
+      }
+    ],
+    "drawerBadFit": 0,
+    "rows": [
+      {
+        "key": "drawing_no",
+        "value": "FLG-001",
+        "conf": 0.95,
+        "bbox": [
+          333,
+          118,
+          430,
+          146
+        ]
+      },
+      {
+        "key": "part_name",
+        "value": "法兰盘",
+        "conf": 0.95,
+        "bbox": [
+          175,
+          118,
+          254,
+          146
+        ]
+      },
+      {
+        "key": "drawing_version",
+        "value": "v1",
+        "conf": 0.95,
+        "bbox": [
+          447,
+          118,
+          544,
+          146
+        ]
+      },
+      {
+        "key": "material",
+        "value": "45#钢",
+        "conf": 0.95,
+        "bbox": [
+          1228,
+          1054,
+          1289,
+          1079
+        ]
+      },
+      {
+        "key": "heat_treatment",
+        "value": "调质 HB220-250",
+        "conf": 0.9,
+        "bbox": [
+          1123,
+          260,
+          1280,
+          291
+        ]
+      },
+      {
+        "key": "surface_treatment",
+        "value": "发黑处理，膜厚 3-5μm",
+        "conf": 0.9,
+        "bbox": [
+          1123,
+          298,
+          1368,
+          329
+        ]
+      },
+      {
+        "key": "surface_roughness",
+        "value": "Ra1.6",
+        "conf": 0.9,
+        "bbox": [
+          1123,
+          332,
+          1631,
+          363
+        ]
+      },
+      {
+        "key": "quantity",
+        "value": "400 件",
+        "conf": 0.9,
+        "bbox": [
+          1552,
+          1091,
+          1640,
+          1122
+        ]
+      },
+      {
+        "key": "general_tolerance",
+        "value": "未注形位公差按 GB/T1184-H；未注公差按 GB/T1804-m",
+        "conf": 0.9,
+        "bbox": [
+          1123,
+          370,
+          1544,
+          440
+        ]
+      },
+      {
+        "key": "hardness",
+        "value": "HB220-250",
+        "conf": 0.9,
+        "bbox": [
+          1175,
+          260,
+          1280,
+          291
+        ]
+      },
+      {
+        "key": "scale",
+        "value": "1:1",
+        "conf": 0.95,
+        "bbox": [
+          579,
+          118,
+          675,
+          146
+        ]
+      },
+      {
+        "key": "notes",
+        "value": "1. 材料 45#钢，毛坯 圆钢；2. 调质 HB220-250；3. 发黑处理，膜厚 3-5μm；4. 密封面 Ra1.6，其余 Ra3.2，未注粗糙度 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 6 项，首件必检。",
+        "conf": 0.9,
+        "bbox": [
+          1105,
+          217,
+          1640,
+          459
+        ]
+      },
+      {
+        "key": "dimension",
+        "value": "φ130",
+        "conf": 0.9,
+        "bbox": [
+          246,
+          707,
+          342,
+          742
+        ]
+      },
+      {
+        "key": "dimension",
+        "value": "φ55",
+        "conf": 0.9,
+        "bbox": [
+          491,
+          707,
+          588,
+          742
+        ]
+      },
+      {
+        "key": "dimension",
+        "value": "φ9",
+        "conf": 0.9,
+        "bbox": [
+          745,
+          533,
+          973,
+          568
+        ]
+      },
+      {
+        "key": "dimension",
+        "value": "φ98±0.1",
+        "conf": 0.9,
+        "bbox": [
+          745,
+          800,
+          903,
+          831
+        ]
+      },
+      {
+        "key": "dimension",
+        "value": "φ20±0.1",
+        "conf": 0.9,
+        "bbox": [
+          1412,
+          626,
+          1500,
+          657
+        ]
+      },
+      {
+        "key": "dimension",
+        "value": "φ0.05",
+        "conf": 0.85,
+        "bbox": [
+          1044,
+          763,
+          1131,
+          791
+        ]
+      },
+      {
+        "key": "dimension",
+        "value": "φ0.5",
+        "conf": 0.85,
+        "bbox": [
+          386,
+          942,
+          517,
+          973
+        ]
+      }
+    ]
+  },
+  {
+    "name": "版式变体 FLG-103",
+    "ok": true,
+    "file": "AI原生人才计划\\法兰盘版式变体-30张\\images\\FLG-103_v3.png",
+    "imageSize": {
+      "width": 1754,
+      "height": 1240
+    },
+    "model": "doubao-seed-2-1-lite-260915",
+    "latencyMs": 14198,
+    "usage": {
+      "completion_tokens": 1661,
+      "prompt_tokens": 3148,
+      "total_tokens": 4809,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "counts": {
+      "fields": 11,
+      "fieldsWithValue": 11,
+      "dimensions": 0,
+      "bboxCount": 11
+    },
+    "oversize": [],
+    "slivers": [],
+    "drawerChecks": [
+      {
+        "key": "drawing_no",
+        "scale": 2.439,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          76
+        ],
+        "fits": true
+      },
+      {
+        "key": "part_name",
+        "scale": 1.554,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          48
+        ],
+        "fits": true
+      },
+      {
+        "key": "drawing_version",
+        "scale": 2.83,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          88
+        ],
+        "fits": true
+      },
+      {
+        "key": "material",
+        "scale": 2.857,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          80
+        ],
+        "fits": true
+      },
+      {
+        "key": "heat_treatment",
+        "scale": 1.22,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          26
+        ],
+        "fits": true
+      },
+      {
+        "key": "surface_treatment",
+        "scale": 1.422,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          30
+        ],
+        "fits": true
+      },
+      {
+        "key": "surface_roughness",
+        "scale": 4,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          280,
+          100
+        ],
+        "fits": true
+      },
+      {
+        "key": "quantity",
+        "scale": 4,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          280,
+          112
+        ],
+        "fits": true
+      },
+      {
+        "key": "general_tolerance",
+        "scale": 2.439,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          51
+        ],
+        "fits": true
+      },
+      {
+        "key": "scale",
+        "scale": 3.125,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          97
+        ],
+        "fits": true
+      },
+      {
+        "key": "notes",
+        "scale": 0.743,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          138
+        ],
+        "fits": true
+      }
+    ],
+    "drawerBadFit": 0,
+    "rows": [
+      {
+        "key": "drawing_no",
+        "value": "FLG-103",
+        "conf": 0.95,
+        "bbox": [
+          307,
+          118,
+          430,
+          149
+        ]
+      },
+      {
+        "key": "part_name",
+        "value": "法兰盘",
+        "conf": 0.95,
+        "bbox": [
+          70,
+          118,
+          263,
+          149
+        ]
+      },
+      {
+        "key": "drawing_version",
+        "value": "v3",
+        "conf": 0.95,
+        "bbox": [
+          447,
+          118,
+          553,
+          149
+        ]
+      },
+      {
+        "key": "material",
+        "value": "304 不锈钢",
+        "conf": 0.95,
+        "bbox": [
+          614,
+          1110,
+          719,
+          1138
+        ]
+      },
+      {
+        "key": "heat_treatment",
+        "value": "固溶处理（材料供货态）",
+        "conf": 0.9,
+        "bbox": [
+          70,
+          828,
+          316,
+          849
+        ]
+      },
+      {
+        "key": "surface_treatment",
+        "value": "钝化处理，蓝点试验合格",
+        "conf": 0.9,
+        "bbox": [
+          70,
+          856,
+          281,
+          877
+        ]
+      },
+      {
+        "key": "surface_roughness",
+        "value": "Ra1.6",
+        "conf": 0.9,
+        "bbox": [
+          430,
+          283,
+          500,
+          308
+        ]
+      },
+      {
+        "key": "quantity",
+        "value": "800 件",
+        "conf": 0.95,
+        "bbox": [
+          1158,
+          1110,
+          1228,
+          1138
+        ]
+      },
+      {
+        "key": "general_tolerance",
+        "value": "GB/T1804-m",
+        "conf": 0.9,
+        "bbox": [
+          228,
+          934,
+          351,
+          955
+        ]
+      },
+      {
+        "key": "scale",
+        "value": "1:1",
+        "conf": 0.95,
+        "bbox": [
+          579,
+          118,
+          675,
+          149
+        ]
+      },
+      {
+        "key": "notes",
+        "value": "1. 材料 304 不锈钢，毛坯 板材；2. 固溶处理（材料供货态）；3. 钝化处理，蓝点试验合格；4. 密封面 Ra1.6，其余 Ra3.2，未注 Ra6.3；5. 端面跳动 0.05，未注形位公差按 GB/T1184-H；6. 未注公差按 GB/T1804-m，未注倒角 C0.5；7. 关键尺寸 7 项，首件必检。",
+        "conf": 0.9,
+        "bbox": [
+          61,
+          800,
+          465,
+          986
+        ]
+      }
+    ]
+  },
+  {
+    "name": "真实脱敏 DWG-0001",
+    "ok": true,
+    "file": "AI原生人才计划\\飞沃-客户图纸图像数据集-脱敏版-v0.1\\飞沃-客户图纸图像数据集-脱敏版-v0.1\\图纸图像\\DWG-0001_p1.png",
+    "imageSize": {
+      "width": 4967,
+      "height": 3508
+    },
+    "model": "doubao-seed-2-1-lite-260915",
+    "latencyMs": 27732,
+    "usage": {
+      "completion_tokens": 4055,
+      "prompt_tokens": 3149,
+      "total_tokens": 7204,
+      "prompt_tokens_details": {
+        "cached_tokens": 1592
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "counts": {
+      "fields": 10,
+      "fieldsWithValue": 10,
+      "dimensions": 0,
+      "bboxCount": 10
+    },
+    "oversize": [],
+    "slivers": [],
+    "drawerChecks": [
+      {
+        "key": "drawing_no",
+        "scale": 0.616,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          59
+        ],
+        "fits": true
+      },
+      {
+        "key": "part_name",
+        "scale": 0.888,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          77
+        ],
+        "fits": true
+      },
+      {
+        "key": "drawing_version",
+        "scale": 2.013,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          191
+        ],
+        "fits": true
+      },
+      {
+        "key": "surface_treatment",
+        "scale": 0.247,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          17
+        ],
+        "fits": true
+      },
+      {
+        "key": "surface_roughness",
+        "scale": 1.508,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          106
+        ],
+        "fits": true
+      },
+      {
+        "key": "thread",
+        "scale": 0.754,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          53
+        ],
+        "fits": true
+      },
+      {
+        "key": "weight",
+        "scale": 2.013,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          93
+        ],
+        "fits": true
+      },
+      {
+        "key": "scale",
+        "scale": 2.013,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          70
+        ],
+        "fits": true
+      },
+      {
+        "key": "sheet_size",
+        "scale": 4,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          208
+        ],
+        "fits": true
+      },
+      {
+        "key": "notes",
+        "scale": 0.232,
+        "mappedTopLeft": [
+          0,
+          0
+        ],
+        "boxInWindow": [
+          300,
+          82
+        ],
+        "fits": true
+      }
+    ],
+    "drawerBadFit": 0,
+    "rows": [
+      {
+        "key": "drawing_no",
+        "value": "BD-001558",
+        "conf": 0.9,
+        "bbox": [
+          4356,
+          2852,
+          4843,
+          2947
+        ]
+      },
+      {
+        "key": "part_name",
+        "value": "M30 BUSHING METALLIZED \"TULIP\"",
+        "conf": 0.9,
+        "bbox": [
+          4058,
+          3368,
+          4396,
+          3455
+        ]
+      },
+      {
+        "key": "drawing_version",
+        "value": "B2",
+        "conf": 0.9,
+        "bbox": [
+          4694,
+          2852,
+          4843,
+          2947
+        ]
+      },
+      {
+        "key": "surface_treatment",
+        "value": "热喷锌",
+        "conf": 0.9,
+        "bbox": [
+          2036,
+          2684,
+          3253,
+          2754
+        ]
+      },
+      {
+        "key": "surface_roughness",
+        "value": "Ra 6.3",
+        "conf": 0.9,
+        "bbox": [
+          124,
+          3350,
+          323,
+          3420
+        ]
+      },
+      {
+        "key": "thread",
+        "value": "M 30 x 3.5 - 6H",
+        "conf": 0.9,
+        "bbox": [
+          2210,
+          965,
+          2608,
+          1035
+        ]
+      },
+      {
+        "key": "weight",
+        "value": "2.86 kg",
+        "conf": 0.9,
+        "bbox": [
+          4644,
+          3385,
+          4793,
+          3431
+        ]
+      },
+      {
+        "key": "scale",
+        "value": "1:2",
+        "conf": 0.9,
+        "bbox": [
+          3974,
+          2964,
+          4123,
+          2999
+        ]
+      },
+      {
+        "key": "sheet_size",
+        "value": "A1",
+        "conf": 0.9,
+        "bbox": [
+          4793,
+          3438,
+          4868,
+          3490
+        ]
+      },
+      {
+        "key": "notes",
+        "value": "1,根据参考文件的要求和规范做； 2，所有的外部尺寸及公差都是在喷砂和金属化之前的； 3，喷砂前把孔堵上； 4，喷砂时表面被保护； 5，根据ISO1502用通止规检验螺纹。同心度用LM检具038878检验。 6，喷砂工序后，热喷锌应用于B到C的整个外表面。 7，操作时使用干净无油污的手套。",
+        "conf": 0.9,
+        "bbox": [
+          2012,
+          2438,
+          3303,
+          2789
+        ]
+      }
+    ]
+  }
+]

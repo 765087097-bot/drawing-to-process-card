@@ -1,0 +1,534 @@
+{
+  "generatedAt": "2026-12-04T08:37:35.840Z",
+  "base": "http://127.0.0.1:3313",
+  "summary": {
+    "seeded": 29,
+    "reused": 0,
+    "generated": 29,
+    "genFail": 0,
+    "cards": [
+      {
+        "no": "FLG-002",
+        "drawingId": "f2fe216c-cd3d-485f-a367-88faf05ca7ff",
+        "cardId": "d4eabd95-3fe9-4285-84e4-ed887bc8e27c",
+        "cardNo": "2340-0040",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 8,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 32.4
+      },
+      {
+        "no": "FLG-003",
+        "drawingId": "04dd7da4-9a5a-4078-a983-c7efddfd4972",
+        "cardId": "ac4179a8-687c-41a2-b7bf-82ddb1df997d",
+        "cardNo": "2340-0041",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 22.1
+      },
+      {
+        "no": "FLG-004",
+        "drawingId": "f71636dd-c541-4c21-8039-905c8a834c53",
+        "cardId": "07cc25b1-d641-49e2-bcf5-30e320ff3cfe",
+        "cardNo": "2340-0042",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 19.3
+      },
+      {
+        "no": "FLG-005",
+        "drawingId": "a87cc10e-6a7d-4669-96f2-4d6926f489fb",
+        "cardId": "c10aa6af-c5b7-4f9c-95c5-a758250ae499",
+        "cardNo": "2340-0043",
+        "status": "generated",
+        "steps": 10,
+        "missingTime": 6,
+        "draftSteps": 10,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 21.8
+      },
+      {
+        "no": "FLG-006",
+        "drawingId": "04180996-5f7e-4011-9c2c-956ca3784ddc",
+        "cardId": "e125cbe6-8095-46f0-abc6-eebf0aae03b5",
+        "cardNo": "2340-0044",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 8,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 23.7
+      },
+      {
+        "no": "FLG-007",
+        "drawingId": "e7981664-7b1a-4aa4-803e-07604d95e679",
+        "cardId": "d991b44d-8a36-4568-b168-b61ba882bb8c",
+        "cardNo": "2340-0045",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 22.9
+      },
+      {
+        "no": "FLG-008",
+        "drawingId": "9ae61752-f162-4373-9f6b-b45ec67b4380",
+        "cardId": "af5656bf-6b9c-40b3-ad36-524b09875191",
+        "cardNo": "2340-0046",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 20.5
+      },
+      {
+        "no": "FLG-009",
+        "drawingId": "22d71a63-cf3d-478a-bfe2-21c22915f821",
+        "cardId": "d2952b3d-e3af-4ff8-b524-281e0dd19bbf",
+        "cardNo": "2340-0047",
+        "status": "generated",
+        "steps": 10,
+        "missingTime": 6,
+        "draftSteps": 10,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 23.7
+      },
+      {
+        "no": "FLG-010",
+        "drawingId": "965c1e72-71aa-4ee2-8a1d-69c4aef62500",
+        "cardId": "8e8ff816-fba0-4cdf-a443-6ea459e2111b",
+        "cardNo": "2340-0048",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 9,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 19.4
+      },
+      {
+        "no": "FLG-011",
+        "drawingId": "17383801-f9fc-49bf-aaba-245f0fd718d1",
+        "cardId": "e6bd9a05-6026-4787-931c-9b99293fd32e",
+        "cardNo": "2340-0049",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 21.7
+      },
+      {
+        "no": "FLG-012",
+        "drawingId": "e059c619-21cf-41d5-bd2c-205a61bd0a79",
+        "cardId": "e97d37ab-9938-4406-bc69-a450bf31fc39",
+        "cardNo": "2340-0050",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 2,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 17
+      },
+      {
+        "no": "FLG-013",
+        "drawingId": "3f260346-7ba3-4e29-b5ef-75f8added99b",
+        "cardId": "46c572d6-fe1d-4d01-899b-decca6d54ce7",
+        "cardNo": "2340-0051",
+        "status": "generated",
+        "steps": 10,
+        "missingTime": 6,
+        "draftSteps": 10,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 21.3
+      },
+      {
+        "no": "FLG-014",
+        "drawingId": "f3adbe7e-898f-40e3-b102-2f3f98e0230b",
+        "cardId": "3bff246a-b11c-4116-9c0e-36c2562c3ca1",
+        "cardNo": "2340-0052",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 8,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 20.9
+      },
+      {
+        "no": "FLG-015",
+        "drawingId": "750decf2-3ce2-4bbf-8446-103e7170f4a8",
+        "cardId": "a98cead1-0e72-4c37-8d88-d6db3b32dd83",
+        "cardNo": "2340-0053",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 26
+      },
+      {
+        "no": "FLG-016",
+        "drawingId": "98ccdd8d-4441-416e-8302-02c013cd50c4",
+        "cardId": "f541a649-308e-4ec2-ad1d-16d2c6114bf8",
+        "cardNo": "2340-0054",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 2,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 24.1
+      },
+      {
+        "no": "FLG-017",
+        "drawingId": "860082cc-2f6c-467a-b998-f736ea92bf8d",
+        "cardId": "f36dc08a-4f98-4b32-952a-952bbea0d276",
+        "cardNo": "2340-0055",
+        "status": "generated",
+        "steps": 10,
+        "missingTime": 6,
+        "draftSteps": 10,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 21.7
+      },
+      {
+        "no": "FLG-018",
+        "drawingId": "6ef66b3c-7b6e-439b-8aa5-aa844d0c2df4",
+        "cardId": "fe413146-43fd-4a3a-ab96-9e5148a1a56e",
+        "cardNo": "2340-0056",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 8,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 19.9
+      },
+      {
+        "no": "FLG-019",
+        "drawingId": "e3b8322c-13fb-4bab-bc9b-53c0701d1f06",
+        "cardId": "27103f8d-05d7-43b6-bb84-fa293f0c1c10",
+        "cardNo": "2340-0057",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 3,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 22
+      },
+      {
+        "no": "FLG-020",
+        "drawingId": "9fdc40c6-33a9-4d69-9828-f8a95f8f4d31",
+        "cardId": "6d6fef0f-aa31-4116-8807-b39587569e90",
+        "cardNo": "2340-0058",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 22.7
+      },
+      {
+        "no": "FLG-021",
+        "drawingId": "74773a7e-5823-4424-b081-d13a8729ed31",
+        "cardId": "16be5cac-b39d-495c-a723-7d528b12ab1e",
+        "cardNo": "2340-0059",
+        "status": "generated",
+        "steps": 10,
+        "missingTime": 6,
+        "draftSteps": 10,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 19.5
+      },
+      {
+        "no": "FLG-022",
+        "drawingId": "8b2d80d6-c83c-41ae-81c6-7d90f50081f0",
+        "cardId": "fbdf1f72-1d64-4fb4-ad33-0d28c2360870",
+        "cardNo": "2340-0060",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 8,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 18.1
+      },
+      {
+        "no": "FLG-023",
+        "drawingId": "2f624b96-c7e5-450c-a379-39ab9238c32a",
+        "cardId": "7fecfedd-ed6a-408a-aa8f-08375713ffb5",
+        "cardNo": "2340-0061",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 6,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 26.4
+      },
+      {
+        "no": "FLG-024",
+        "drawingId": "3e4143e0-8638-4a17-b3e5-fd3f1ab168a8",
+        "cardId": "13499c15-37fa-4b42-80bc-e8f73411acf0",
+        "cardNo": "2340-0062",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 23.3
+      },
+      {
+        "no": "FLG-025",
+        "drawingId": "4f2b5e0b-ff7b-4fa8-9475-681b8e1cee5b",
+        "cardId": "a395b9ea-5975-42c2-a3ea-9077d5814882",
+        "cardNo": "2340-0063",
+        "status": "generated",
+        "steps": 10,
+        "missingTime": 6,
+        "draftSteps": 10,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 22.6
+      },
+      {
+        "no": "FLG-026",
+        "drawingId": "002f8d5b-3d33-46fb-94e7-a6d15e43c06e",
+        "cardId": "b19af881-2ae8-4c44-b071-02b7a9124d94",
+        "cardNo": "2340-0064",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 8,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 21.3
+      },
+      {
+        "no": "FLG-027",
+        "drawingId": "812d2195-9311-4ee6-b4e3-c3e71dbb0274",
+        "cardId": "240075ea-deb0-48b9-9992-e60571693ea0",
+        "cardNo": "2340-0065",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 7,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 22.5
+      },
+      {
+        "no": "FLG-028",
+        "drawingId": "518f3c6f-b415-4546-ad6b-7554cf3b83a9",
+        "cardId": "aafaaf7e-a61f-4b43-9775-05175628b4e4",
+        "cardNo": "2340-0066",
+        "status": "generated",
+        "steps": 11,
+        "missingTime": 3,
+        "draftSteps": 11,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 21.6
+      },
+      {
+        "no": "FLG-029",
+        "drawingId": "43e95f81-8f81-4199-b2f6-5392aae23271",
+        "cardId": "cba588f8-7954-42a1-85c1-560f1442b4fa",
+        "cardNo": "2340-0067",
+        "status": "generated",
+        "steps": 10,
+        "missingTime": 6,
+        "draftSteps": 10,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 19.6
+      },
+      {
+        "no": "FLG-030",
+        "drawingId": "c1168b8d-9d14-44b0-8553-6f372770dcea",
+        "cardId": "6eec84e9-5854-46c7-bce1-aea726857c4d",
+        "cardNo": "2340-0068",
+        "status": "generated",
+        "steps": 12,
+        "missingTime": 7,
+        "draftSteps": 12,
+        "skips": [
+          "R01",
+          "R02",
+          "R04",
+          "R07",
+          "R09"
+        ],
+        "genWallSec": 20
+      }
+    ]
+  }
+}

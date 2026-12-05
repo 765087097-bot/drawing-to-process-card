@@ -1,0 +1,4 @@
+file,ok,fields,keyFields,noEvidence,nullValue,avgConf,confMedian,ocrMs,extractMs,parseMs,status,error
+"DWG-0001_p1.png",true,36,26,6,2,0.729,0.8,32590,222,52055,"parsed",""
+"DWG-0003_p1.png",true,24,10,4,1,0.733,0.8,5937,224,20821,"parsed",""
+"DWG-0006_p1.png",true,46,10,5,4,0.599,0.5,8790,231,27442,"parsed",""

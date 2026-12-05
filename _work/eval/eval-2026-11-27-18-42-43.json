@@ -1,0 +1,1511 @@
+{
+  "summary": {
+    "stamp": "2026-11-27-18-42-43",
+    "files": 3,
+    "ok": 3,
+    "avgFields": 35.3,
+    "avgManual": 26.3,
+    "avgNoEvidence": 5,
+    "avgParseSec": 33.4,
+    "avgOcrSec": 15.8,
+    "avgExtractSec": 0.2,
+    "avgConf": 0.687,
+    "manualRate": 74.5,
+    "noEvidenceRate": 14.2
+  },
+  "rows": [
+    {
+      "file": "DWG-0001_p1.png",
+      "ok": true,
+      "httpStatus": 200,
+      "queued": false,
+      "status": "parsed",
+      "fields": 36,
+      "route": {
+        "auto": 0,
+        "yellow": 5,
+        "manual": 31
+      },
+      "keyFields": 26,
+      "noEvidence": 6,
+      "nullValue": 2,
+      "avgConf": 0.729,
+      "confMin": 0.5,
+      "confMedian": 0.8,
+      "ocrMs": 32590,
+      "extractMs": 222,
+      "parseMs": 52055,
+      "wallMs": 61067,
+      "error": null,
+      "drawingId": "0e8939dc-072c-4189-987e-7b58c3abd6b8",
+      "filePath": "0e8939dc-072c-4189-987e-7b58c3abd6b8/DWG-0001_p1.png",
+      "fieldsDetail": [
+        {
+          "key": "drawing_no",
+          "value": "BD-001558/B2",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            4370.9,
+            2871.8,
+            4793.6,
+            2931.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "part_name",
+          "value": "Root bushing",
+          "route": "yellow",
+          "conf": 0.7,
+          "keyField": false,
+          "bbox": [
+            3119.8,
+            3291,
+            3624.2,
+            3324.6
+          ],
+          "evidence": true
+        },
+        {
+          "key": "drawing_version",
+          "value": "B2",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": [
+            4370.9,
+            2871.8,
+            4793.6,
+            2931.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "material",
+          "value": null,
+          "route": "manual",
+          "conf": null,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "surface_treatment",
+          "value": "热喷锌",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            1818.4,
+            3268.2,
+            2707.6,
+            3295.5
+          ],
+          "evidence": true
+        },
+        {
+          "key": "surface_roughness",
+          "value": "Ra 1.6",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": true,
+          "bbox": [
+            4558.7,
+            1711.4,
+            4648.5,
+            1743.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "thread",
+          "value": "M 30 × 3,5 - 6H",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            2249.4,
+            988,
+            2642.2,
+            1020.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "quantity",
+          "value": null,
+          "route": "manual",
+          "conf": null,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "unit_system",
+          "value": "metric",
+          "route": "manual",
+          "conf": 0.9,
+          "keyField": true,
+          "bbox": [
+            3769.4,
+            3378.4,
+            3914.5,
+            3394.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "weight",
+          "value": "2,88 kg",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            4687.5,
+            3381.9,
+            4766.4,
+            3411.9
+          ],
+          "evidence": true
+        },
+        {
+          "key": "scale",
+          "value": "1:1",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            4507,
+            3338.7,
+            4567.7,
+            3363.4
+          ],
+          "evidence": true
+        },
+        {
+          "key": "sheet_size",
+          "value": "A1",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            39,
+            32.7,
+            120.7,
+            60.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "notes",
+          "value": "1,根据参考文件的要求和规范做; 2，所有的外部尺寸及公差都是在喷砂和金属化之前的; 喷砂前把孔堵上; 喷砂时表面被保护： 根据ISO1502用通止规检验螺纹。同心度用LM检具038878检验。 喷砂工序后，热喷锌应用于B到C的整个外表面。 操作时使用干净无油污的手套。",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            2110.6,
+            2744.8,
+            2686.7,
+            2783.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "229±1",
+          "route": "manual",
+          "conf": 0.9,
+          "keyField": true,
+          "bbox": [
+            1417.1,
+            222.3,
+            1520.6,
+            253.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "105±5",
+          "route": "manual",
+          "conf": 0.9,
+          "keyField": true,
+          "bbox": [
+            1050.6,
+            337.5,
+            1152.2,
+            369.3
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "R4±0,5",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            2612.3,
+            337.5,
+            2747.5,
+            370.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "12°±0,2°",
+          "route": "manual",
+          "conf": 0.8,
+          "keyField": true,
+          "bbox": [
+            2977.9,
+            346.6,
+            3114,
+            382
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "45,9 ±0,2",
+          "route": "manual",
+          "conf": 0.9,
+          "keyField": true,
+          "bbox": [
+            3437.3,
+            296.7,
+            3574.3,
+            332.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "17,4°±1°",
+          "route": "manual",
+          "conf": 0.8,
+          "keyField": true,
+          "bbox": [
+            272.2,
+            851,
+            398.3,
+            883.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "32-0.8",
+          "route": "manual",
+          "conf": 0.7,
+          "keyField": true,
+          "bbox": [
+            3139.4,
+            955.3,
+            3230.1,
+            1005.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "5 ±0,25",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            907.3,
+            991.6,
+            1020.7,
+            1027.9
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "31,8±0,4",
+          "route": "manual",
+          "conf": 0.9,
+          "keyField": true,
+          "bbox": [
+            1402.6,
+            978,
+            1530.5,
+            1008.9
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "R 0,5 ±0,2",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            535.3,
+            1146.8,
+            688.6,
+            1183.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "Q 50 ±0.2",
+          "route": "manual",
+          "conf": 0.7,
+          "keyField": true,
+          "bbox": [
+            3411.9,
+            1189.4,
+            3580.6,
+            1225.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "25× R 6 ±0,3",
+          "route": "manual",
+          "conf": 0.8,
+          "keyField": true,
+          "bbox": [
+            1895.6,
+            1739.2,
+            2084.3,
+            1771.9
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "25×  46 ±0,2",
+          "route": "manual",
+          "conf": 0.7,
+          "keyField": true,
+          "bbox": [
+            3194.2,
+            1747.4,
+            3432.8,
+            1786.4
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "28,4 ±0,5",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            607,
+            1807.6,
+            741.2,
+            1841.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "318,4 ±1（ = PITCH × 24)",
+          "route": "manual",
+          "conf": 0.7,
+          "keyField": true,
+          "bbox": [
+            1719.6,
+            1873.8,
+            2081.6,
+            1901
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "356±2",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            1788.5,
+            1986.3,
+            1896.5,
+            2020.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "2.6 -0 +0,5",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": null,
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "46 +3 -1",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": null,
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "2 +1 0",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": null,
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "M 30 × 3,5 - 6H (ISO 965-1)",
+          "route": "yellow",
+          "conf": 0.85,
+          "keyField": false,
+          "bbox": [
+            2249.4,
+            988,
+            2642.2,
+            1020.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "31,6",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            4201.2,
+            1213,
+            4258.4,
+            1252
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "11 +1 0",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": null,
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "R 7",
+          "route": "yellow",
+          "conf": 0.85,
+          "keyField": false,
+          "bbox": [
+            4451.6,
+            1527.8,
+            4510.6,
+            1565
+          ],
+          "evidence": true
+        }
+      ]
+    },
+    {
+      "file": "DWG-0003_p1.png",
+      "ok": true,
+      "httpStatus": 200,
+      "queued": false,
+      "status": "parsed",
+      "fields": 24,
+      "route": {
+        "auto": 4,
+        "yellow": 6,
+        "manual": 14
+      },
+      "keyFields": 10,
+      "noEvidence": 4,
+      "nullValue": 1,
+      "avgConf": 0.733,
+      "confMin": 0.4,
+      "confMedian": 0.8,
+      "ocrMs": 5937,
+      "extractMs": 224,
+      "parseMs": 20821,
+      "wallMs": 26157,
+      "error": null,
+      "drawingId": "957c6369-698c-403e-a246-f0d394fb5956",
+      "filePath": "957c6369-698c-403e-a246-f0d394fb5956/DWG-0003_p1.png",
+      "fieldsDetail": [
+        {
+          "key": "drawing_no",
+          "value": "RJ-M36 Insert",
+          "route": "auto",
+          "conf": 0.9,
+          "keyField": false,
+          "bbox": [
+            1963.3,
+            1446.3,
+            2128.4,
+            1482.4
+          ],
+          "evidence": true
+        },
+        {
+          "key": "part_name",
+          "value": "Insert",
+          "route": "auto",
+          "conf": 0.9,
+          "keyField": false,
+          "bbox": [
+            2057.1,
+            1521,
+            2130.9,
+            1552.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "drawing_version",
+          "value": "00",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": [
+            2173.4,
+            1653.1,
+            2210.9,
+            1684.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "material",
+          "value": "1.7225",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            1965.8,
+            1339.2,
+            2029.6,
+            1361.6
+          ],
+          "evidence": true
+        },
+        {
+          "key": "surface_roughness",
+          "value": "Rz10",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": null,
+          "evidence": true
+        },
+        {
+          "key": "thread",
+          "value": "M36x4",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            200.1,
+            1550.9,
+            1044.2,
+            1582.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "quantity",
+          "value": null,
+          "route": "manual",
+          "conf": null,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "unit_system",
+          "value": "metric",
+          "route": "manual",
+          "conf": 0.7,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "general_tolerance",
+          "value": "ISO",
+          "route": "manual",
+          "conf": 0.4,
+          "keyField": false,
+          "bbox": [
+            1361.8,
+            1342.9,
+            1389.3,
+            1362.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "weight",
+          "value": "6.172 kg",
+          "route": "auto",
+          "conf": 0.9,
+          "keyField": false,
+          "bbox": [
+            2225.9,
+            1332.9,
+            2313.4,
+            1367.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "scale",
+          "value": "1:1",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            1962,
+            1395.2,
+            1992.1,
+            1422.6
+          ],
+          "evidence": true
+        },
+        {
+          "key": "sheet_size",
+          "value": "A3",
+          "route": "auto",
+          "conf": 0.9,
+          "keyField": false,
+          "bbox": [
+            2307.2,
+            1654.3,
+            2343.4,
+            1684.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "notes",
+          "value": "M36x4 Thread according to DIN 13-1/ DIN 336 - M36 6G before coating. M36 6H after coating. Theoretical length of full thread - NOT to be measured. No gritblasting needed. Machined to outer diameter.",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            200.1,
+            1550.9,
+            1044.2,
+            1582.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "387.48",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            1378.1,
+            117.1,
+            1404.3,
+            184.4
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "450",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            1749.5,
+            140.8,
+            1772,
+            180.6
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "28.67± 0.2",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            1403.1,
+            351.3,
+            1429.3,
+            467.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "R125.65",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            1099.2,
+            371.2,
+            1148,
+            455.9
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "24.1 ± 0.2",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            1181.7,
+            368.7,
+            1214.2,
+            477.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "R410",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            1279.3,
+            380,
+            1308,
+            431
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "R939.03",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            1493.1,
+            375,
+            1525.6,
+            457.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "63.8± 0.05",
+          "route": "manual",
+          "conf": 0.85,
+          "keyField": true,
+          "bbox": [
+            1850.7,
+            423.6,
+            1877,
+            540.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "62.6",
+          "route": "yellow",
+          "conf": 0.7,
+          "keyField": false,
+          "bbox": [
+            1804.5,
+            454.7,
+            1827,
+            507
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "038 ± 0.2 / 38 ±0.2",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": true,
+          "bbox": null,
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "0.5",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            1747,
+            87.2,
+            1774.5,
+            140.8
+          ],
+          "evidence": true
+        }
+      ]
+    },
+    {
+      "file": "DWG-0006_p1.png",
+      "ok": true,
+      "httpStatus": 200,
+      "queued": false,
+      "status": "parsed",
+      "fields": 46,
+      "route": {
+        "auto": 3,
+        "yellow": 9,
+        "manual": 34
+      },
+      "keyFields": 10,
+      "noEvidence": 5,
+      "nullValue": 4,
+      "avgConf": 0.599,
+      "confMin": 0.3,
+      "confMedian": 0.5,
+      "ocrMs": 8790,
+      "extractMs": 231,
+      "parseMs": 27442,
+      "wallMs": 31818,
+      "error": null,
+      "drawingId": "e4a0d2d7-cf70-4fd3-8099-894d135b2e55",
+      "filePath": "e4a0d2d7-cf70-4fd3-8099-894d135b2e55/DWG-0006_p1.png",
+      "fieldsDetail": [
+        {
+          "key": "part_name",
+          "value": "预埋螺套",
+          "route": "yellow",
+          "conf": 0.85,
+          "keyField": false,
+          "bbox": [
+            1848.8,
+            1576.2,
+            1946.2,
+            1606.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "drawing_version",
+          "value": null,
+          "route": "manual",
+          "conf": null,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "material",
+          "value": null,
+          "route": "manual",
+          "conf": null,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "material_standard",
+          "value": "GB/T3077-2015",
+          "route": "yellow",
+          "conf": 0.7,
+          "keyField": false,
+          "bbox": [
+            1745,
+            300.1,
+            2082.5,
+            327.4
+          ],
+          "evidence": true
+        },
+        {
+          "key": "surface_treatment",
+          "value": "达克罗",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            1745,
+            381,
+            2028.8,
+            408.4
+          ],
+          "evidence": true
+        },
+        {
+          "key": "surface_roughness",
+          "value": null,
+          "route": "manual",
+          "conf": null,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "thread",
+          "value": "M36",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": true,
+          "bbox": [
+            461.2,
+            1217.6,
+            496.2,
+            1241.3
+          ],
+          "evidence": true
+        },
+        {
+          "key": "quantity",
+          "value": null,
+          "route": "manual",
+          "conf": null,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "unit_system",
+          "value": "metric",
+          "route": "manual",
+          "conf": 0.7,
+          "keyField": true,
+          "bbox": null,
+          "evidence": false
+        },
+        {
+          "key": "general_tolerance",
+          "value": "GB/T1804m",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            1755,
+            1103.1,
+            2166.2,
+            1130.5
+          ],
+          "evidence": true
+        },
+        {
+          "key": "weight",
+          "value": "4.85 kg",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            1451.2,
+            1154.1,
+            1491.2,
+            1177.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "scale",
+          "value": "1:2",
+          "route": "auto",
+          "conf": 0.9,
+          "keyField": false,
+          "bbox": [
+            2200,
+            1650.9,
+            2222.5,
+            1670.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "sheet_size",
+          "value": "A2",
+          "route": "yellow",
+          "conf": 0.8,
+          "keyField": false,
+          "bbox": [
+            2415,
+            1682,
+            2447.5,
+            1705.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "notes",
+          "value": "1.机械性能应符合GB/T3098.2-2015要求，性能等级10级；2.材料化学成分等性能指标应符合GB/T3077-2015规定；3.冲击吸收功Akv>27J；4.表面缺陷应符合GB/TS779.3的要求；5.最终热处理后加工螺纹，达克罗涂前螺纹公差6G，涂后螺纹实际轮廊上任何点均不超越H规定的最大实体牙型，保证螺栓顺利旋入螺套。6.螺套内表面和图示左侧端面涂达克罗，a)(涂锌片层并经铬酸盐镜化/b）盐雾试验≥1000h，表面无红锈；7.屈服强度≥750MPa，根展应变≥12%；8.预理螺套出厂前进行100%磁粉检测，41级的要求；9.未注形",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            1747.5,
+            356.1,
+            1985,
+            379.7
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "4.5",
+          "route": "manual",
+          "conf": 0.6,
+          "keyField": false,
+          "bbox": [
+            413.8,
+            524.2,
+            440,
+            545.3
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "4x45°",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            968.8,
+            545.3,
+            1011.2,
+            564
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "1.5x45°",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            370,
+            625,
+            426.2,
+            651.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "3X45°",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            1377.5,
+            1211.4,
+            1427.5,
+            1233.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "362.5",
+          "route": "manual",
+          "conf": 0.3,
+          "keyField": false,
+          "bbox": [
+            333.8,
+            1216.4,
+            378.8,
+            1243.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "364",
+          "route": "manual",
+          "conf": 0.3,
+          "keyField": false,
+          "bbox": [
+            341.2,
+            1301.1,
+            373.8,
+            1326
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "065",
+          "route": "manual",
+          "conf": 0.4,
+          "keyField": false,
+          "bbox": [
+            400,
+            1189,
+            433.8,
+            1213.9
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "04.2-0.05",
+          "route": "manual",
+          "conf": 0.4,
+          "keyField": true,
+          "bbox": [
+            642.5,
+            1151.7,
+            710,
+            1189
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "38",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            728.8,
+            1159.1,
+            766.2,
+            1184
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "054",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            788.8,
+            1213.9,
+            823.8,
+            1238.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "Φ63",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            850,
+            1298.6,
+            886.2,
+            1322.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "18.5",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            908.8,
+            1185.3,
+            943.8,
+            1210.2
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "20",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            916.2,
+            1297.3,
+            938.8,
+            1321
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "40",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            1091.2,
+            1184,
+            1120,
+            1208.9
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "9±0.2",
+          "route": "manual",
+          "conf": 0.7,
+          "keyField": true,
+          "bbox": [
+            1321.2,
+            1238.8,
+            1365,
+            1262.5
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "110.5",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            587.5,
+            1269.9,
+            628.8,
+            1298.6
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "20.5",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            908.8,
+            1213.9,
+            943.8,
+            1238.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "36",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            1093.8,
+            1212.7,
+            1117.5,
+            1236.3
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "322.5",
+          "route": "manual",
+          "conf": 0.3,
+          "keyField": false,
+          "bbox": [
+            333.8,
+            1272.4,
+            380,
+            1299.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "55",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            400,
+            1273.7,
+            435,
+            1298.6
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "037-0.5",
+          "route": "manual",
+          "conf": 0.4,
+          "keyField": true,
+          "bbox": [
+            643.8,
+            1263.7,
+            710,
+            1302.3
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "32",
+          "route": "manual",
+          "conf": 0.5,
+          "keyField": false,
+          "bbox": [
+            730,
+            1271.2,
+            765,
+            1296.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "D46",
+          "route": "manual",
+          "conf": 0.3,
+          "keyField": false,
+          "bbox": [
+            790,
+            1271.2,
+            825,
+            1296.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "4x45°",
+          "route": "yellow",
+          "conf": 0.878,
+          "keyField": false,
+          "bbox": [
+            968.8,
+            545.3,
+            1011.2,
+            564
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "1.5x45°",
+          "route": "auto",
+          "conf": 0.9,
+          "keyField": false,
+          "bbox": [
+            370,
+            625,
+            426.2,
+            651.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "1x45°",
+          "route": "yellow",
+          "conf": 0.77,
+          "keyField": false,
+          "bbox": [
+            365,
+            705.9,
+            417.5,
+            732.1
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "362.5",
+          "route": "yellow",
+          "conf": 0.85,
+          "keyField": false,
+          "bbox": [
+            333.8,
+            1216.4,
+            378.8,
+            1243.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "364",
+          "route": "yellow",
+          "conf": 0.85,
+          "keyField": false,
+          "bbox": [
+            341.2,
+            1301.1,
+            373.8,
+            1326
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "04.2-0.05",
+          "route": "manual",
+          "conf": 0.745,
+          "keyField": true,
+          "bbox": [
+            642.5,
+            1151.7,
+            710,
+            1189
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "3X45°",
+          "route": "auto",
+          "conf": 0.9,
+          "keyField": false,
+          "bbox": [
+            1377.5,
+            1211.4,
+            1427.5,
+            1233.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "322.5",
+          "route": "yellow",
+          "conf": 0.85,
+          "keyField": false,
+          "bbox": [
+            333.8,
+            1272.4,
+            380,
+            1299.8
+          ],
+          "evidence": true
+        },
+        {
+          "key": "dimension",
+          "value": "3.5",
+          "route": "yellow",
+          "conf": 0.85,
+          "keyField": false,
+          "bbox": [
+            530,
+            1271.2,
+            558.8,
+            1297.3
+          ],
+          "evidence": true
+        }
+      ]
+    }
+  ]
+}

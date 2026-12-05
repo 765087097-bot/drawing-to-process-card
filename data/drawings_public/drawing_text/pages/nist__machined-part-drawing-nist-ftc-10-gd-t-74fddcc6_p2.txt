@@ -1,0 +1,7 @@
+【nist / machined-part-drawing-nist-ftc-10-gd-t-74fddcc6_p2】US government work (public domain)
+----------------------------------------
+PMI Fully-Toleranced Test Case 10 - View B
+Includes Atomic Test Cases - 56, 60, 65, 70, 78, 86, 93
+NIST PMI Test Models - 2014
+Rev B
+nist_ftc_10_asme1_rb

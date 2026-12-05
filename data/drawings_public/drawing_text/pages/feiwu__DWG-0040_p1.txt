@@ -1,0 +1,32 @@
+【feiwu / DWG-0040_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料标准] GB/T 3098
+[表面处理] 喷砂
+[热处理] 调质
+[通用公差] ISO 27682
+----------------------------------------
+10. 15.02668
+00.3
+01
+FINEWORK
+Technical Requirements 技术要求 2023.12.12
+1. Temper harness is 10 level, refer fo [3098. 2]; 1、调质硬度按10级， GB/T 3098.2) ;
+2. nner and oufer surface dacro coating according fo GB/T18684 alcoating thickness >10μm* 2、内外表面达克罗处理，按照GB/T18684规定执行 外来文件
+blsalft spray fesf 1000h,surface without red rusf; a)涂层厚度≥10μm；
+3. According to GB/T229 standard, finished product shock absorption function b)盐雾试验≥1000h，表面无红锈；
+test:-40°c:A/KV>2TJ
+4. The folerances of linear and angle size withouf marking refer fo m level in IS0 3、按照GB/T229标准对成品做冲击试验：-40°℃：A/KV≥27J：
+2768-1, the shape and position refer fo Hlevel in ISO 27682; 4、未注公差的线性和角度尺寸的公差按照ISO2768-1中m级执行，形状和位置公差按
+5. Effective protection packaging for product appearance. 照IS0 2768-2中H级执行； 5、对产品外观进行有效的防护包装。 This drawing is property of Science & Technology Co.,Ltd
+It is nof allowed fo copy it or fo give it
+fo others without the permission of the owner
+All rights reserved.
+Thread wrapping freatment: 图纸版权归属于金风科技股份有限公司
+1. The outer surface sand blasting Sa25,affer complefion of sandblasfing surface roughness Ramax 125 and Ramin
+sfored in a dry environmenf. If must be used within 24 hours after sandblasfing 未经所有者同意，任何人不得复制或传播
+2. The bolf sleeve shall be wrapped with yarn, and the yarn shallbe wrapped all ver the ring grove, and then the boss
+3. Use and the whole surface shall be wrapped with 2 layers of silk thread; No mefal exposure; ordinary untwisted yarn for winding, the surface iregularity affter winding shall nof exceed 2mm。 叶片预埋螺套 10.15.02783 B
+螺栓套缠纱处理： 1、外表面喷砂Sa2.5,喷砂完成后表面粗糙度上限值Ra12.5,下限值Ra6.3，并在干燥环境下保存，喷 标记处数变更文件号Mofrdion 设计 Design 经积结 签字Sip日期Dat 2023-11-30 Blade embedded bolt sleeve 阶段标记 Phase mark 重量Weighi 1: 2
+砂后24小时之内必须完成使用； 校对Check
+2、螺栓套缠纱处理，将纱线缠满环槽，之后凸台及整个表面增加缠绕2层丝线；不得出现金属外露； 审核Review 钟谣冰 2023.12.1 4 2CrMoA 第 页Sheet 共 页 Of
+3、使用2 ，缠纱后表面不平直度不超过 2mm。 标准化 Standard 工艺Process 华旨 2023-11-30 DIN EN 
+批准 Approve

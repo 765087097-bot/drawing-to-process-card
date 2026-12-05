@@ -1,0 +1,653 @@
+{
+ "来源": "nist",
+ "页": "machined-part-drawing-nist-ftc-09-gd-t-9d34ef93_p3",
+ "许可": "US government work (public domain)",
+ "来源URL": "https://www.innerscene.com/tools/library/drawings",
+ "识别方式": "pdf_text",
+ "尺寸": [
+  792.0,
+  612.0
+ ],
+ "字段候选": {},
+ "行数": 12,
+ "blocks": [
+  {
+   "text": "PMI",
+   "bbox": [
+    40.2,
+    280.2,
+    53.6,
+    301.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Fully-Toleranced",
+   "bbox": [
+    40.2,
+    305.1,
+    53.6,
+    395.1
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    40.2,
+    398.5,
+    53.6,
+    422.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Case",
+   "bbox": [
+    40.2,
+    425.3,
+    53.6,
+    453.4
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "9",
+   "bbox": [
+    40.2,
+    456.7,
+    53.6,
+    463.4
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    40.2,
+    466.7,
+    53.6,
+    470.7
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "View",
+   "bbox": [
+    40.2,
+    474.0,
+    53.6,
+    500.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    40.2,
+    503.3,
+    53.6,
+    512.0
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Includes",
+   "bbox": [
+    25.7,
+    309.4,
+    39.1,
+    354.3
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Atomic",
+   "bbox": [
+    25.7,
+    357.6,
+    39.1,
+    394.5
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    25.7,
+    397.9,
+    39.1,
+    421.3
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Cases",
+   "bbox": [
+    25.7,
+    424.7,
+    39.1,
+    458.9
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    25.7,
+    462.2,
+    39.1,
+    466.2
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "82",
+   "bbox": [
+    25.7,
+    469.5,
+    39.1,
+    482.9
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "NIST",
+   "bbox": [
+    568.6,
+    45.7,
+    591.1,
+    91.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PMI",
+   "bbox": [
+    568.6,
+    97.0,
+    591.1,
+    132.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    568.6,
+    138.4,
+    591.1,
+    177.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Models",
+   "bbox": [
+    568.6,
+    183.0,
+    591.1,
+    247.8
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    568.6,
+    253.4,
+    591.1,
+    260.1
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2014",
+   "bbox": [
+    568.6,
+    265.7,
+    591.1,
+    310.4
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Rev",
+   "bbox": [
+    23.2,
+    722.6,
+    34.4,
+    740.4
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    23.2,
+    743.2,
+    34.4,
+    750.4
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "nist_ftc_09_asme1_rd",
+   "bbox": [
+    32.2,
+    760.9,
+    130.8,
+    772.0
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Notes",
+   "bbox": [
+    540.0,
+    587.9,
+    551.2,
+    614.2
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    540.0,
+    616.9,
+    551.2,
+    620.3
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Model",
+   "bbox": [
+    527.9,
+    588.0,
+    539.0,
+    615.3
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Coordinate",
+   "bbox": [
+    527.9,
+    618.2,
+    539.0,
+    667.2
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "System",
+   "bbox": [
+    527.9,
+    669.9,
+    539.0,
+    703.3
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A|B|C",
+   "bbox": [
+    527.9,
+    706.1,
+    539.0,
+    731.8
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "shown",
+   "bbox": [
+    515.7,
+    588.4,
+    526.9,
+    617.4
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "translated",
+   "bbox": [
+    515.7,
+    620.2,
+    526.9,
+    664.2
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "to",
+   "bbox": [
+    515.7,
+    667.0,
+    526.9,
+    675.4
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "facilitate",
+   "bbox": [
+    515.7,
+    678.2,
+    526.9,
+    714.9
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "display",
+   "bbox": [
+    503.7,
+    588.4,
+    514.9,
+    619.5
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "in",
+   "bbox": [
+    503.7,
+    622.3,
+    514.9,
+    630.1
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "this",
+   "bbox": [
+    503.7,
+    632.9,
+    514.9,
+    648.5
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "view.",
+   "bbox": [
+    503.7,
+    651.3,
+    514.9,
+    674.2
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Supplemental",
+   "bbox": [
+    479.6,
+    588.3,
+    490.8,
+    649.8
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "geometry",
+   "bbox": [
+    479.6,
+    652.6,
+    490.8,
+    694.4
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "used",
+   "bbox": [
+    479.6,
+    697.2,
+    490.8,
+    718.7
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "to",
+   "bbox": [
+    479.6,
+    721.4,
+    490.8,
+    729.8
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "define",
+   "bbox": [
+    467.5,
+    588.4,
+    478.7,
+    615.7
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "directions",
+   "bbox": [
+    467.5,
+    618.5,
+    478.7,
+    661.5
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "for",
+   "bbox": [
+    467.5,
+    664.2,
+    478.7,
+    675.9
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "polar",
+   "bbox": [
+    467.5,
+    678.7,
+    478.7,
+    700.8
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "coordinate",
+   "bbox": [
+    455.5,
+    588.4,
+    466.7,
+    635.3
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "tolerance",
+   "bbox": [
+    455.5,
+    638.2,
+    466.7,
+    679.4
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "zones.",
+   "bbox": [
+    455.5,
+    682.1,
+    466.7,
+    711.4
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 2,
+   "src": "pdf_text"
+  }
+ ],
+ "lines": [
+  "PMI Fully-Toleranced Test Case 9 - View C",
+  "Includes Atomic Test Cases - 82",
+  "NIST PMI Test Models - 2014",
+  "Rev D",
+  "nist_ftc_09_asme1_rd",
+  "Notes -",
+  "Model Coordinate System A|B|C",
+  "shown translated to facilitate",
+  "display in this view.",
+  "Supplemental geometry used to",
+  "define directions for polar",
+  "coordinate tolerance zones."
+ ]
+}

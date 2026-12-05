@@ -1,0 +1,1432 @@
+{
+ "来源": "nist",
+ "页": "machined-part-drawing-nist-ftc-07-gd-t-6424b1ee_p2",
+ "许可": "US government work (public domain)",
+ "来源URL": "https://www.innerscene.com/tools/library/drawings",
+ "识别方式": "pdf_text",
+ "尺寸": [
+  792.0,
+  612.0
+ ],
+ "字段候选": {},
+ "行数": 50,
+ "blocks": [
+  {
+   "text": "Y",
+   "bbox": [
+    321.1,
+    573.8,
+    331.9,
+    583.5
+   ],
+   "conf": null,
+   "block": 0,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Z",
+   "bbox": [
+    333.3,
+    599.8,
+    343.9,
+    609.1
+   ],
+   "conf": null,
+   "block": 1,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "X",
+   "bbox": [
+    321.0,
+    616.8,
+    331.8,
+    626.5
+   ],
+   "conf": null,
+   "block": 2,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "4X",
+   "bbox": [
+    142.6,
+    254.6,
+    160.1,
+    273.1
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.173",
+   "bbox": [
+    124.5,
+    269.8,
+    151.0,
+    303.4
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "+.005",
+   "bbox": [
+    115.1,
+    296.0,
+    140.5,
+    327.7
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-.001",
+   "bbox": [
+    106.2,
+    296.2,
+    130.1,
+    325.3
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".060",
+   "bbox": [
+    100.7,
+    280.6,
+    122.6,
+    306.3
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    93.8,
+    304.9,
+    108.0,
+    317.7
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    86.5,
+    317.1,
+    100.7,
+    329.9
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    79.1,
+    329.0,
+    93.6,
+    342.3
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".015",
+   "bbox": [
+    85.6,
+    280.6,
+    107.4,
+    306.3
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    78.7,
+    305.0,
+    92.8,
+    317.8
+   ],
+   "conf": null,
+   "block": 3,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    150.6,
+    206.0,
+    164.8,
+    218.8
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.040",
+   "bbox": [
+    201.6,
+    99.9,
+    228.1,
+    133.5
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    143.2,
+    217.9,
+    157.7,
+    231.3
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    157.9,
+    193.8,
+    172.1,
+    206.6
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "M",
+   "bbox": [
+    198.6,
+    128.0,
+    210.7,
+    139.6
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.045",
+   "bbox": [
+    177.3,
+    140.5,
+    203.9,
+    174.1
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": "MAX",
+   "bbox": [
+    162.5,
+    170.9,
+    185.8,
+    198.9
+   ],
+   "conf": null,
+   "block": 4,
+   "line": 4,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".01",
+   "bbox": [
+    449.1,
+    526.2,
+    467.8,
+    546.6
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "/",
+   "bbox": [
+    459.1,
+    543.5,
+    471.1,
+    552.4
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø1.00",
+   "bbox": [
+    462.4,
+    549.3,
+    489.2,
+    583.6
+   ],
+   "conf": null,
+   "block": 5,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "4",
+   "bbox": [
+    472.4,
+    460.0,
+    486.2,
+    471.7
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "COPLANAR",
+   "bbox": [
+    477.4,
+    468.6,
+    520.8,
+    531.8
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "SURFACES",
+   "bbox": [
+    459.3,
+    459.7,
+    502.4,
+    522.3
+   ],
+   "conf": null,
+   "block": 6,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".06",
+   "bbox": [
+    416.2,
+    525.7,
+    434.9,
+    546.2
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    427.2,
+    544.9,
+    441.6,
+    557.8
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    434.2,
+    557.1,
+    448.6,
+    570.0
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    441.1,
+    569.0,
+    455.8,
+    582.5
+   ],
+   "conf": null,
+   "block": 7,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    451.2,
+    446.1,
+    466.0,
+    459.6
+   ],
+   "conf": null,
+   "block": 8,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "4X",
+   "bbox": [
+    544.3,
+    228.0,
+    562.0,
+    246.7
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.281",
+   "bbox": [
+    526.3,
+    243.6,
+    553.0,
+    277.9
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "+.006",
+   "bbox": [
+    517.7,
+    269.4,
+    543.3,
+    301.6
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-.001",
+   "bbox": [
+    508.6,
+    269.6,
+    532.7,
+    299.2
+   ],
+   "conf": null,
+   "block": 9,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".06",
+   "bbox": [
+    494.0,
+    229.6,
+    512.7,
+    250.0
+   ],
+   "conf": null,
+   "block": 10,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "E",
+   "bbox": [
+    481.2,
+    259.0,
+    495.6,
+    272.0
+   ],
+   "conf": null,
+   "block": 10,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    474.5,
+    270.7,
+    488.9,
+    283.6
+   ],
+   "conf": null,
+   "block": 10,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    467.3,
+    282.6,
+    482.0,
+    296.1
+   ],
+   "conf": null,
+   "block": 10,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".02",
+   "bbox": [
+    478.6,
+    229.6,
+    497.3,
+    250.0
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "E",
+   "bbox": [
+    465.9,
+    259.0,
+    480.2,
+    272.0
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    459.1,
+    270.7,
+    473.5,
+    283.6
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    451.9,
+    282.6,
+    466.6,
+    296.1
+   ],
+   "conf": null,
+   "block": 11,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "vØ.438",
+   "bbox": [
+    509.8,
+    225.1,
+    552.3,
+    275.9
+   ],
+   "conf": null,
+   "block": 12,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "±.010",
+   "bbox": [
+    493.1,
+    272.8,
+    518.5,
+    304.7
+   ],
+   "conf": null,
+   "block": 12,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "x.30",
+   "bbox": [
+    494.7,
+    249.6,
+    525.3,
+    279.7
+   ],
+   "conf": null,
+   "block": 12,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "±.02",
+   "bbox": [
+    481.4,
+    276.6,
+    503.5,
+    302.7
+   ],
+   "conf": null,
+   "block": 12,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2X",
+   "bbox": [
+    244.0,
+    80.4,
+    261.6,
+    98.9
+   ],
+   "conf": null,
+   "block": 13,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.594",
+   "bbox": [
+    226.2,
+    95.9,
+    252.7,
+    129.9
+   ],
+   "conf": null,
+   "block": 13,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "+.012",
+   "bbox": [
+    217.5,
+    121.7,
+    242.8,
+    153.7
+   ],
+   "conf": null,
+   "block": 13,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-.002",
+   "bbox": [
+    208.5,
+    122.1,
+    232.4,
+    151.5
+   ],
+   "conf": null,
+   "block": 13,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "3X",
+   "bbox": [
+    108.4,
+    561.9,
+    126.0,
+    580.4
+   ],
+   "conf": null,
+   "block": 14,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.875",
+   "bbox": [
+    117.3,
+    577.3,
+    143.8,
+    611.3
+   ],
+   "conf": null,
+   "block": 14,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "±.020",
+   "bbox": [
+    135.2,
+    608.3,
+    160.3,
+    639.9
+   ],
+   "conf": null,
+   "block": 14,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "3X",
+   "bbox": [
+    95.7,
+    561.6,
+    113.3,
+    580.2
+   ],
+   "conf": null,
+   "block": 14,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.875",
+   "bbox": [
+    104.7,
+    577.1,
+    131.1,
+    611.1
+   ],
+   "conf": null,
+   "block": 14,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "±.010",
+   "bbox": [
+    122.5,
+    608.0,
+    147.6,
+    639.7
+   ],
+   "conf": null,
+   "block": 14,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    125.2,
+    643.2,
+    139.5,
+    656.0
+   ],
+   "conf": null,
+   "block": 15,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Ø.050",
+   "bbox": [
+    89.7,
+    581.7,
+    116.2,
+    615.7
+   ],
+   "conf": null,
+   "block": 15,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    132.1,
+    655.1,
+    146.7,
+    668.5
+   ],
+   "conf": null,
+   "block": 15,
+   "line": 2,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    118.2,
+    631.0,
+    132.4,
+    643.8
+   ],
+   "conf": null,
+   "block": 15,
+   "line": 3,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ST",
+   "bbox": [
+    150.0,
+    633.0,
+    164.3,
+    648.3
+   ],
+   "conf": null,
+   "block": 16,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "ST",
+   "bbox": [
+    108.6,
+    613.2,
+    122.9,
+    628.5
+   ],
+   "conf": null,
+   "block": 17,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    343.2,
+    591.5,
+    376.6,
+    622.1
+   ],
+   "conf": null,
+   "block": 18,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Y",
+   "bbox": [
+    182.8,
+    576.0,
+    193.6,
+    585.7
+   ],
+   "conf": null,
+   "block": 19,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Z",
+   "bbox": [
+    148.9,
+    599.8,
+    159.4,
+    609.1
+   ],
+   "conf": null,
+   "block": 20,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "X",
+   "bbox": [
+    158.4,
+    573.1,
+    169.2,
+    582.8
+   ],
+   "conf": null,
+   "block": 21,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Y",
+   "bbox": [
+    203.3,
+    573.8,
+    214.1,
+    583.5
+   ],
+   "conf": null,
+   "block": 22,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Z",
+   "bbox": [
+    215.4,
+    599.8,
+    226.0,
+    609.1
+   ],
+   "conf": null,
+   "block": 23,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "X",
+   "bbox": [
+    203.1,
+    616.8,
+    213.9,
+    626.5
+   ],
+   "conf": null,
+   "block": 24,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".04",
+   "bbox": [
+    506.1,
+    455.4,
+    527.2,
+    478.4
+   ],
+   "conf": null,
+   "block": 25,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    518.4,
+    476.9,
+    534.6,
+    491.4
+   ],
+   "conf": null,
+   "block": 25,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    526.4,
+    490.6,
+    542.6,
+    505.2
+   ],
+   "conf": null,
+   "block": 25,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "C",
+   "bbox": [
+    534.1,
+    504.0,
+    550.7,
+    519.2
+   ],
+   "conf": null,
+   "block": 25,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".01",
+   "bbox": [
+    488.8,
+    455.4,
+    509.8,
+    478.4
+   ],
+   "conf": null,
+   "block": 25,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    500.4,
+    475.5,
+    516.5,
+    490.0
+   ],
+   "conf": null,
+   "block": 25,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": ".03",
+   "bbox": [
+    431.0,
+    523.9,
+    452.1,
+    546.8
+   ],
+   "conf": null,
+   "block": 26,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    443.4,
+    545.4,
+    459.6,
+    560.0
+   ],
+   "conf": null,
+   "block": 26,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PMI",
+   "bbox": [
+    44.6,
+    281.4,
+    56.7,
+    302.9
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Fully-Toleranced",
+   "bbox": [
+    44.6,
+    306.3,
+    56.7,
+    396.1
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    44.6,
+    399.5,
+    56.7,
+    423.0
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Case",
+   "bbox": [
+    44.6,
+    426.3,
+    56.7,
+    454.5
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "7",
+   "bbox": [
+    44.6,
+    457.8,
+    56.7,
+    464.5
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    44.6,
+    467.9,
+    56.7,
+    471.9
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "View",
+   "bbox": [
+    44.6,
+    475.3,
+    56.7,
+    501.4
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    44.6,
+    504.8,
+    56.7,
+    512.8
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Includes",
+   "bbox": [
+    30.1,
+    269.9,
+    42.2,
+    314.8
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Atomic",
+   "bbox": [
+    30.1,
+    318.2,
+    42.2,
+    355.1
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    30.1,
+    358.4,
+    42.2,
+    381.9
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Cases",
+   "bbox": [
+    30.1,
+    385.3,
+    42.2,
+    419.5
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    30.1,
+    422.8,
+    42.2,
+    426.8
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "64,",
+   "bbox": [
+    30.1,
+    430.2,
+    42.2,
+    447.0
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "67,",
+   "bbox": [
+    30.1,
+    450.3,
+    42.2,
+    467.1
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "69,",
+   "bbox": [
+    30.1,
+    470.5,
+    42.2,
+    487.2
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "71,",
+   "bbox": [
+    30.1,
+    490.6,
+    42.2,
+    507.4
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "83",
+   "bbox": [
+    30.1,
+    510.7,
+    42.2,
+    524.1
+   ],
+   "conf": null,
+   "block": 27,
+   "line": 1,
+   "src": "pdf_text"
+  },
+  {
+   "text": "NIST",
+   "bbox": [
+    572.2,
+    46.5,
+    592.4,
+    92.3
+   ],
+   "conf": null,
+   "block": 28,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "PMI",
+   "bbox": [
+    572.2,
+    97.9,
+    592.4,
+    133.7
+   ],
+   "conf": null,
+   "block": 28,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Test",
+   "bbox": [
+    572.2,
+    139.3,
+    592.4,
+    178.4
+   ],
+   "conf": null,
+   "block": 28,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Models",
+   "bbox": [
+    572.2,
+    184.0,
+    592.4,
+    248.8
+   ],
+   "conf": null,
+   "block": 28,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "-",
+   "bbox": [
+    572.2,
+    254.4,
+    592.4,
+    261.1
+   ],
+   "conf": null,
+   "block": 28,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "2014",
+   "bbox": [
+    572.2,
+    266.7,
+    592.4,
+    311.4
+   ],
+   "conf": null,
+   "block": 28,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "Rev",
+   "bbox": [
+    26.9,
+    723.4,
+    36.9,
+    741.3
+   ],
+   "conf": null,
+   "block": 29,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "D",
+   "bbox": [
+    26.9,
+    744.0,
+    36.9,
+    751.3
+   ],
+   "conf": null,
+   "block": 29,
+   "line": 0,
+   "src": "pdf_text"
+  },
+  {
+   "text": "nist_ftc_07_asme1_rd",
+   "bbox": [
+    36.0,
+    762.9,
+    134.9,
+    773.0
+   ],
+   "conf": null,
+   "block": 30,
+   "line": 0,
+   "src": "pdf_text"
+  }
+ ],
+ "lines": [
+  "Y",
+  "Z",
+  "X",
+  "4X Ø.173 +.005",
+  "-.001",
+  ".060 A B C",
+  ".015 A",
+  "B",
+  "Ø.040",
+  "C",
+  "A",
+  "M Ø.045 MAX",
+  ".01 / Ø1.00",
+  "4 COPLANAR",
+  "SURFACES",
+  ".06 A B C",
+  "D",
+  "4X Ø.281 +.006",
+  "-.001",
+  ".06",
+  "E B C",
+  ".02",
+  "E B C",
+  "vØ.438 ±.010",
+  "x.30 ±.02",
+  "2X Ø.594 +.012",
+  "-.002",
+  "3X Ø.875 ±.020",
+  "3X Ø.875 ±.010",
+  "B",
+  "Ø.050",
+  "C",
+  "A",
+  "ST",
+  "ST",
+  "D",
+  "Y",
+  "Z",
+  "X",
+  "Y",
+  "Z",
+  "X",
+  ".04 A B C",
+  ".01 A",
+  ".03 A",
+  "PMI Fully-Toleranced Test Case 7 - View B",
+  "Includes Atomic Test Cases - 64, 67, 69, 71, 83",
+  "NIST PMI Test Models - 2014",
+  "Rev D",
+  "nist_ftc_07_asme1_rd"
+ ]
+}

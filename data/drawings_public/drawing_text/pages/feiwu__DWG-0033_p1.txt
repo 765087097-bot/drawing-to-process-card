@@ -1,0 +1,30 @@
+【feiwu / DWG-0033_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 科技股份有限 公司
+[材料标准] GB/T30982
+----------------------------------------
+半成品 A-A
+部件类型
+Q08 Ra6.3 Root clearing 清根 Ra6.3
+M42
+83±0 2  44'02 C2 45°倾角 1200 3
+Ro6.3 C2
+265±0.5 8. 7,0.2 145.3±0.5
+2 :
+CI
+83±0 0F8 受控 R0.8 R08
+A
+79
+560.2
+3:1
+5650
+技术要求
+Technical requirement:
+I.Strength grade: 10, |.强度等级：0级，| 其余机械性能按GB/T30982执行； the other mechanicai properties should be comply with GB/T 3098 2; （技档） R1 R I
+2.表面处理：达克罗按GB/T18684执行，满足1000小时盐雾试验；
+surface， according to GB/T l8584， salt spray test
+3.表面缺陷符合GB5779.2-2000要求； should be comply with GB5779.2-2000; Turning:Nose Radius 0.8 旋转：刀尖半径08
+4.-40°C cryogenic impact: the average impact absorption Akv acuity 27J work, 4.低温冲击：-40°C冲击功≥27J， Feed:0.5 URz50 进给量：0.5 URz50
+原图版本号 5.螺纹镀后实际轮廊上的任何点均不应超越H规定的最大实体牙型，保证螺栓能够顺利旋入； the maximum solid tooth profile specified by H to ensure that the boit the thread is plated, any point on the actuai contour should not exceed 米 LRz 30 Rmr(30) 30-60% 米 LRz 30 Rmr(30) 30-60% G
+客户图号及版本号 提交客户图号及版本号 6 can be screwed in smoothly tollerance should be comply with FINEWORK 0f40Cr 株洲时代新材料科技股份有限 公司
+物资编码 2025.11.26 标记处数分区 设计帅志宏202511191艺 变更文件卡 签名年月日 版本号 重 量 比例 预埋螺栓套
+工作令号 外来文件 审核肖琼 校核张文伟 标准化邵兵 批准冯学斌 第1张 A 13.09 共 1 : 2 张 投影符号 中电

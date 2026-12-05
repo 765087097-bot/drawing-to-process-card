@@ -1,0 +1,94 @@
+
+=== 生产库过程基线批次：30 张（D2 版式变体）｜ijxuflvmgwcggtpdzpaj ===
+生成入口 http://127.0.0.1:3313
+[1/30] FLG-101 图纸已存在（card_generated），复用 4bf1908c-993c-4140-8812-029d0b8cc254｜字段 22
+[1/30] FLG-101 已有生效卡 2340-0009（locked），跳过生成
+[2/30] FLG-102 图纸已存在（card_generated），复用 407b38c7-8ae0-4dcf-98c8-e8155c468603｜字段 22
+[2/30] FLG-102 已有生效卡 2340-0010（locked），跳过生成
+[3/30] FLG-103 建图纸 0a6dbb34-d4c9-4a0c-9f1b-8caac6ff4973｜字段 22｜版式 B
+[3/30] FLG-103 生成 OK 22.9s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0011 状态 locked｜向量 已入池｜工序确认失败 0
+[4/30] FLG-104 建图纸 a4574277-09b3-4e76-ae29-8f74e5c4d629｜字段 22｜版式 B
+[4/30] FLG-104 生成 OK 19.8s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0012 状态 locked｜向量 已入池｜工序确认失败 0
+[5/30] FLG-105 建图纸 f5480f4a-563a-45df-af0f-6f9355b8bd9c｜字段 22｜版式 B
+[5/30] FLG-105 生成 OK 22.7s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0013 状态 locked｜向量 已入池｜工序确认失败 0
+[6/30] FLG-106 建图纸 fdb1c790-afb9-47c0-9186-4a819de3b0e0｜字段 22｜版式 B
+[6/30] FLG-106 生成 OK 22.6s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0014 状态 locked｜向量 已入池｜工序确认失败 0
+[7/30] FLG-107 建图纸 98975531-46a7-4353-ba6c-5c96f817fcc8｜字段 22｜版式 B
+[7/30] FLG-107 生成 OK 21.2s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0015 状态 locked｜向量 已入池｜工序确认失败 0
+[8/30] FLG-108 建图纸 c63f9b47-8ea8-4f16-9209-7af4d4563595｜字段 22｜版式 B
+[8/30] FLG-108 生成 OK 21.6s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0016 状态 locked｜向量 已入池｜工序确认失败 0
+[9/30] FLG-109 建图纸 b77b57fe-d6ba-4d30-8ee4-a56e90602169｜字段 22｜版式 B
+[9/30] FLG-109 生成 OK 20.2s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0017 状态 locked｜向量 已入池｜工序确认失败 0
+[10/30] FLG-110 建图纸 bf93fc45-cd38-41bc-bf92-6a893510b96f｜字段 22｜版式 B
+[10/30] FLG-110 生成 OK 20.9s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0018 状态 locked｜向量 已入池｜工序确认失败 0
+[11/30] FLG-111 建图纸 6ade700d-4772-413a-a6d1-9c8557c5b77b｜字段 22｜版式 B
+[11/30] FLG-111 生成 OK 20.0s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0019 状态 locked｜向量 已入池｜工序确认失败 0
+[12/30] FLG-112 建图纸 b1e93980-31a0-44bd-9ccf-88b4170ee66c｜字段 22｜版式 B
+[12/30] FLG-112 生成 OK 21.5s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0020 状态 locked｜向量 已入池｜工序确认失败 0
+[13/30] FLG-113 建图纸 565dd978-d28a-464e-a3dd-ff082771be86｜字段 22｜版式 B
+[13/30] FLG-113 生成 OK 19.3s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0021 状态 locked｜向量 已入池｜工序确认失败 0
+[14/30] FLG-114 建图纸 002faf98-d422-45cf-be02-b98349193434｜字段 22｜版式 B
+[14/30] FLG-114 生成 OK 20.2s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0022 状态 locked｜向量 已入池｜工序确认失败 0
+[15/30] FLG-115 建图纸 d42cd177-b5cd-4233-bbc3-8581c523bba1｜字段 22｜版式 B
+[15/30] FLG-115 生成 OK 22.0s｜11 工序｜依据 history 5 / field 6 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0023 状态 locked｜向量 已入池｜工序确认失败 0
+[16/30] FLG-116 建图纸 dd48dbcf-d926-425a-967d-9114786f1a49｜字段 22｜版式 C
+[16/30] FLG-116 生成 OK 20.6s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0024 状态 locked｜向量 已入池｜工序确认失败 0
+[17/30] FLG-117 建图纸 ab552412-3e9e-425a-8f18-c747152f248a｜字段 22｜版式 C
+[17/30] FLG-117 生成 OK 17.9s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0025 状态 locked｜向量 已入池｜工序确认失败 0
+[18/30] FLG-118 建图纸 66dac8f3-c071-4e65-809d-64ef74b1bb81｜字段 22｜版式 C
+[18/30] FLG-118 生成 OK 19.8s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0026 状态 locked｜向量 已入池｜工序确认失败 0
+[19/30] FLG-119 建图纸 52b855fd-1934-4060-a945-d43087cb854d｜字段 22｜版式 C
+[19/30] FLG-119 生成 OK 18.8s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0027 状态 locked｜向量 已入池｜工序确认失败 0
+[20/30] FLG-120 建图纸 dc205202-5623-42be-968c-cba62e329589｜字段 22｜版式 C
+[20/30] FLG-120 生成 OK 22.2s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0028 状态 locked｜向量 已入池｜工序确认失败 0
+[21/30] FLG-121 建图纸 7af3951b-b35e-4e7d-9a3d-9cb36f7e3833｜字段 22｜版式 C
+[21/30] FLG-121 生成 OK 17.9s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W1 S5
+   签审 OK｜2340-0029 状态 locked｜向量 已入池｜工序确认失败 0
+[22/30] FLG-122 建图纸 239b1f34-1c26-4617-9859-a865efcf946d｜字段 22｜版式 C
+[22/30] FLG-122 生成 OK 20.3s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0030 状态 locked｜向量 已入池｜工序确认失败 0
+[23/30] FLG-123 建图纸 73f13148-3d9f-42b7-a49c-b5cee61f5d94｜字段 22｜版式 C
+[23/30] FLG-123 生成 OK 20.6s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0031 状态 locked｜向量 已入池｜工序确认失败 0
+[24/30] FLG-124 建图纸 9efed239-a507-4815-a4f2-a26536020150｜字段 22｜版式 C
+[24/30] FLG-124 生成 OK 20.8s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0032 状态 locked｜向量 已入池｜工序确认失败 0
+[25/30] FLG-125 建图纸 a54e4124-c795-4f00-82f6-28110ed93f72｜字段 22｜版式 C
+[25/30] FLG-125 生成 OK 21.9s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0033 状态 locked｜向量 已入池｜工序确认失败 0
+[26/30] FLG-126 建图纸 19023841-1b44-46fe-ac5e-faf17e4e9144｜字段 22｜版式 C
+[26/30] FLG-126 生成 OK 19.0s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0034 状态 locked｜向量 已入池｜工序确认失败 0
+[27/30] FLG-127 建图纸 3ec9b682-52e0-43d0-8659-3fa0e3b7d9cb｜字段 22｜版式 C
+[27/30] FLG-127 生成 OK 21.5s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0035 状态 locked｜向量 已入池｜工序确认失败 0
+[28/30] FLG-128 建图纸 03f154b9-e969-41b6-9eb1-079cb70bd0b2｜字段 22｜版式 C
+[28/30] FLG-128 生成 OK 19.4s｜11 工序｜依据 history 4 / field 7 / none 0｜规则 B0 W3 S5
+   签审 OK｜2340-0036 状态 locked｜向量 已入池｜工序确认失败 0
+[29/30] FLG-129 建图纸 bdcfd1a1-ab3f-42fc-81bb-b38cd055ee68｜字段 22｜版式 C
+[29/30] FLG-129 生成 OK 18.4s｜10 工序｜依据 history 4 / field 6 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0037 状态 locked｜向量 已入池｜工序确认失败 0
+[30/30] FLG-130 建图纸 daad408f-1170-407c-bb82-fe45c2208e46｜字段 22｜版式 C
+[30/30] FLG-130 生成 OK 19.0s｜12 工序｜依据 history 4 / field 8 / none 0｜规则 B0 W2 S5
+   签审 OK｜2340-0038 状态 locked｜向量 已入池｜工序确认失败 0
+
+汇总：新建图纸 28｜复用 2｜生成成功 28｜生成失败 0｜签审完成 28｜签审失败 0
+批次清单：C:\Users\bingyu\Documents\trae_projects\AI Customer Drawing Recognition and Process Card Draft Generation\web\data\过程基线批次_prod.json

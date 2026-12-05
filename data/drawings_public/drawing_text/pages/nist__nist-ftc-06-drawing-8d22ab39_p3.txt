@@ -1,0 +1,8 @@
+【nist / nist-ftc-06-drawing-8d22ab39_p3】US government work (public domain)
+----------------------------------------
+PMI Fully-Toleranced Test Case 6 - View C
+Includes Atomic Test Cases - 73, 80
+NIST PMI Test Models - 2014
+Rev D
+nist_ftc_06_asme1_rd
+View Rotated 45°

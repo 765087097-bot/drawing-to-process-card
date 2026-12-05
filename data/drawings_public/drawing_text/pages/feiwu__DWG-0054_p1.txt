@@ -1,0 +1,34 @@
+【feiwu / DWG-0054_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料标准] GB/T 3
+[螺纹] M42x980
+[图幅] A3
+----------------------------------------
+2 3 4 5 6
+S1129703 S1129703 S1129703
+2xC2 00.8@
+M42-6g M42-6g
+3
+8 B
+3
+Q
+Producer stamp 9+0 1 80+5 80+5 S=32
+Bolt Class
+980±
+在此标记螺柱等级
+Tecnical Requirements:
+技术要求：
+I.Property class l0.9 according to
+强度满足TS-001191510.9SE级；
+tolerance grade B according to GB/T 3l03.|(id+ ISO 4759-l)
+未注公差满足GB/丨3丨03.丨（1SO°4759-丨）B级；
+3.Threads rolled after heat treatment.
+螺纹需要在热处理后加工；
+protection:Delta Tone/Seal acc to lSO l2944 C4 high
+表面防腐：达克罗，满足1SO丨2944C4-H要求； Ra6.3
+the condition of butter lubrication，the torque coefficient shall
+D according to the supplementaryspecification 黄油润滑条件下扭矩系数应满足补充规范TS-7000790； 远景能源有限公司 Item no.: ENCO P710425 Descriplion: M42x980×80/8010.9 SE Confidentia Security Leve1:
+details according to ENViSiON Technical specificationfor 受控文件 Rev.: Stote: We igh (Kg1: Mofer iol: Projestios methe
+其他未注信息符合远术规范TS-00丨丨915. high-duty Joints andSFasterners S 发放日期：2024年11月226 文控中心003 Creoted by / date: liangjun.hua B Approved Poge / of: 9.53 1/ 1 The droving ond content is property of Eayision Energy LTD fmoy saot be 40CrNiMoA
+B Responsible by / dote binbin.wangl 29-0ct -24 Fornot: A3 Envision
+Anticorrosion Mor k A Counts DCO/ECO NO. DATE guang.yang Approved by / dole: Scole: 1 : 1
+2 3 4 5 6

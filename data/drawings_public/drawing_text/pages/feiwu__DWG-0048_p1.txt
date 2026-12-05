@@ -1,0 +1,22 @@
+【feiwu / DWG-0048_p1】内部授权脱敏数据（仅课题内使用，不得外传）
+[材料] 为三元乙丙橡胶。
+[材料标准] GB/T5779
+----------------------------------------
+10.15.02788
+2023.12.09
+外来文件
+技术要求
+echnical requirements
+1. Tolerances without individual tolerance indications acc. to IS0 2768-1 1，未注公差的线性和角度尺寸的公差按照IS0 2768-1中m级执行。形状
+class m and IS0 2768-2 class H 和位置公差按照IS0 2768-2中H级执行；
+2. Melting point > 280 °℃, density 3. The surface shall be free of burrs, bumps and other defects, and 2、熔 c，密度为136g/cm²
+shall meet the requirements of GB/T5779.3. 3、表面不得有毛刺，碰伤等缺陷， 3要求；
+4, A sealing ring with inner diameter of 47mm wire diameter of
+used, which is made of EPDM. 4，配套使用内径4 7mm×线径3.55mm密封圈。材质为三元乙丙橡胶。
+This drawing is property of 螺套堵头-M42-PPS 10.15.02788 B
+[Science & Technology Co.,Ltd
+If is not allowed to copy it or to give if fo others without the permission of the owner 积 字 Sign日期 Date 2023-11-30 Bolt sleeve plug-M42 阶段标记 Phase mark丨重量Weigh|比例 Scale
+All rights reserved. 图纸版权归属于金风科技股份有限公司 技术中心 P 2023.12.1 PPS 第1页 Sheet1 共1 页 Of 
+2023-11-30
+未经所有者同意，任何人不得复制或传播 标准化 Standard
+批准Approve

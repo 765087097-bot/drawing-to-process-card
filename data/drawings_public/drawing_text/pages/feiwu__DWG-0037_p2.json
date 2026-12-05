@@ -1,0 +1,610 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0037_p2",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  1241,
+  1754
+ ],
+ "字段候选": {
+  "材料": "code 3049294;"
+ },
+ "行数": 19,
+ "blocks": [
+  {
+   "text": "2",
+   "bbox": [
+    907.0,
+    17.7,
+    924.6,
+    43.3
+   ],
+   "conf": 0.9965,
+   "src": "ocr"
+  },
+  {
+   "text": "Revisions foｒ:",
+   "bbox": [
+    187.7,
+    103.4,
+    524.4,
+    144.1
+   ],
+   "conf": 0.8195,
+   "src": "ocr"
+  },
+  {
+   "text": "(the list is indicative only)",
+   "bbox": [
+    186.0,
+    156.5,
+    619.6,
+    187.4
+   ],
+   "conf": 0.9593,
+   "src": "ocr"
+  },
+  {
+   "text": "Rev A - New Drawing.",
+   "bbox": [
+    125.2,
+    229.0,
+    474.2,
+    265.2
+   ],
+   "conf": 0.9508,
+   "src": "ocr"
+  },
+  {
+   "text": "添加物料号3049294;",
+   "bbox": [
+    260.9,
+    262.6,
+    492.7,
+    290.9
+   ],
+   "conf": 0.9725,
+   "src": "ocr"
+  },
+  {
+   "text": "RevB-",
+   "bbox": [
+    127.8,
+    264.3,
+    275.9,
+    290.9
+   ],
+   "conf": 0.9874,
+   "src": "ocr"
+  },
+  {
+   "text": ": Add material code 3049294;",
+   "bbox": [
+    240.6,
+    293.5,
+    721.9,
+    323.6
+   ],
+   "conf": 0.9506,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    1203.1,
+    427.0,
+    1216.3,
+    447.3
+   ],
+   "conf": 0.6712,
+   "src": "ocr"
+  },
+  {
+   "text": "2023.02.20",
+   "bbox": [
+    995.1,
+    722.3,
+    1192.5,
+    751.5
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "外来文件",
+   "bbox": [
+    1024.2,
+    789.5,
+    1162.6,
+    824.8
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "Item no. :",
+   "bbox": [
+    505.9,
+    1448.1,
+    565.9,
+    1465.8
+   ],
+   "conf": 0.9161,
+   "src": "ocr"
+  },
+  {
+   "text": "Description:",
+   "bbox": [
+    750.1,
+    1448.1,
+    823.2,
+    1465.8
+   ],
+   "conf": 0.9602,
+   "src": "ocr"
+  },
+  {
+   "text": "Security Level:",
+   "bbox": [
+    1080.6,
+    1450.8,
+    1170.5,
+    1465.8
+   ],
+   "conf": 0.969,
+   "src": "ocr"
+  },
+  {
+   "text": "远景能源有限公司",
+   "bbox": [
+    249.4,
+    1454.3,
+    431.9,
+    1478.2
+   ],
+   "conf": 0.9917,
+   "src": "ocr"
+  },
+  {
+   "text": "Bushing End Cap",
+   "bbox": [
+    749.2,
+    1472.9,
+    914.9,
+    1502.0
+   ],
+   "conf": 0.9648,
+   "src": "ocr"
+  },
+  {
+   "text": "Confidential",
+   "bbox": [
+    1079.7,
+    1479.9,
+    1178.4,
+    1500.3
+   ],
+   "conf": 0.9849,
+   "src": "ocr"
+  },
+  {
+   "text": "受控文件",
+   "bbox": [
+    275.0,
+    1497.6,
+    403.7,
+    1531.2
+   ],
+   "conf": 0.9996,
+   "src": "ocr"
+  },
+  {
+   "text": "Stote:",
+   "bbox": [
+    566.7,
+    1506.5,
+    606.4,
+    1525.0
+   ],
+   "conf": 0.8685,
+   "src": "ocr"
+  },
+  {
+   "text": "Moter iol:",
+   "bbox": [
+    837.3,
+    1506.5,
+    894.6,
+    1524.1
+   ],
+   "conf": 0.8491,
+   "src": "ocr"
+  },
+  {
+   "text": "Rev.:",
+   "bbox": [
+    507.7,
+    1507.3,
+    540.3,
+    1523.3
+   ],
+   "conf": 0.9514,
+   "src": "ocr"
+  },
+  {
+   "text": "Weight(Kg):",
+   "bbox": [
+    749.2,
+    1507.3,
+    826.7,
+    1525.0
+   ],
+   "conf": 0.8649,
+   "src": "ocr"
+  },
+  {
+   "text": "Projection melhod:",
+   "bbox": [
+    1081.5,
+    1508.2,
+    1178.4,
+    1523.3
+   ],
+   "conf": 0.8809,
+   "src": "ocr"
+  },
+  {
+   "text": "Approved",
+   "bbox": [
+    567.6,
+    1525.9,
+    644.3,
+    1548.9
+   ],
+   "conf": 0.9953,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    524.4,
+    1527.7,
+    539.4,
+    1545.4
+   ],
+   "conf": 0.9974,
+   "src": "ocr"
+  },
+  {
+   "text": "0.12",
+   "bbox": [
+    767.7,
+    1527.7,
+    810.0,
+    1547.1
+   ],
+   "conf": 0.9979,
+   "src": "ocr"
+  },
+  {
+   "text": "发放日期：2023年02月15日",
+   "bbox": [
+    216.8,
+    1539.2,
+    463.6,
+    1565.7
+   ],
+   "conf": 0.9849,
+   "src": "ocr"
+  },
+  {
+   "text": "Created by / dofe:",
+   "bbox": [
+    506.8,
+    1554.2,
+    615.2,
+    1571.9
+   ],
+   "conf": 0.8314,
+   "src": "ocr"
+  },
+  {
+   "text": "Poge / of:",
+   "bbox": [
+    750.1,
+    1554.2,
+    812.6,
+    1571.9
+   ],
+   "conf": 0.9044,
+   "src": "ocr"
+  },
+  {
+   "text": "The drawing and content is property of Envision Energy LTD.",
+   "bbox": [
+    841.7,
+    1558.6,
+    1178.4,
+    1573.6
+   ],
+   "conf": 0.9415,
+   "src": "ocr"
+  },
+  {
+   "text": "1moy nolbe used,copied or published without writfen",
+   "bbox": [
+    840.0,
+    1570.1,
+    1160.8,
+    1586.9
+   ],
+   "conf": 0.8805,
+   "src": "ocr"
+  },
+  {
+   "text": "2/2",
+   "bbox": [
+    777.4,
+    1574.5,
+    809.1,
+    1595.8
+   ],
+   "conf": 0.9807,
+   "src": "ocr"
+  },
+  {
+   "text": "kai.yang2",
+   "bbox": [
+    507.7,
+    1575.4,
+    593.2,
+    1596.6
+   ],
+   "conf": 0.9416,
+   "src": "ocr"
+  },
+  {
+   "text": "03-Nov-22",
+   "bbox": [
+    654.9,
+    1575.4,
+    736.8,
+    1594.0
+   ],
+   "conf": 0.9656,
+   "src": "ocr"
+  },
+  {
+   "text": "文控中心003",
+   "bbox": [
+    279.4,
+    1577.2,
+    397.5,
+    1603.7
+   ],
+   "conf": 0.9725,
+   "src": "ocr"
+  },
+  {
+   "text": "permission of the owner.",
+   "bbox": [
+    838.2,
+    1580.7,
+    978.3,
+    1599.3
+   ],
+   "conf": 0.9538,
+   "src": "ocr"
+  },
+  {
+   "text": "Responsible by / date:",
+   "bbox": [
+    508.6,
+    1602.8,
+    637.2,
+    1617.9
+   ],
+   "conf": 0.8923,
+   "src": "ocr"
+  },
+  {
+   "text": "Format:",
+   "bbox": [
+    750.1,
+    1602.8,
+    793.3,
+    1617.9
+   ],
+   "conf": 0.91,
+   "src": "ocr"
+  },
+  {
+   "text": "B",
+   "bbox": [
+    162.2,
+    1609.9,
+    180.7,
+    1632.0
+   ],
+   "conf": 0.9966,
+   "src": "ocr"
+  },
+  {
+   "text": "dapeng.wang",
+   "bbox": [
+    508.6,
+    1622.3,
+    610.8,
+    1646.1
+   ],
+   "conf": 0.9973,
+   "src": "ocr"
+  },
+  {
+   "text": "A 4",
+   "bbox": [
+    778.3,
+    1622.3,
+    800.3,
+    1641.7
+   ],
+   "conf": 0.846,
+   "src": "ocr"
+  },
+  {
+   "text": "Envision",
+   "bbox": [
+    950.1,
+    1625.8,
+    1170.5,
+    1672.7
+   ],
+   "conf": 0.9995,
+   "src": "ocr"
+  },
+  {
+   "text": "31-May-22",
+   "bbox": [
+    401.9,
+    1640.8,
+    485.6,
+    1662.1
+   ],
+   "conf": 0.916,
+   "src": "ocr"
+  },
+  {
+   "text": "A",
+   "bbox": [
+    164.8,
+    1641.7,
+    178.9,
+    1661.2
+   ],
+   "conf": 0.9974,
+   "src": "ocr"
+  },
+  {
+   "text": "Scole:",
+   "bbox": [
+    749.2,
+    1647.9,
+    788.8,
+    1667.4
+   ],
+   "conf": 0.8994,
+   "src": "ocr"
+  },
+  {
+   "text": "Approved by/ date:",
+   "bbox": [
+    508.6,
+    1648.8,
+    620.5,
+    1666.5
+   ],
+   "conf": 0.9052,
+   "src": "ocr"
+  },
+  {
+   "text": "DATE",
+   "bbox": [
+    422.2,
+    1668.2,
+    463.6,
+    1692.1
+   ],
+   "conf": 0.9989,
+   "src": "ocr"
+  },
+  {
+   "text": "1. 5 : 1",
+   "bbox": [
+    767.7,
+    1668.2,
+    817.1,
+    1690.3
+   ],
+   "conf": 0.9344,
+   "src": "ocr"
+  },
+  {
+   "text": "Mar k",
+   "bbox": [
+    152.5,
+    1670.0,
+    190.4,
+    1690.3
+   ],
+   "conf": 0.8943,
+   "src": "ocr"
+  },
+  {
+   "text": "Counts",
+   "bbox": [
+    201.8,
+    1670.0,
+    262.7,
+    1691.2
+   ],
+   "conf": 0.9977,
+   "src": "ocr"
+  },
+  {
+   "text": "DCO/ECONO",
+   "bbox": [
+    274.1,
+    1670.0,
+    369.3,
+    1690.3
+   ],
+   "conf": 0.9939,
+   "src": "ocr"
+  },
+  {
+   "text": "sun. Yellaven.",
+   "bbox": [
+    509.4,
+    1670.0,
+    631.1,
+    1690.3
+   ],
+   "conf": 0.9618,
+   "src": "ocr"
+  },
+  {
+   "text": "2",
+   "bbox": [
+    907.0,
+    1712.4,
+    924.6,
+    1739.9
+   ],
+   "conf": 0.9408,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "2",
+  "Revisions foｒ:",
+  "(the list is indicative only)",
+  "Rev A - New Drawing.",
+  "RevB- 添加物料号3049294;",
+  ": Add material code 3049294;",
+  "A",
+  "2023.02.20",
+  "外来文件",
+  "远景能源有限公司 Item no. : Description: Security Level:",
+  "Bushing End Cap Confidential",
+  "受控文件 Rev.: Stote: Weight(Kg): Moter iol: Projection melhod:",
+  "发放日期：2023年02月15日 B Approved 0.12",
+  "文控中心003 Created by / dofe: kai.yang2 03-Nov-22 Poge / of: 2/2 permission of the owner. 1moy nolbe used,copied or published without writfen The drawing and content is property of Envision Energy LTD.",
+  "B Responsible by / date: Format:",
+  "dapeng.wang A 4 Envision",
+  "A 31-May-22 Approved by/ date: Scole:",
+  "Mar k Counts DCO/ECONO DATE sun. Yellaven. 1. 5 : 1",
+  "2"
+ ]
+}

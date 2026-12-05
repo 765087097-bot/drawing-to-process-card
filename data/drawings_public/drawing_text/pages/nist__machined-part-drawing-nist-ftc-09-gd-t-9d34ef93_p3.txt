@@ -1,0 +1,14 @@
+【nist / machined-part-drawing-nist-ftc-09-gd-t-9d34ef93_p3】US government work (public domain)
+----------------------------------------
+PMI Fully-Toleranced Test Case 9 - View C
+Includes Atomic Test Cases - 82
+NIST PMI Test Models - 2014
+Rev D
+nist_ftc_09_asme1_rd
+Notes -
+Model Coordinate System A|B|C
+shown translated to facilitate
+display in this view.
+Supplemental geometry used to
+define directions for polar
+coordinate tolerance zones.

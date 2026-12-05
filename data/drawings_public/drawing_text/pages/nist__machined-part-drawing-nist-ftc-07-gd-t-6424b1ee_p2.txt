@@ -1,0 +1,52 @@
+【nist / machined-part-drawing-nist-ftc-07-gd-t-6424b1ee_p2】US government work (public domain)
+----------------------------------------
+Y
+Z
+X
+4X Ø.173 +.005
+-.001
+.060 A B C
+.015 A
+B
+Ø.040
+C
+A
+M Ø.045 MAX
+.01 / Ø1.00
+4 COPLANAR
+SURFACES
+.06 A B C
+D
+4X Ø.281 +.006
+-.001
+.06
+E B C
+.02
+E B C
+vØ.438 ±.010
+x.30 ±.02
+2X Ø.594 +.012
+-.002
+3X Ø.875 ±.020
+3X Ø.875 ±.010
+B
+Ø.050
+C
+A
+ST
+ST
+D
+Y
+Z
+X
+Y
+Z
+X
+.04 A B C
+.01 A
+.03 A
+PMI Fully-Toleranced Test Case 7 - View B
+Includes Atomic Test Cases - 64, 67, 69, 71, 83
+NIST PMI Test Models - 2014
+Rev D
+nist_ftc_07_asme1_rd

@@ -1,0 +1,373 @@
+[
+  {
+    "drawing": "BD-001558/B2",
+    "ok": true,
+    "cardId": "ed6bf8eb-901d-40bd-9ae1-5b1e1c41ab53",
+    "cardNo": "FW-BD001558B2-GK-001",
+    "cardVersion": 1,
+    "stepCount": 9,
+    "needsConfirm": 1,
+    "basis": {
+      "history": 0,
+      "field": 8,
+      "none": 1
+    },
+    "equipment": {
+      "total": 9,
+      "assigned": 9,
+      "available": 9
+    },
+    "rules": {
+      "blocked": 1,
+      "warned": 0,
+      "passed": 9,
+      "skipped": 8
+    },
+    "retrieval": {
+      "method": "vector",
+      "note": "向量检索（cosine≥0.45 召回线）：命中 3 张（高 0 / 中 0 / 低 3）；高≥0.75、中≥0.55，低相似卡只参考工序顺序、参数不继承",
+      "count": 3,
+      "cases": [
+        {
+          "cardNo": "FW-DWG002-GK-001",
+          "drawingNo": "DWG-002",
+          "partName": null,
+          "similarity": 0.516,
+          "quality": "low"
+        },
+        {
+          "cardNo": "FW-DWG003-GK-001",
+          "drawingNo": "DWG-003",
+          "partName": null,
+          "similarity": 0.497,
+          "quality": "low"
+        },
+        {
+          "cardNo": "FW-DWG001-GK-001",
+          "drawingNo": "DWG-001",
+          "partName": null,
+          "similarity": 0.471,
+          "quality": "low"
+        }
+      ]
+    },
+    "issues": [],
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 2253,
+      "completion_tokens": 2476
+    },
+    "elapsedMs": 19480,
+    "traceId": "dc608217-e202-4247-9c3b-74d689c73883",
+    "steps": [
+      {
+        "step_no": "05",
+        "step_name": "下料",
+        "equipment": "GB4028 带锯床",
+        "basis_type": "field",
+        "basis": "图纸给出最大外形 356mm（#13）与总长 318.4mm（#12），据此锯切下料",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "10",
+        "step_name": "粗车",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出外径 356mm（#13），粗车留余量至精加工",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "15",
+        "step_name": "精车外圆",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出外径 356mm（#13，±2）及表面粗糙度 Ra 12.5，精车至尺寸",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "20",
+        "step_name": "精车端面及台阶",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出总长 318.4mm（#12）及台阶尺寸 229mm（#1）、105mm（#3）、50mm（#8），精车至尺寸",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "25",
+        "step_name": "车锥面及沟槽",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出 12°（#5）、4mm（#4）、6mm（#9、#10）、2.6mm（#14）、0.5mm（#7）等特征，车削至尺寸",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "30",
+        "step_name": "车螺纹",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出螺纹规格 M30×3.5-6H，技术要求第5条要求用通止规检验",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "35",
+        "step_name": "去毛刺",
+        "equipment": "钳工台",
+        "basis_type": "none",
+        "basis": "待工艺员确认",
+        "needs_confirm": true
+      },
+      {
+        "step_no": "40",
+        "step_name": "表面处理",
+        "equipment": "外协",
+        "basis_type": "field",
+        "basis": "图纸表面处理为热喷锌，技术要求第6条要求喷砂后热喷锌于 B 到 C 整个外表面",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "45",
+        "step_name": "终检",
+        "equipment": "Global S 7.10.7 三坐标",
+        "basis_type": "field",
+        "basis": "图纸给出多项公差尺寸及螺纹要求，技术要求第5条要求同心度用 LM 检具 038878 检验，终检全尺寸",
+        "needs_confirm": false
+      }
+    ]
+  },
+  {
+    "drawing": "RJ-M36 Insert",
+    "ok": true,
+    "cardId": "eeb5ec8b-faca-4da2-8432-308d377d3919",
+    "cardNo": "FW-RJM36INSERT-GK-001",
+    "cardVersion": 1,
+    "stepCount": 7,
+    "needsConfirm": 1,
+    "basis": {
+      "history": 0,
+      "field": 6,
+      "none": 1
+    },
+    "equipment": {
+      "total": 7,
+      "assigned": 7,
+      "available": 7
+    },
+    "rules": {
+      "blocked": 0,
+      "warned": 0,
+      "passed": 8,
+      "skipped": 10
+    },
+    "retrieval": {
+      "method": "vector",
+      "note": "向量检索（cosine≥0.45 召回线）：命中 3 张（高 0 / 中 1 / 低 2）；高≥0.75、中≥0.55，低相似卡只参考工序顺序、参数不继承",
+      "count": 3,
+      "cases": [
+        {
+          "cardNo": "FW-DWG002-GK-001",
+          "drawingNo": "DWG-002",
+          "partName": null,
+          "similarity": 0.555,
+          "quality": "medium"
+        },
+        {
+          "cardNo": "FW-DWG003-GK-001",
+          "drawingNo": "DWG-003",
+          "partName": null,
+          "similarity": 0.51,
+          "quality": "low"
+        },
+        {
+          "cardNo": "FW-DWG001-GK-001",
+          "drawingNo": "DWG-001",
+          "partName": null,
+          "similarity": 0.484,
+          "quality": "low"
+        }
+      ]
+    },
+    "issues": [],
+    "warnings": [],
+    "usage": {
+      "prompt_tokens": 2078,
+      "completion_tokens": 1393
+    },
+    "elapsedMs": 16002,
+    "traceId": "3c5c8f33-d55b-4ddc-8373-4efb8cf1ca0c",
+    "steps": [
+      {
+        "step_no": "05",
+        "step_name": "下料",
+        "equipment": "GB4028 带锯床",
+        "basis_type": "field",
+        "basis": "图纸给出零件总长 63.8±0.05mm，需先下料锯切",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "10",
+        "step_name": "粗车",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出 38±0.2、28.67±0.2、24.1±0.2 等外圆尺寸，需粗车去除余量",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "15",
+        "step_name": "精车",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出外圆尺寸公差 ±0.2mm 及表面粗糙度 Rz 10，需精车保证",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "20",
+        "step_name": "精车总长",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出总长 63.8±0.05mm，需车端面保证",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "25",
+        "step_name": "车螺纹",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸技术要求规定 M36x4 螺纹按 DIN 13-1/DIN 336，镀前 6G、镀后 6H",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "30",
+        "step_name": "去毛刺",
+        "equipment": "钳工台",
+        "basis_type": "none",
+        "basis": "待工艺员确认",
+        "needs_confirm": true
+      },
+      {
+        "step_no": "35",
+        "step_name": "终检",
+        "equipment": "Global S 7.10.7 三坐标",
+        "basis_type": "field",
+        "basis": "图纸给出多项公差尺寸、螺纹及粗糙度要求，需终检确认",
+        "needs_confirm": false
+      }
+    ]
+  },
+  {
+    "drawing": "RJ-M36 Insert",
+    "ok": true,
+    "cardId": "710c94b9-cf20-49b4-91a8-5521560b76c2",
+    "cardNo": "FW-RJM36INSERT-GK-002",
+    "cardVersion": 1,
+    "stepCount": 7,
+    "needsConfirm": 0,
+    "basis": {
+      "history": 4,
+      "field": 3,
+      "none": 0
+    },
+    "equipment": {
+      "total": 7,
+      "assigned": 7,
+      "available": 7
+    },
+    "rules": {
+      "blocked": 0,
+      "warned": 0,
+      "passed": 8,
+      "skipped": 10
+    },
+    "retrieval": {
+      "method": "vector",
+      "note": "向量检索（cosine≥0.45 召回线）：命中 2 张（高 0 / 中 0 / 低 2）；高≥0.75、中≥0.55，低相似卡只参考工序顺序、参数不继承",
+      "count": 2,
+      "cases": [
+        {
+          "cardNo": "FW-DWG002-GK-001",
+          "drawingNo": "DWG-002",
+          "partName": null,
+          "similarity": 0.487,
+          "quality": "low"
+        },
+        {
+          "cardNo": "FW-DWG003-GK-001",
+          "drawingNo": "DWG-003",
+          "partName": null,
+          "similarity": 0.478,
+          "quality": "low"
+        }
+      ]
+    },
+    "issues": [],
+    "warnings": [
+      "工序「下料」引用的历史卡 FW-DWG002-GK-001 相似度 0.49（低），参数未继承，需现场确认",
+      "工序「粗车」引用的历史卡 FW-DWG002-GK-001 相似度 0.49（低），参数未继承，需现场确认",
+      "工序「去毛刺」引用的历史卡 FW-DWG002-GK-001 相似度 0.49（低），参数未继承，需现场确认",
+      "工序「终检」引用的历史卡 FW-DWG002-GK-001 相似度 0.49（低），参数未继承，需现场确认"
+    ],
+    "usage": {
+      "prompt_tokens": 1701,
+      "completion_tokens": 1365
+    },
+    "elapsedMs": 18630,
+    "traceId": "6b9550fe-0dc1-4339-86e6-c8c665ee3d13",
+    "steps": [
+      {
+        "step_no": "05",
+        "step_name": "下料",
+        "equipment": "GB4028 带锯床",
+        "basis_type": "history",
+        "basis": "图纸未给坯料规格，参考历史卡下料工序顺序，先锯切下料（低相似参考，参数未继承）",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "10",
+        "step_name": "粗车",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "history",
+        "basis": "参考历史卡粗车工序顺序，去除余量并为精车做准备（低相似参考，参数未继承）",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "15",
+        "step_name": "精车外圆及端面",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸标注尺寸 38 mm（+0.2/-0.2）及表面粗糙度 Rz10，需精车保证",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "20",
+        "step_name": "精车台阶及长度",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸给出带公差尺寸 28.67、24.1、63.8 mm，需车削保证",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "25",
+        "step_name": "车螺纹",
+        "equipment": "CK6150 数控车床",
+        "basis_type": "field",
+        "basis": "图纸技术要求规定 M36x4 螺纹按 DIN 13-1/DIN 336，镀前 6G、镀后 6H",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "30",
+        "step_name": "去毛刺",
+        "equipment": "钳工台",
+        "basis_type": "history",
+        "basis": "参考历史卡去毛刺工序，清除螺纹与棱边毛刺（低相似参考，参数未继承）",
+        "needs_confirm": false
+      },
+      {
+        "step_no": "35",
+        "step_name": "终检",
+        "equipment": "Global S 7.10.7 三坐标",
+        "basis_type": "history",
+        "basis": "参考历史卡终检工序，对图纸公差、螺纹及粗糙度特征进行终检（低相似参考，参数未继承）",
+        "needs_confirm": false
+      }
+    ]
+  }
+]

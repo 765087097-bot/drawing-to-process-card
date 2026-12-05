@@ -1,0 +1,968 @@
+{
+ "来源": "feiwu",
+ "页": "DWG-0016_p1",
+ "许可": "内部授权脱敏数据（仅课题内使用，不得外传）",
+ "来源URL": "",
+ "识别方式": "ocr",
+ "尺寸": [
+  4967,
+  3509
+ ],
+ "字段候选": {
+  "材料": "调购HRC26-36，满EN10083，螺栓强度等级10级，符合GB/T3098",
+  "材料标准": "GB/T16938",
+  "表面处理": "喷砂",
+  "热处理": "HRC26"
+ },
+ "行数": 33,
+ "blocks": [
+  {
+   "text": "M",
+   "bbox": [
+    4626.5,
+    42.4,
+    4639.0,
+    54.8
+   ],
+   "conf": 0.6493,
+   "src": "ocr"
+  },
+  {
+   "text": "客银：普通商资☆公开前",
+   "bbox": [
+    195.3,
+    84.7,
+    410.6,
+    127.1
+   ],
+   "conf": 0.7203,
+   "src": "ocr"
+  },
+  {
+   "text": "其余",
+   "bbox": [
+    4401.2,
+    117.1,
+    4461.3,
+    172.0
+   ],
+   "conf": 0.9956,
+   "src": "ocr"
+  },
+  {
+   "text": "CKDNARY SEORFTEFOE PUEUC",
+   "bbox": [
+    175.2,
+    124.6,
+    435.6,
+    164.5
+   ],
+   "conf": 0.7869,
+   "src": "ocr"
+  },
+  {
+   "text": "Others",
+   "bbox": [
+    4383.7,
+    164.5,
+    4471.3,
+    219.3
+   ],
+   "conf": 0.8187,
+   "src": "ocr"
+  },
+  {
+   "text": "670±1",
+   "bbox": [
+    2413.4,
+    284.1,
+    2483.5,
+    321.5
+   ],
+   "conf": 0.9831,
+   "src": "ocr"
+  },
+  {
+   "text": "p67±0.2",
+   "bbox": [
+    2025.4,
+    976.9,
+    2062.9,
+    1066.7
+   ],
+   "conf": 0.9475,
+   "src": "ocr"
+  },
+  {
+   "text": "c000",
+   "bbox": [
+    1957.8,
+    1158.9,
+    2010.3,
+    1303.4
+   ],
+   "conf": 0.517,
+   "src": "ocr"
+  },
+  {
+   "text": "000",
+   "bbox": [
+    3635.1,
+    1223.7,
+    3680.2,
+    1363.2
+   ],
+   "conf": 0.5456,
+   "src": "ocr"
+  },
+  {
+   "text": "M42-6C(载编)",
+   "bbox": [
+    3610.1,
+    1500.3,
+    3652.6,
+    1654.8
+   ],
+   "conf": 0.7658,
+   "src": "ocr"
+  },
+  {
+   "text": "73±0.2",
+   "bbox": [
+    4606.5,
+    1512.8,
+    4649.1,
+    1627.4
+   ],
+   "conf": 0.9965,
+   "src": "ocr"
+  },
+  {
+   "text": "709",
+   "bbox": [
+    4463.8,
+    1520.2,
+    4491.3,
+    1619.9
+   ],
+   "conf": 0.6956,
+   "src": "ocr"
+  },
+  {
+   "text": "707",
+   "bbox": [
+    3126.9,
+    1532.7,
+    3156.9,
+    1580.0
+   ],
+   "conf": 0.5124,
+   "src": "ocr"
+  },
+  {
+   "text": "805",
+   "bbox": [
+    4120.8,
+    1836.7,
+    4215.9,
+    1904.0
+   ],
+   "conf": 0.8242,
+   "src": "ocr"
+  },
+  {
+   "text": "0.05",
+   "bbox": [
+    4548.9,
+    1839.2,
+    4604.0,
+    1869.1
+   ],
+   "conf": 0.9857,
+   "src": "ocr"
+  },
+  {
+   "text": "9±0.2",
+   "bbox": [
+    3762.8,
+    1856.7,
+    3840.4,
+    1901.5
+   ],
+   "conf": 0.9939,
+   "src": "ocr"
+  },
+  {
+   "text": "190",
+   "bbox": [
+    1008.9,
+    1879.1,
+    1084.0,
+    1929.0
+   ],
+   "conf": 0.9972,
+   "src": "ocr"
+  },
+  {
+   "text": "FINEWORK",
+   "bbox": [
+    3209.5,
+    1953.9,
+    3587.6,
+    2013.7
+   ],
+   "conf": 0.9967,
+   "src": "ocr"
+  },
+  {
+   "text": "2026.04.16",
+   "bbox": [
+    3167.0,
+    2105.9,
+    3635.1,
+    2170.7
+   ],
+   "conf": 0.9994,
+   "src": "ocr"
+  },
+  {
+   "text": "技术要求",
+   "bbox": [
+    706.0,
+    2125.8,
+    861.2,
+    2198.1
+   ],
+   "conf": 0.9974,
+   "src": "ocr"
+  },
+  {
+   "text": "echnical requirements",
+   "bbox": [
+    525.7,
+    2210.6,
+    1061.5,
+    2282.8
+   ],
+   "conf": 0.9823,
+   "src": "ocr"
+  },
+  {
+   "text": "外来文件",
+   "bbox": [
+    3244.6,
+    2250.4,
+    3562.5,
+    2327.7
+   ],
+   "conf": 0.9998,
+   "src": "ocr"
+  },
+  {
+   "text": "8没有毛刺及锐过，表面处望后易读标记，按GB/T90.1验收。",
+   "bbox": [
+    2318.3,
+    2360.1,
+    2979.2,
+    2409.9
+   ],
+   "conf": 0.9434,
+   "src": "ocr"
+  },
+  {
+   "text": "1通用技术要求符合GB/T16938，公差符合GB/T3103.1.",
+   "bbox": [
+    235.3,
+    2367.6,
+    941.3,
+    2417.4
+   ],
+   "conf": 0.966,
+   "src": "ocr"
+  },
+  {
+   "text": "Burr free,no sharp edces,nc cutting mork on both ends of article,heod mark is",
+   "bbox": [
+    2320.8,
+    2414.9,
+    3557.5,
+    2464.8
+   ],
+   "conf": 0.9398,
+   "src": "ocr"
+  },
+  {
+   "text": "Universal technicol requirments according to GB/T 16938,tolerance in occordance with IS0 4759-1.",
+   "bbox": [
+    237.8,
+    2424.9,
+    1770.0,
+    2474.7
+   ],
+   "conf": 0.9746,
+   "src": "ocr"
+  },
+  {
+   "text": "reodable after surfoce treatment,in occordance with IS0 3296.",
+   "bbox": [
+    2318.3,
+    2459.8,
+    3287.1,
+    2512.1
+   ],
+   "conf": 0.9344,
+   "src": "ocr"
+  },
+  {
+   "text": "2热处理后车削加工出螺纹，螺纹符合CB/T",
+   "bbox": [
+    235.3,
+    2474.7,
+    706.0,
+    2524.6
+   ],
+   "conf": 0.9079,
+   "src": "ocr"
+  },
+  {
+   "text": "197.",
+   "bbox": [
+    878.7,
+    2477.2,
+    951.3,
+    2524.6
+   ],
+   "conf": 0.992,
+   "src": "ocr"
+  },
+  {
+   "text": "9使用前外表面需喷砂，并在24小时内使用。",
+   "bbox": [
+    2318.3,
+    2512.1,
+    2778.9,
+    2562.0
+   ],
+   "conf": 0.9462,
+   "src": "ocr"
+  },
+  {
+   "text": "Turning threod affer hecting treatment,thread cccording to IS0 6157-2.",
+   "bbox": [
+    230.3,
+    2519.6,
+    1356.9,
+    2579.4
+   ],
+   "conf": 0.9517,
+   "src": "ocr"
+  },
+  {
+   "text": "Sandblasting surfoce before use, ond use in 24 hours.",
+   "bbox": [
+    2320.8,
+    2564.5,
+    3167.0,
+    2614.3
+   ],
+   "conf": 0.9795,
+   "src": "ocr"
+  },
+  {
+   "text": "3镀途层后与长螺栓互配验收。",
+   "bbox": [
+    235.3,
+    2576.9,
+    553.3,
+    2626.8
+   ],
+   "conf": 0.8904,
+   "src": "ocr"
+  },
+  {
+   "text": "10楼头（XB000-1400A136）",
+   "bbox": [
+    2318.3,
+    2616.8,
+    2728.8,
+    2666.6
+   ],
+   "conf": 0.9302,
+   "src": "ocr"
+  },
+  {
+   "text": "3452.142.5×2.65-G）由供应商装配在螺检套上再发货，",
+   "bbox": [
+    2916.6,
+    2616.8,
+    3575.0,
+    2666.6
+   ],
+   "conf": 0.9637,
+   "src": "ocr"
+  },
+  {
+   "text": "Acceptonce check ofer plating cocting along with long bolt.",
+   "bbox": [
+    237.8,
+    2629.3,
+    1159.1,
+    2679.1
+   ],
+   "conf": 0.9656,
+   "src": "ocr"
+  },
+  {
+   "text": "需保证螺栓套气密性。",
+   "bbox": [
+    2323.3,
+    2669.1,
+    2533.6,
+    2719.0
+   ],
+   "conf": 0.8451,
+   "src": "ocr"
+  },
+  {
+   "text": "4材料：",
+   "bbox": [
+    230.3,
+    2676.6,
+    348.0,
+    2731.4
+   ],
+   "conf": 0.8892,
+   "src": "ocr"
+  },
+  {
+   "text": "调购HRC26-36，满EN10083，螺栓强度等级10级，符合GB/T3098.2，",
+   "bbox": [
+    490.7,
+    2684.1,
+    1379.4,
+    2726.5
+   ],
+   "conf": 0.9119,
+   "src": "ocr"
+  },
+  {
+   "text": "ond sealed circle (CB/T 3452.1 42.5",
+   "bbox": [
+    2766.4,
+    2721.5,
+    3344.7,
+    2776.3
+   ],
+   "conf": 0.948,
+   "src": "ocr"
+  },
+  {
+   "text": "The p ug",
+   "bbox": [
+    2318.3,
+    2724.0,
+    2463.5,
+    2781.3
+   ],
+   "conf": 0.9413,
+   "src": "ocr"
+  },
+  {
+   "text": "strergth grade 10,in accordonce with C3/T 3098.2.",
+   "bbox": [
+    1291.8,
+    2731.4,
+    2090.4,
+    2791.2
+   ],
+   "conf": 0.959,
+   "src": "ocr"
+  },
+  {
+   "text": "Materil :",
+   "bbox": [
+    232.8,
+    2736.4,
+    378.0,
+    2788.8
+   ],
+   "conf": 0.9223,
+   "src": "ocr"
+  },
+  {
+   "text": "tempering HRC26-36,acccrding to EN",
+   "bbox": [
+    528.2,
+    2738.9,
+    1116.6,
+    2788.8
+   ],
+   "conf": 0.9568,
+   "src": "ocr"
+  },
+  {
+   "text": "shiall be ossembled by lre supplier on the Inlerncl thread sleeve belore shipmenl,",
+   "bbox": [
+    2315.8,
+    2773.8,
+    3592.6,
+    2828.6
+   ],
+   "conf": 0.9232,
+   "src": "ocr"
+  },
+  {
+   "text": "5酸离保护：达克罗，盐筹要求：，皱层厚度大>8.6xm，镜后除氢",
+   "bbox": [
+    235.3,
+    2788.8,
+    1034.0,
+    2838.6
+   ],
+   "conf": 0.8516,
+   "src": "ocr"
+  },
+  {
+   "text": "ensuring the cirtightness of the Internal thread sleeve.",
+   "bbox": [
+    2320.8,
+    2828.6,
+    3167.0,
+    2871.0
+   ],
+   "conf": 0.958,
+   "src": "ocr"
+  },
+  {
+   "text": "Corosion protection:Dacromct ond mect the 1000 hours salt sproy test,cooting thickness is >8.6um,climinate hycrogen after",
+   "bbox": [
+    230.3,
+    2836.1,
+    2185.6,
+    2895.9
+   ],
+   "conf": 0.9552,
+   "src": "ocr"
+  },
+  {
+   "text": "plating.",
+   "bbox": [
+    230.3,
+    2886.0,
+    353.0,
+    2945.8
+   ],
+   "conf": 0.9754,
+   "src": "ocr"
+  },
+  {
+   "text": "6必须按CB/229微一40°C低是冲击测试，三个样品的Akv平考值>27J.只允许-个样品的AKv值低于27J，且不小于19J。",
+   "bbox": [
+    235.3,
+    2943.3,
+    1569.7,
+    2990.6
+   ],
+   "conf": 0.8867,
+   "src": "ocr"
+  },
+  {
+   "text": "Do the impoct vaue test with chorpy-V at -40°C occording to DIN EN ISO 10045,averoge volue over 3",
+   "bbox": [
+    235.3,
+    2995.6,
+    1852.6,
+    3045.5
+   ],
+   "conf": 0.9404,
+   "src": "ocr"
+  },
+  {
+   "text": "con",
+   "bbox": [
+    2133.0,
+    3005.6,
+    2193.1,
+    3043.0
+   ],
+   "conf": 0.8512,
+   "src": "ocr"
+  },
+  {
+   "text": "be allowed less thon 27J ond morc thon 19J.",
+   "bbox": [
+    230.3,
+    3038.0,
+    948.8,
+    3097.8
+   ],
+   "conf": 0.9497,
+   "src": "ocr"
+  },
+  {
+   "text": "7运输和包装时防止表面碰伤，两边端面不允许有锯痕，表面缺陷符合GB/T5779.2",
+   "bbox": [
+    235.3,
+    3092.8,
+    1129.1,
+    3142.6
+   ],
+   "conf": 0.8914,
+   "src": "ocr"
+  },
+  {
+   "text": "未定义形工作达染",
+   "bbox": [
+    3933.0,
+    3105.3,
+    4100.8,
+    3147.6
+   ],
+   "conf": 0.7496,
+   "src": "ocr"
+  },
+  {
+   "text": "XB000-1400A231",
+   "bbox": [
+    4573.9,
+    3122.7,
+    4839.3,
+    3172.6
+   ],
+   "conf": 0.9897,
+   "src": "ocr"
+  },
+  {
+   "text": "螺栓套",
+   "bbox": [
+    4321.1,
+    3135.2,
+    4423.7,
+    3192.5
+   ],
+   "conf": 0.9946,
+   "src": "ocr"
+  },
+  {
+   "text": "Surface impoct damcge not permissible during trcnsporation and pockoging,no saw trace on both end foce ,surface",
+   "bbox": [
+    235.3,
+    3147.6,
+    2050.4,
+    3197.5
+   ],
+   "conf": 0.9608,
+   "src": "ocr"
+  },
+  {
+   "text": "NZ CS s0sG 9 N0",
+   "bbox": [
+    3923.0,
+    3147.6,
+    4208.4,
+    3187.5
+   ],
+   "conf": 0.6164,
+   "src": "ocr"
+  },
+  {
+   "text": "原本型V",
+   "bbox": [
+    4533.9,
+    3187.5,
+    4631.5,
+    3229.9
+   ],
+   "conf": 0.7463,
+   "src": "ocr"
+  },
+  {
+   "text": "重量 NT ",
+   "bbox": [
+    4671.6,
+    3190.0,
+    4756.7,
+    3227.4
+   ],
+   "conf": 0.8742,
+   "src": "ocr"
+  },
+  {
+   "text": "比WSOALE",
+   "bbox": [
+    4756.7,
+    3190.0,
+    4866.9,
+    3224.9
+   ],
+   "conf": 0.7322,
+   "src": "ocr"
+  },
+  {
+   "text": "imperfections accorcing to ISO 6157-2.",
+   "bbox": [
+    232.8,
+    3192.5,
+    848.7,
+    3249.8
+   ],
+   "conf": 0.9541,
+   "src": "ocr"
+  },
+  {
+   "text": "Internol threod sleeve",
+   "bbox": [
+    4220.9,
+    3192.5,
+    4533.9,
+    3234.9
+   ],
+   "conf": 0.9352,
+   "src": "ocr"
+  },
+  {
+   "text": "设计ES93",
+   "bbox": [
+    3827.9,
+    3214.9,
+    3968.1,
+    3262.3
+   ],
+   "conf": 0.6196,
+   "src": "ocr"
+  },
+  {
+   "text": "20260210",
+   "bbox": [
+    4098.3,
+    3222.4,
+    4203.4,
+    3257.3
+   ],
+   "conf": 0.9983,
+   "src": "ocr"
+  },
+  {
+   "text": "R",
+   "bbox": [
+    4548.9,
+    3242.3,
+    4581.5,
+    3277.2
+   ],
+   "conf": 0.9681,
+   "src": "ocr"
+  },
+  {
+   "text": "18",
+   "bbox": [
+    4689.1,
+    3242.3,
+    4734.2,
+    3272.2
+   ],
+   "conf": 0.8838,
+   "src": "ocr"
+  },
+  {
+   "text": "核对CEKER",
+   "bbox": [
+    3830.4,
+    3254.8,
+    3963.1,
+    3297.2
+   ],
+   "conf": 0.7636,
+   "src": "ocr"
+  },
+  {
+   "text": "20260210",
+   "bbox": [
+    4098.3,
+    3254.8,
+    4205.9,
+    3297.2
+   ],
+   "conf": 0.9886,
+   "src": "ocr"
+  },
+  {
+   "text": "42CMoA，10级",
+   "bbox": [
+    4288.5,
+    3257.3,
+    4458.8,
+    3307.1
+   ],
+   "conf": 0.8945,
+   "src": "ocr"
+  },
+  {
+   "text": "更哥 FES",
+   "bbox": [
+    4553.9,
+    3277.2,
+    4681.6,
+    3327.1
+   ],
+   "conf": 0.5573,
+   "src": "ocr"
+  },
+  {
+   "text": "曾明位",
+   "bbox": [
+    3985.6,
+    3294.7,
+    4085.8,
+    3329.6
+   ],
+   "conf": 0.8573,
+   "src": "ocr"
+  },
+  {
+   "text": "20260210",
+   "bbox": [
+    4098.3,
+    3294.7,
+    4203.4,
+    3329.6
+   ],
+   "conf": 0.999,
+   "src": "ocr"
+  },
+  {
+   "text": "东方电气风电股份有限公司",
+   "bbox": [
+    4341.1,
+    3334.5,
+    4874.4,
+    3391.9
+   ],
+   "conf": 0.9992,
+   "src": "ocr"
+  },
+  {
+   "text": "DEO",
+   "bbox": [
+    4226.0,
+    3339.5,
+    4316.1,
+    3376.9
+   ],
+   "conf": 0.8477,
+   "src": "ocr"
+  },
+  {
+   "text": "将事S EW8",
+   "bbox": [
+    3825.4,
+    3354.5,
+    3973.1,
+    3401.8
+   ],
+   "conf": 0.5918,
+   "src": "ocr"
+  },
+  {
+   "text": "东方电气",
+   "bbox": [
+    4213.4,
+    3384.4,
+    4328.6,
+    3429.2
+   ],
+   "conf": 0.972,
+   "src": "ocr"
+  },
+  {
+   "text": "DONGFANG ELECTRIC WIND POWER CO., LTD.",
+   "bbox": [
+    4343.6,
+    3386.9,
+    4786.7,
+    3419.3
+   ],
+   "conf": 0.9891,
+   "src": "ocr"
+  },
+  {
+   "text": "影准APFRVTR",
+   "bbox": [
+    3822.9,
+    3389.4,
+    3975.6,
+    3436.7
+   ],
+   "conf": 0.6103,
+   "src": "ocr"
+  },
+  {
+   "text": "鉴和",
+   "bbox": [
+    3985.6,
+    3394.4,
+    4093.3,
+    3436.7
+   ],
+   "conf": 0.6279,
+   "src": "ocr"
+  },
+  {
+   "text": "20260210",
+   "bbox": [
+    4108.3,
+    3401.8,
+    4198.4,
+    3429.2
+   ],
+   "conf": 0.916,
+   "src": "ocr"
+  },
+  {
+   "text": "8",
+   "bbox": [
+    4624.0,
+    3449.2,
+    4644.0,
+    3474.1
+   ],
+   "conf": 0.9748,
+   "src": "ocr"
+  }
+ ],
+ "lines": [
+  "M",
+  "客银：普通商资☆公开前",
+  "CKDNARY SEORFTEFOE PUEUC 其余",
+  "Others",
+  "670±1",
+  "p67±0.2",
+  "c000",
+  "000",
+  "707 M42-6C(载编) 709 73±0.2",
+  "190 9±0.2 805 0.05",
+  "FINEWORK",
+  "技术要求 2026.04.16",
+  "echnical requirements",
+  "外来文件",
+  "1通用技术要求符合GB/T16938，公差符合GB/T3103.1. 8没有毛刺及锐过，表面处望后易读标记，按GB/T90.1验收。",
+  "Universal technicol requirments according to GB/T 16938,tolerance in occordance with IS0 4759-1. Burr free,no sharp edces,nc cutting mork on both ends of article,heod mark is",
+  "2热处理后车削加工出螺纹，螺纹符合CB/T 197. reodable after surfoce treatment,in occordance with IS0 3296.",
+  "Turning threod affer hecting treatment,thread cccording to IS0 6157-2. 9使用前外表面需喷砂，并在24小时内使用。",
+  "3镀途层后与长螺栓互配验收。 Sandblasting surfoce before use, ond use in 24 hours.",
+  "Acceptonce check ofer plating cocting along with long bolt. 10楼头（XB000-1400A136） 3452.142.5×2.65-G）由供应商装配在螺检套上再发货，",
+  "4材料： 调购HRC26-36，满EN10083，螺栓强度等级10级，符合GB/T3098.2， 需保证螺栓套气密性。",
+  "Materil : tempering HRC26-36,acccrding to EN strergth grade 10,in accordonce with C3/T 3098.2. The p ug ond sealed circle (CB/T 3452.1 42.5",
+  "5酸离保护：达克罗，盐筹要求：，皱层厚度大>8.6xm，镜后除氢 shiall be ossembled by lre supplier on the Inlerncl thread sleeve belore shipmenl,",
+  "Corosion protection:Dacromct ond mect the 1000 hours salt sproy test,cooting thickness is >8.6um,climinate hycrogen after ensuring the cirtightness of the Internal thread sleeve.",
+  "plating.",
+  "6必须按CB/229微一40°C低是冲击测试，三个样品的Akv平考值>27J.只允许-个样品的AKv值低于27J，且不小于19J。",
+  "Do the impoct vaue test with chorpy-V at -40°C occording to DIN EN ISO 10045,averoge volue over 3 con",
+  "be allowed less thon 27J ond morc thon 19J.",
+  "7运输和包装时防止表面碰伤，两边端面不允许有锯痕，表面缺陷符合GB/T5779.2 Surface impoct damcge not permissible during trcnsporation and pockoging,no saw trace on both end foce ,surface NZ CS s0sG 9 N0 未定义形工作达染 螺栓套 XB000-1400A231",
+  "imperfections accorcing to ISO 6157-2. 设计ES93 核对CEKER 曾明位 20260210 20260210 20260210 Internol threod sleeve 42CMoA，10级 原本型V R 更哥 FES 重量 NT  18 比WSOALE",
+  "将事S EW8 DEO 东方电气风电股份有限公司",
+  "影准APFRVTR 鉴和 20260210 东方电气 DONGFANG ELECTRIC WIND POWER CO., LTD.",
+  "8"
+ ]
+}

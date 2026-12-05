@@ -1,0 +1,25 @@
+【nist / machined-part-drawing-nist-ftc-07-gd-t-6424b1ee_p3】US government work (public domain)
+----------------------------------------
+Y
+Z
+X
+4 COPLANAR SURFACES
+SIM REQT
+E
+B
+Ø.040
+C
+A
+M Ø.045 MAX
+.070 A B C
+.015 A
+SIM REQT
+.070 A B C
+.015 A
+2X Ø.594 +.012
+-.002
+PMI Fully-Toleranced Test Case 7 - View C
+Includes Atomic Test Cases - 62, 67
+NIST PMI Test Models - 2014
+Rev D
+nist_ftc_07_asme1_rd

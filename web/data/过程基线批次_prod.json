@@ -1,0 +1,194 @@
+{
+  "generatedAt": "2026-12-04T03:38:35.670Z",
+  "base": "http://127.0.0.1:3313",
+  "summary": {
+    "seeded": 28,
+    "skipped": 2,
+    "generated": 28,
+    "genFail": 0,
+    "signed": 28,
+    "signFail": 0,
+    "cards": [
+      {
+        "no": "FLG-101",
+        "cardId": "19a7ee4d-4e9b-41ce-a2b2-d240372619f8",
+        "cardNo": "2340-0009",
+        "status": "locked"
+      },
+      {
+        "no": "FLG-102",
+        "cardId": "f2ac79e3-66f2-42eb-bf32-58541801ac4e",
+        "cardNo": "2340-0010",
+        "status": "locked"
+      },
+      {
+        "no": "FLG-103",
+        "cardId": "9160b359-f561-4ee1-8ef7-7c0c2615754b",
+        "cardNo": "2340-0011",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-104",
+        "cardId": "a26aaf81-6316-4f6e-8ca0-c005e52918e8",
+        "cardNo": "2340-0012",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-105",
+        "cardId": "248e141d-412f-4e33-807d-5ce0a36dc2ea",
+        "cardNo": "2340-0013",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-106",
+        "cardId": "dffd7897-30c4-4516-95cd-5fed3d1a7fe3",
+        "cardNo": "2340-0014",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-107",
+        "cardId": "2ff84573-27a1-47fd-a564-94fe4f021c45",
+        "cardNo": "2340-0015",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-108",
+        "cardId": "59ee4114-b937-454c-9b90-61564c417b2d",
+        "cardNo": "2340-0016",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-109",
+        "cardId": "2137014c-e1b1-4c32-bd0c-6f0066017253",
+        "cardNo": "2340-0017",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-110",
+        "cardId": "dc03d263-0cc4-4bdc-844b-54955a3c95b2",
+        "cardNo": "2340-0018",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-111",
+        "cardId": "aae34bc6-a916-45e6-be1b-8f41152ffd21",
+        "cardNo": "2340-0019",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-112",
+        "cardId": "20b95bd2-5b3f-4ecb-8a9f-be2c50843530",
+        "cardNo": "2340-0020",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-113",
+        "cardId": "a40bfac9-395d-408d-b4cc-9d08b00fa6da",
+        "cardNo": "2340-0021",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-114",
+        "cardId": "4cf0b4a3-d8ec-4342-ae56-90186dc022a9",
+        "cardNo": "2340-0022",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-115",
+        "cardId": "a0685d9e-6e20-4793-a690-364adfc78cad",
+        "cardNo": "2340-0023",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-116",
+        "cardId": "3f236388-0529-4b9f-ad60-3d3b327d4db6",
+        "cardNo": "2340-0024",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-117",
+        "cardId": "985fefe1-2da7-4f90-869b-320b9d6483f2",
+        "cardNo": "2340-0025",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-118",
+        "cardId": "5ef6720a-4784-4210-a1b6-fbc95d97c9e6",
+        "cardNo": "2340-0026",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-119",
+        "cardId": "03a5dd39-2f52-4721-ab79-44d4c20ed225",
+        "cardNo": "2340-0027",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-120",
+        "cardId": "77caaf14-8116-4d57-bb63-bed8d33f9381",
+        "cardNo": "2340-0028",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-121",
+        "cardId": "d991ae08-4f02-4a18-8ae8-0c67f937786a",
+        "cardNo": "2340-0029",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-122",
+        "cardId": "6ba36697-17f1-490e-8535-e83d7f32c1e5",
+        "cardNo": "2340-0030",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-123",
+        "cardId": "2822788b-8e76-4115-a553-ca87bbd5eb13",
+        "cardNo": "2340-0031",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-124",
+        "cardId": "9a8d9e62-3495-42a3-b796-fb491e2859af",
+        "cardNo": "2340-0032",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-125",
+        "cardId": "9e5067f4-e9a7-487c-b0d9-5b081d325fd5",
+        "cardNo": "2340-0033",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-126",
+        "cardId": "53fe2f70-ca83-44ed-85f7-556c197fcfd9",
+        "cardNo": "2340-0034",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-127",
+        "cardId": "7b2bd592-7450-4f40-8d29-6c370e509194",
+        "cardNo": "2340-0035",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-128",
+        "cardId": "985764f6-f341-4cd3-a5fa-6e8d5a1a30db",
+        "cardNo": "2340-0036",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-129",
+        "cardId": "307cf5f5-76e0-4ab0-b7d7-b3b5ea411de3",
+        "cardNo": "2340-0037",
+        "status": "generated"
+      },
+      {
+        "no": "FLG-130",
+        "cardId": "092649f4-a92a-4acf-ab49-c044db1456a9",
+        "cardNo": "2340-0038",
+        "status": "generated"
+      }
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "version": "v1",
+  "createdAt": "2026-12-05",
+  "note": "304 奥氏体不锈钢切削参数（页面灰字参考值用，不写入 unit_time_min）。公式复用工时参数_45钢_v1.json 的 formulas 段。",
+  "material": {
+    "key": "304",
+    "match": "304|0Cr18Ni9|SUS304|06Cr19Ni10",
+    "hardness": "固溶态约 170HB",
+    "tool": "涂层硬质合金（PVD 锋利刃）／高速钢",
+    "note": "奥氏体不锈钢加工硬化快、导热差，进给不能太小（小于 0.1 mm/r 会在硬化层里摩擦），vc 必须避开 30–80 m/min 的积屑瘤区"
+  },
+  "operations": {
+    "粗车外圆": { "ap": 1.5, "f": 0.15, "vc": 50, "formula": "turningOdId" },
+    "精车外圆": { "ap": 0.2, "f": 0.1, "vc": 80, "formula": "turningOdId", "note": "取 80 是刻意跳到积屑瘤区上沿，低于 50 反而更差" },
+    "车内孔": { "ap": 1, "f": 0.1, "vc": 40, "formula": "turningOdId" },
+    "车端面": { "ap": 1, "f": 0.12, "vc": 50, "formula": "facing" },
+    "钻孔": { "f": 0.08, "vc": 12, "formula": "drilling", "tool": "高速钢麻花钻（含钴更佳）" },
+    "下料": { "formula": "sawing", "bladeSpeed": [30, 45], "Q": [20, 28], "note": "不锈钢切削率约为碳钢的 45–50%" },
+    "去毛刺": { "formula": "deburring", "coef": 2.0, "note": "DZ 57.5 表 8 不锈钢系数 2.0" },
+    "热处理": { "formula": "heatTreatment", "process": "固溶 1010–1120℃ 水冷（客户要求时）", "setupPerBatchMin": 60, "note": "真空炉或井式炉，准结按真空炉 60 min/批" },
+    "表面处理": { "formula": "surfaceTreatment", "process": "钝化（硝酸/柠檬酸）", "bathMin": [20, 30], "bathTempC": [20, 50] }
+  },
+  "sources": [
+    {
+      "claim": "车削 AISI 304 的切削速度按普通碳素钢的 40%–60% 选用，一般取 vc = 50–80 m/min；小直径段转速 1200–675 r/min、进给 0.19–0.60 mm/r",
+      "doc": "AISI 304 不锈钢的车削加工（成都工具研究所有限公司）",
+      "url": "http://www.chinatool.net/hyzz/pdf/1703160730.pdf",
+      "how": "粗车取区间下限 vc 50；端面同档 50；内孔再降 20% 取 40"
+    },
+    {
+      "claim": "304 退火态（约 170HB）粗车 Vc 90–150、f 0.15–0.35、ap 1.5–4.0；精车 Vc 110–180、f 0.05–0.15、ap 0.3–1.0；积屑瘤区约 30–80 m/min，精车不得低于 90",
+      "doc": "Turning 304 and 316 Stainless Steel: Cutting Parameters（刀具商工艺资料）",
+      "url": "https://hooguu.com/turning-304-and-316-stainless-steel-cutting-parameters-chip-control-and-grade-selection-best-practices/",
+      "how": "用于校核与设定精车 80（取该资料下限 90 的保守侧，仍高于积屑瘤区上沿）；粗车仍采信国内手册 50"
+    },
+    {
+      "claim": "304 钻孔 Vc 60–90（硬质合金内冷钻）；高速钢钻头按 1/4–1/5 折算",
+      "doc": "Stainless Steel 304 CNC Machining 参数表",
+      "url": "https://botrusttech.com/materials/ss304/",
+      "how": "本厂用高速钢麻花钻，按 60×0.2≈12 m/min 取"
+    },
+    {
+      "claim": "不锈钢去毛刺系数 2.0（相对碳素钢）",
+      "doc": "DZ 57.5—87 表 8",
+      "url": "https://img.antpedia.com/standard/files/pdfs_ora/CN-DZ/309/DZ%2057.5-1987.pdf",
+      "how": "表内 coef.stainless = 2.0，直接乘砂布轮面积法结果"
+    }
+  ],
+  "confidence": {
+    "粗车外圆": "高（国内手册 + 刀具商资料双证，取下限）",
+    "精车外圆": "中（两份资料区间不同，取保守侧并避开积屑瘤区）",
+    "车内孔": "中（按粗车再降 20%）",
+    "车端面": "中（同粗车档）",
+    "钻孔": "中（硬质合金值折算到高速钢）",
+    "下料": "中（按不锈钢对碳钢 45–50% 折算）",
+    "去毛刺": "高（表值直接取）"
+  }
+}
