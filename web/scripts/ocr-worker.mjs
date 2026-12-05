@@ -24,6 +24,7 @@
  *   LOCAL_APP_URL       默认 http://127.0.0.1:3000
  *   WORKER_INTERVAL_MS  轮询间隔，默认 8000
  */
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -52,8 +53,12 @@ function loadEnv(file, override = false) {
 // 与 Next 的加载顺序保持一致：.env.local 先兜底，.env.development.local 覆盖它。
 // 顺序弄反的后果很严重——worker 会去查另一个库（本地 .env.local 指向生产库，
 // dev 实际跑的是测试库），结果永远取不到任务。
+//
+// --prod：只读 .env.local（生产库），配合本机 `npm start`（生产构建）使用，
+// 用来给线上 pages.dev 上传的图纸做识别。--dev（默认）保留原来的开发库行为。
+const PROD = process.argv.includes('--prod');
 loadEnv(path.join(WEB, '.env.local'));
-loadEnv(path.join(WEB, '.env.development.local'), true);
+if (!PROD) loadEnv(path.join(WEB, '.env.development.local'), true);
 
 const APP = (process.env.LOCAL_APP_URL || 'http://127.0.0.1:3000').replace(/\/+$/, '');
 const KEY = (process.env.WORKER_KEY || '').trim();
@@ -184,7 +189,10 @@ async function tick() {
   return data.length;
 }
 
-console.log(`[${ts()}] worker 启动：${APP}，间隔 ${INTERVAL / 1000}s，${ONCE ? '单轮' : '常驻'}`);
+console.log(
+  `[${ts()}] worker 启动：${APP}，间隔 ${INTERVAL / 1000}s，${ONCE ? '单轮' : '常驻'}，` +
+    `目标库 ${PROD ? '生产库' : '开发库'}(${crypto.createHash('sha1').update(String(process.env.NEXT_PUBLIC_SUPABASE_URL)).digest('hex').slice(0, 8)})`
+);
 
 if (ONCE) {
   const n = await tick();

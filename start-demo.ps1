@@ -65,6 +65,7 @@ if (-not (Test-Path (Join-Path $web 'node_modules'))) {
 
 # ---------- 2. OCR 服务 ----------
 $ocrProc = $null
+$workerProc = $null
 $ocrUp = $false
 try {
   $r = Invoke-WebRequest -Uri 'http://127.0.0.1:8001/health' -UseBasicParsing -TimeoutSec 3
@@ -120,9 +121,19 @@ try {
   Write-Host ''
 
   Push-Location $web
+  # 本机识别工人：跟这个实例用同一个库（npm start 读 .env.local = 生产库，--prod 才取得到任务）
+  $workerLog = Join-Path $logDir "worker-$((Get-Date).ToString('yyyyMMdd-HHmmss')).out.log"
+  Write-Step "启动识别工人（生产库），日志 $workerLog"
+  $workerProc = Start-Process -FilePath 'node.exe' -ArgumentList 'scripts\ocr-worker.mjs', '--prod' `
+    -WorkingDirectory $web -RedirectStandardOutput $workerLog `
+    -RedirectStandardError ($workerLog -replace '\.out\.log$', '.err.log') -PassThru -WindowStyle Hidden
   try { & npm start -- -H 0.0.0.0 -p $Port } finally { Pop-Location }
 }
 finally {
+  if ($workerProc -and -not $workerProc.HasExited) {
+    Write-Step '停止识别工人'
+    Stop-Process -Id $workerProc.Id -Force -ErrorAction SilentlyContinue
+  }
   if ($ocrProc -and -not $ocrProc.HasExited) {
     Write-Step '停止 OCR 服务'
     Stop-Process -Id $ocrProc.Id -Force -ErrorAction SilentlyContinue
