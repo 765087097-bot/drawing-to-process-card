@@ -37,6 +37,13 @@ interface StepRow {
   needs_confirm: boolean;
   equipment: string | null;
   step_status: string;
+  modified_by: string | null;
+}
+interface FieldRow {
+  field_key: string;
+  review_status: string;
+  reviewed_by: string | null;
+  confidence: number | null;
 }
 interface SignoffRow {
   card_id: string;
@@ -97,6 +104,19 @@ function pct(n: number, d: number): string {
   return `${((n / d) * 100).toFixed(1)}%（${n}/${d}）`;
 }
 function num(v: number, digits = 0): string {  return v.toLocaleString('zh-CN', { maximumFractionDigits: digits, minimumFractionDigits: 0 });
+}
+/** 标准中位：偶数样本取两数均值，不用 floor(n/2) 取上中位 */
+function medianOf(values: number[]): number | null {
+  if (values.length === 0) return null;
+  const v = [...values].sort((a, b) => a - b);
+  const mid = Math.floor(v.length / 2);
+  return v.length % 2 ? v[mid] : (v[mid - 1] + v[mid]) / 2;
+}
+function secText(sec: number | null): string {
+  if (sec === null || !Number.isFinite(sec)) return '—';
+  if (sec < 60) return `${sec.toFixed(0)} 秒`;
+  if (sec < 3600) return `${Math.floor(sec / 60)} 分 ${Math.round(sec % 60)} 秒`;
+  return `${(sec / 3600).toFixed(1)} 小时`;
 }
 function countBy<T>(rows: T[], key: (r: T) => string): Map<string, number> {
   const m = new Map<string, number>();
@@ -180,7 +200,7 @@ function StatusTable({
 
 export default async function MetricsPage() {
   const db = supabaseAdmin();
-  const [drawingsRes, cardsRes, stepsRes, signoffsRes, logsRes, accuracyRes, timingRes] = await Promise.all([
+  const [drawingsRes, cardsRes, stepsRes, signoffsRes, logsRes, accuracyRes, timingRes, fieldsRes] = await Promise.all([
     db.from('drawings').select('id, status, uploaded_at, avg_confidence').limit(2000),
     db
       .from('process_cards')
@@ -188,7 +208,7 @@ export default async function MetricsPage() {
         'id, drawing_id, card_no, card_version, status, blocked_count, warn_count, supersedes_card_id, locked_at, created_at, rule_check'
       )
       .limit(2000),
-    db.from('process_steps').select('card_id, basis_type, needs_confirm, equipment, step_status').limit(5000),
+    db.from('process_steps').select('card_id, basis_type, needs_confirm, equipment, step_status, modified_by').limit(5000),
     db.from('card_signoffs').select('card_id, role, actor, action, created_at').limit(5000),
     db
       .from('ai_logs')
@@ -197,6 +217,8 @@ export default async function MetricsPage() {
     db.from('v_field_accuracy').select('*').limit(200),
     // 核对耗时（008 迁移后才有该列）：用单独查询，列不存在时本项报错但页面其余部分照常渲染
     db.from('drawings').select('review_duration_sec').not('review_duration_sec', 'is', null).limit(2000),
+    // 字段复核来源：用来判断“确认/改值”到底是人做的还是种子灌的
+    db.from('drawing_fields').select('field_key, review_status, reviewed_by, confidence').limit(20000),
   ]);
 
   const drawings = (drawingsRes.data ?? []) as DrawingRow[];
@@ -205,12 +227,14 @@ export default async function MetricsPage() {
   const signoffs = (signoffsRes.data ?? []) as SignoffRow[];
   const logs = (logsRes.data ?? []) as LogRow[];
   const accuracy = (accuracyRes.data ?? []) as AccuracyRow[];
+  const fieldRows = (fieldsRes.data ?? []) as FieldRow[];
   // 列不存在（未跑 008）时 data 为 null，这里统一降级成空数组
+  const timingColMissing = Boolean(timingRes.error);
   const timingSecs = ((timingRes.data ?? []) as { review_duration_sec: number }[])
     .map((r) => Number(r.review_duration_sec))
     .filter((n) => Number.isFinite(n) && n > 0)
     .sort((a, b) => a - b);
-  const timingMedian = timingSecs.length ? timingSecs[Math.floor(timingSecs.length / 2)] : null;
+  const timingMedian = medianOf(timingSecs);
   const timingAvg = timingSecs.length
     ? Math.round(timingSecs.reduce((s, n) => s + n, 0) / timingSecs.length)
     : null;
@@ -221,8 +245,15 @@ export default async function MetricsPage() {
     (drawingByStatus.get('reviewed') ?? 0) +
     (drawingByStatus.get('card_generated') ?? 0) +
     (drawingByStatus.get('confirmed') ?? 0);
-  const lowConfidence = drawings.filter(
-    (d) => d.avg_confidence !== null && Number(d.avg_confidence) < 0.7
+  // 置信度：只有真的跑过 OCR 的图纸才有值；truth-import 进来的图纸 avg_confidence 全是 null
+  const confRows = drawings.filter((d) => d.avg_confidence !== null);
+  const lowConfidence = confRows.filter((d) => Number(d.avg_confidence) < 0.7).length;
+
+  // ---------- 字段复核来源：谁把字段改成 confirmed 的 ----------
+  const fieldByReviewer = countBy(fieldRows, (f) => f.reviewed_by ?? '未记录');
+  const fieldWithConfidence = fieldRows.filter((f) => f.confidence !== null).length;
+  const humanReviewedFields = fieldRows.filter(
+    (f) => f.reviewed_by !== null && !/seed|demo|truth|baseline/i.test(f.reviewed_by)
   ).length;
 
   // ---------- 工序卡 ----------
@@ -259,7 +290,20 @@ export default async function MetricsPage() {
   );
   const ackedSkips = skipItems.filter((s) =>
     (s.card.rule_check?.acks ?? []).some((a) => a.code === s.code && a.detail === s.detail)
-  ).length;
+  );
+  // ack 的“有效性”只说明有人填过理由，不代表理由经过人工核对图面。
+  // 指令助手批量写入的理由是统一句式，单独计数，避免把“填了”当成“核过”。
+  const ackReasons = withRule.flatMap((c) =>
+    (c.rule_check?.items ?? [])
+      .filter((i) => i.status === 'SKIP')
+      .flatMap((i) =>
+        (c.rule_check?.acks ?? [])
+          .filter((a) => a.code === i.ruleCode && a.detail === i.detail)
+          .map((a) => ({ code: a.code, actor: a.actor, reason: a.reason ?? '' }))
+      )
+  );
+  const templateAcks = ackReasons.filter((a) => a.reason.includes('本图可见范围内无冲突')).length;
+  const ackActors = countBy(ackReasons, (a) => a.actor ?? '未记录');
 
   // ---------- 草稿质量 ----------
   const stepTotal = steps.length;
@@ -268,6 +312,23 @@ export default async function MetricsPage() {
   const basisCount = countBy(steps, (s) => s.basis_type);
   const stepConfirmed = steps.filter((s) => s.step_status !== 'draft').length;
 
+  // 确认来源拆开：自动流水线 / 指令助手 / 登录账号 / 种子导入 / 无记录。
+  // 不拆的话，“人工确认 100%”会把脚本写的确认也算成人工。
+  const stepSource = (m: string | null): 'auto' | 'human' | 'seed' | 'none' => {
+    if (!m) return 'none';
+    if (m.startsWith('指令助手') || m === 'autopilot') return 'auto';
+    if (/seed|demo|truth|baseline/i.test(m)) return 'seed';
+    return 'human';
+  };
+  const stepSourceCount = countBy(
+    steps.filter((s) => s.step_status !== 'draft'),
+    (s) => stepSource(s.modified_by)
+  );
+  const stepHuman = stepSourceCount.get('human') ?? 0;
+  const stepAuto = stepSourceCount.get('auto') ?? 0;
+  const stepSeed = stepSourceCount.get('seed') ?? 0;
+  const stepNoSource = stepSourceCount.get('none') ?? 0;
+
   // ---------- 签审 ----------
   const submits = signoffs.filter((s) => s.action === 'submit').length;
   const rejects = signoffs.filter((s) => s.action === 'reject').length;
@@ -275,7 +336,7 @@ export default async function MetricsPage() {
   const approverApproves = signoffs.filter((s) => s.role === 'approver' && s.action === 'approve').length;
   const authorSubmits = signoffs.filter((s) => s.role === 'author' && s.action === 'submit').length;
 
-  const durations: number[] = [];
+  const durationsSec: number[] = [];
   for (const c of cards) {
     if (!['locked', 'exported'].includes(c.status) || !c.locked_at) continue;
     const cardSubmits = signoffs
@@ -285,16 +346,17 @@ export default async function MetricsPage() {
     const start = new Date(cardSubmits[0].created_at).getTime();
     const end = new Date(c.locked_at).getTime();
     if (Number.isFinite(start) && Number.isFinite(end) && end >= start) {
-      durations.push((end - start) / 3_600_000);
+      durationsSec.push((end - start) / 1000);
     }
   }
-  const avgDuration = durations.length
-    ? durations.reduce((a, b) => a + b, 0) / durations.length
+  const avgDurationSec = durationsSec.length
+    ? durationsSec.reduce((a, b) => a + b, 0) / durationsSec.length
     : null;
-  const sortedDurations = [...durations].sort((a, b) => a - b);
-  const medianDuration = sortedDurations.length
-    ? sortedDurations[Math.floor(sortedDurations.length / 2)]
-    : null;
+  const medianDurationSec = medianOf(durationsSec);
+  const minDurationSec = durationsSec.length ? Math.min(...durationsSec) : null;
+  const maxDurationSec = durationsSec.length ? Math.max(...durationsSec) : null;
+  // 全部样本都在 1 分钟内 = 连续点操作的节拍，不是人工审阅工时
+  const durationIsClicks = durationsSec.length > 0 && (maxDurationSec ?? 0) < 120;
 
   // 首轮通过：一次提交、零驳回就锁定。分母只算真正走过签审并锁定的卡，
   // 历史导入卡没有签审流水，不能拉进来充数。
@@ -316,8 +378,10 @@ export default async function MetricsPage() {
   const totalCost = costed.reduce((n, l) => n + Number(l.cost_usd ?? 0), 0);
   const errorCalls = logs.filter((l) => l.status !== 'success').length;
   const genLogs = logs.filter((l) => l.task === 'generate' && l.latency_ms !== null);
-  const avgGenLatency = genLogs.length
-    ? genLogs.reduce((n, l) => n + Number(l.latency_ms), 0) / genLogs.length / 1000
+  // 失败调用的耗时不代表生成能力，只用成功样本算平均
+  const genLogsOk = genLogs.filter((l) => l.status === 'success');
+  const avgGenLatency = genLogsOk.length
+    ? genLogsOk.reduce((n, l) => n + Number(l.latency_ms), 0) / genLogsOk.length / 1000
     : null;
   const byTask = new Map<string, { count: number; tokens: number; cost: number }>();
   for (const l of logs) {
@@ -342,13 +406,31 @@ export default async function MetricsPage() {
 
       {/* 口径声明必须贴在数字上：同一个 90% 可以是"严格召回"也可以是"精确率"，不写清就是误导 */}
       <div className="rounded-lg border border-amber-300 bg-amber-50 px-4 py-3 text-xs leading-relaxed text-amber-900">
-        <p className="font-semibold">本页所有“准确率”的口径</p>
-        <p className="mt-1">
-          分母 = <b>真值里确实有这一项</b>的字段，抽对才算分子。因此它等价于
-          <b>严格召回</b>（漏抽算错、抽错算错），<b>不是</b>精确率——系统多抽出来的字段不进这个分母。
-          完整定义、检测率/精确率/F1、以及公差“未评”单列，见 <code>docs/评测口径_v2_指标定义.md</code>；
-          离线批量结果用 <code>metrics_v2.py</code> 重算。
-        </p>
+        <p className="font-semibold">本页能算什么、不能算什么</p>
+        <ul className="mt-1 list-disc space-y-1 pl-4">
+          <li>
+            <b>不提供“识别准确率”</b>：库里没有与真值逐字段对齐的评测结果（<code>drawing_fields</code> 无真值列，
+            当前 {fieldRows.length} 条字段里只有 {fieldWithConfidence} 条带识别置信度）。下方字段表给的是
+            <b>采纳率</b> = 已确认且未被改值 / 已复核，含义是“人有没有改过它”，<b>不等于</b>抽对了；漏抽的字段根本不进分母。
+          </li>
+          <li>
+            <b>字段的“已复核”多数不是人做的</b>：reviewed_by 分布为{' '}
+            {[...fieldByReviewer.entries()].map(([k, v]) => `${k} ${v}`).join('、')}；
+            其中判为登录账号复核的 {humanReviewedFields} 条。
+          </li>
+          <li>
+            <b>“无法判定”覆盖只代表“填了理由”</b>：{skipItems.length} 项里已填 {ackedSkips.length} 项，
+            其中 {templateAcks} 条是统一模板句式（含“本图可见范围内无冲突”），不能当逐项看图核对。
+          </li>
+          <li>
+            <b>签审时长是操作节拍，不是工时</b>：样本取自 submit→locked 时间差，全部{' '}
+            {durationsSec.length} 张卡里最长 {secText(maxDurationSec)}；若整批都在秒级，说明是连续点按，不能对外当“平均签审耗时”。
+          </li>
+          <li>
+            离线批量评测（严格召回 / 精确率 / F1）见 <code>docs/评测口径_v2_指标定义.md</code>，用{' '}
+            <code>metrics_v2.py</code> 重算；本页只做运行态统计，两者口径不可混用。
+          </li>
+        </ul>
       </div>
 
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -363,21 +445,25 @@ export default async function MetricsPage() {
           sub={`${lockedCards} 张已锁定或已导出 / 共 ${cards.length} 张（含历史卡）`}
         />
         <Stat
-          label="签审平均时长"
-          value={avgDuration === null ? '—' : `${avgDuration.toFixed(1)} 小时`}
+          label="签审时长中位（submit→locked）"
+          value={medianDurationSec === null ? '—' : secText(medianDurationSec)}
           sub={
-            durations.length
-              ? `分母 ${durations.length} 张已锁定卡；中位 ${medianDuration?.toFixed(1)} 小时`
+            durationsSec.length
+              ? `样本 ${durationsSec.length} 张，区间 ${secText(minDurationSec)} – ${secText(maxDurationSec)}；均值 ${secText(avgDurationSec)}${
+                  durationIsClicks ? '（最长不足 2 分钟，属连续操作节拍，非人工审阅工时）' : ''
+                }`
               : '还没有完成锁定的卡，无法计算'
           }
         />
         <Stat
           label="平均核对耗时"
-          value={timingMedian === null ? '—' : `${Math.floor(timingMedian / 60)} 分 ${timingMedian % 60} 秒`}
+          value={timingMedian === null ? '—' : secText(timingMedian)}
           sub={
-            timingSecs.length
-              ? `中位为上方数值；平均 ${Math.floor((timingAvg ?? 0) / 60)} 分 ${(timingAvg ?? 0) % 60} 秒；样本 ${timingSecs.length} 张`
-              : '还没有完成核对的记录（需执行 008 迁移，且有真人点过“完成核对”）'
+            timingColMissing
+              ? '库中无 review_duration_sec 列（008 迁移未执行），此项不可算'
+              : timingSecs.length
+                ? `中位；均值 ${secText(timingAvg)}；样本 ${timingSecs.length} 张`
+                : '列已建但没有任何“完成核对”记录，无法计算'
           }
         />
         <Stat
@@ -395,11 +481,11 @@ export default async function MetricsPage() {
           }
         />
         <Stat
-          label="“无法判定”确认覆盖"
-          value={pct(ackedSkips, skipItems.length)}
+          label="“无法判定”填写覆盖"
+          value={pct(ackedSkips.length, skipItems.length)}
           sub={
             skipItems.length
-              ? `${ackedSkips} 项已人工确认 / ${skipItems.length} 项无法判定（按最新版卡）；未确认的不能提交`
+              ? `${ackedSkips.length} 项已填理由 / ${skipItems.length} 项无法判定；其中 ${templateAcks} 条为模板句式，见上方口径`
               : '当前没有被判定为“无法判定”的规则项'
           }
         />
@@ -415,13 +501,23 @@ export default async function MetricsPage() {
         <Stat
           label="平均生成耗时"
           value={avgGenLatency === null ? '—' : `${avgGenLatency.toFixed(1)} 秒`}
-          sub={genLogs.length ? `分母 ${genLogs.length} 次 generate 调用` : '没有 generate 耗时记录'}
+          sub={
+            genLogsOk.length
+              ? `分母 ${genLogsOk.length} 次成功的 generate 调用${
+                  genLogs.length > genLogsOk.length ? `（另有 ${genLogs.length - genLogsOk.length} 次失败未计入）` : ''
+                }`
+              : '没有成功的 generate 耗时记录'
+          }
         />
       </div>
 
       <Section
         title="图纸处理"
-        desc={`共 ${drawings.length} 张；平均置信度低于 0.7 的 ${lowConfidence} 张（分母 ${drawings.length}）`}
+        desc={
+          confRows.length === 0
+            ? `共 ${drawings.length} 张；${drawings.length} 张都是直接导入字段，没有 OCR 置信度记录，低置信度分布不可算`
+            : `共 ${drawings.length} 张；平均置信度低于 0.7 的 ${lowConfidence} 张（分母 ${confRows.length} 张有置信度）`
+        }
       >
         <div className="grid gap-4 lg:grid-cols-2">
           <StatusTable data={drawingByStatus} labels={DRAWING_STATUS} total={drawings.length} />
@@ -429,17 +525,17 @@ export default async function MetricsPage() {
             <table className="tbl">
               <thead>
                 <tr>
-                  <th>字段识别准确率（人工复核口径）</th>
-                  <th className="w-20">复核数</th>
-                  <th className="w-20">改对数</th>
-                  <th className="w-24">准确率</th>
+                  <th>字段采纳率（不等于识别准确率）</th>
+                  <th className="w-20">已复核</th>
+                  <th className="w-20">被改过</th>
+                  <th className="w-24">采纳率</th>
                 </tr>
               </thead>
               <tbody>
                 {accuracy.length === 0 ? (
                   <tr>
                     <td colSpan={4} className="text-slate-400">
-                      还没有人工复核记录
+                      还没有复核记录，无法计算
                     </td>
                   </tr>
                 ) : (
@@ -458,6 +554,12 @@ export default async function MetricsPage() {
                 )}
               </tbody>
             </table>
+            <p className="border-t border-line px-3 py-2 text-[11px] leading-relaxed text-slate-500">
+              口径：分子 = 复核为确认且没改过值（review_status=confirmed），分母 = 已复核（confirmed + corrected）。
+              漏抽的字段不进分母，所以这不是召回率；为 100% 只说明“没人改过”，
+              当前这批字段由 {[...fieldByReviewer.entries()].map(([k, v]) => `${k} ${v}`).join('、')} 写入，
+              登录账号复核 {humanReviewedFields} 条。
+            </p>
           </div>
         </div>
       </Section>
@@ -496,18 +598,25 @@ export default async function MetricsPage() {
         <div className="grid gap-4 lg:grid-cols-2">
           <StatusTable data={basisCount} labels={BASIS_LABEL} total={stepTotal} />
           <div className="rounded-lg border border-line bg-white p-4 text-sm">
-            <p className="font-medium">人工确认进度</p>
-            <p className="mt-2 text-slate-600">
-              已确认/已修改 {stepConfirmed} / {stepTotal}（{pct(stepConfirmed, stepTotal)}）
-            </p>
+            <p className="font-medium">工序状态来源（不是“人工确认进度”）</p>
+            <ul className="mt-2 space-y-1 text-slate-600">
+              <li>
+                非草稿状态合计：{stepConfirmed} / {stepTotal}（{pct(stepConfirmed, stepTotal)}）
+              </li>
+              <li>· 登录账号改的：{stepHuman}</li>
+              <li>· 指令助手 / autopilot 自动改的：{stepAuto}</li>
+              <li>· 种子/历史导入的：{stepSeed}</li>
+              <li>· 没留 modified_by 的：{stepNoSource}</li>
+            </ul>
             <div className="mt-2 h-2 rounded bg-slate-100">
               <div
                 className="h-2 rounded bg-emerald-500"
-                style={{ width: `${stepTotal ? (stepConfirmed / stepTotal) * 100 : 0}%` }}
+                style={{ width: `${stepTotal ? (stepHuman / stepTotal) * 100 : 0}%` }}
               />
             </div>
-            <p className="mt-3 text-xs text-slate-500">
-              注意：历史导入卡默认按已确认统计，新生成草稿只有人工点过“确认”才计入。
+            <p className="mt-2 text-[11px] text-slate-500">
+              绿色只代表登录账号改动占比。按 `process_steps.modified_by` 判定：`指令助手*` / `autopilot` 记为自动，
+              `seed*` / `demo*` / `truth*` 记为导入，其余记为登录账号。注意：用登录账号代为执行的操作无法与真人点击区分。
             </p>
           </div>
         </div>
@@ -602,8 +711,9 @@ export default async function MetricsPage() {
       </Section>
 
       <p className="pb-4 text-xs text-slate-400">
-        数据来源：drawings / process_cards / process_steps / card_signoffs / ai_logs / v_field_accuracy。
-        统计为实时查询；单次读取受 PostgREST max-rows 限制，超过上限时本页数字只代表已读取部分。
+        数据来源：drawings / drawing_fields / process_cards / process_steps / card_signoffs / ai_logs / v_field_accuracy。
+        统计为实时查询；单次读取受 PostgREST max-rows 限制（当前工序读 5000 行、字段 20000 行），超过上限时本页数字只代表已读取部分。
+        页面不编造缺失值：没有样本的指标显示“—”，并注明为什么不可算。
       </p>
     </div>
   );
