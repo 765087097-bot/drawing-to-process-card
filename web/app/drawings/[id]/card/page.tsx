@@ -4,7 +4,7 @@ import GenerateButton from '@/components/GenerateButton';
 import ValidateButton from '@/components/ValidateButton';
 import StepsTable from '@/components/StepsTable';
 import { referenceForSteps } from '@/lib/process/card-reference.mjs';
-import { loadEquipment } from '@/lib/process/equipment.mjs';
+import { loadEquipment } from '@/lib/process/equipment-ledger.mjs';
 import SignoffPanel from '@/components/SignoffPanel';
 import RuleAckPanel from '@/components/RuleAckPanel';
 import { supabaseAdmin } from '@/lib/supabase/server';

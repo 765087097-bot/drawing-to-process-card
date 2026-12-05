@@ -164,6 +164,8 @@ async function tick() {
         .eq('card_id', gj.cardId)
         .eq('step_status', 'draft')
         .eq('needs_confirm', false)
+        // 有依据但工时是空的，不算确认过：工时是排产输入，不能拿空值走
+        .not('unit_time_min', 'is', null)
         .select('id');
       if (autoSteps.error) {
         console.warn(`[${ts()}] 自动确认工序失败：${autoSteps.error.message}`);

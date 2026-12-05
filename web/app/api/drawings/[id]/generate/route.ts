@@ -69,7 +69,12 @@ export async function POST(_req: NextRequest, { params }: { params: { id: string
   if (dErr) return fail(500, `查询图纸失败：${dErr.message}`);
   if (!drawing) return fail(404, '图纸不存在');
 
-  if (drawing.status !== 'reviewed' && drawing.status !== 'card_generated') {
+  // 本机自动流水线（worker）可以用未全核对的字段出草稿：
+  // 草稿不是生效文件，未确认的字段会继续留在确认队列里等人拍板。
+  // 人工在本站点击仍然必须先把字段核对完（reviewed），这条边界不放宽。
+  const workerKey = (process.env.WORKER_KEY ?? '').trim();
+  const fromWorker = Boolean(workerKey) && _req.headers.get('x-worker-key') === workerKey;
+  if (!fromWorker && drawing.status !== 'reviewed' && drawing.status !== 'card_generated') {
     return fail(
       409,
       `当前状态「${drawing.status}」不能生成工序卡`,
@@ -88,7 +93,9 @@ export async function POST(_req: NextRequest, { params }: { params: { id: string
 
   const all = (fieldRows ?? []) as DbField[];
   const pending = all.filter((f) => f.review_status === 'pending').length;
-  if (pending > 0) {
+  // 人工站内操作仍然要求字段全部处理完；本机流水线可以先出草稿，
+  // 未确认字段原样留在确认队列里，草稿在签审前不会被当成生效文件。
+  if (pending > 0 && !fromWorker) {
     return fail(409, `还有 ${pending} 个字段未处理，不能生成工序卡`, '回到核对页完成确认后再生成');
   }
 
@@ -368,6 +375,7 @@ export async function POST(_req: NextRequest, { params }: { params: { id: string
     cardVersion: 1,
     stepCount: validated.steps.length,
     needsConfirm,
+    pendingFields: pending,
     basis: {
       history: validated.steps.filter((s) => s.basis_type === 'history').length,
       field: validated.steps.filter((s) => s.basis_type === 'field').length,
