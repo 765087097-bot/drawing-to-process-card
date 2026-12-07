@@ -94,6 +94,30 @@ harness 补的就是这两点：**工具**（能自己发查询）+ **循环**�
 
 教训（已写进代码注释）：**“查得到”不等于“查得全”**。任何用数组长度当计数的写法，在 Supabase 上都要先问一句“是不是正好 1000”。
 
+## 修正记录：第二轮 JSON 解析失败就整段作废
+
+上线后第一次线上复跑，第 1 轮查到总览、第 2 轮模型输出没被解析成 JSON，界面直接显示「模型返回的不是 JSON，已中止本轮」——**查到的证据全丢了，用户只看到一条报错**。原因有两层：
+
+- `max_tokens` 只有 1600，而总览返回里带按字段计数，模型写 `final` 时容易被截断成半个 JSON；
+- 解析失败后直接 `break`，没有任何补救。
+
+修法：
+
+1. `max_tokens` 1600 → **2400**，并在 system prompt 里加上篇幅硬上限（summary ≤ 3 句、evidence ≤ 4 条、每条 ≤ 45 字）；
+2. `chatJSON()` 增加 `finishReason`（`stop` / `length`），写进 `ai_logs.request.finishReason`，事后能区分“模型说完了”还是“被截断”；
+3. 解析失败不再作废，**先用它自己的输出要求重写一次严格 JSON**（temperature 0、同样带工具表），并额外写一行 `ai_logs`（`repair: true`）；两次都不行才报错，且报错里保留已查步骤。
+
+线上复跑验证（`/corrections`，问「这份台账现在最该改什么？依据是什么？」）：
+
+| 轮次 | 工具 | 返回 |
+| --- | --- | --- |
+| 1 | `ledger_overview` | 1 行（含 1415 字段全量计数） |
+| 2 | 第 1 次输出不可解析 → **repair 重写成功** → `rule_skips` | 5 行 |
+| 3 | `step_edits(limit=20)` | 478 行 |
+| 4 | 收口 `final`（`finish_reason=stop`） | — |
+
+`ai_logs` 对应 5 条 `judge` 记录（含 1 条 `repair: true`），整次问答合计 **\$0.0021**。结论引用 **1415 个字段全部已复核、被改过 0；478 条修改覆盖 244 道工序；320 条理由中 145 条模板句**，与库内 `count` 一致。
+
 ## 怎么用
 
 工艺员/审核员/主管登录 → 顶栏「修正台账」→ 顶部输入框提问，回车。
@@ -117,6 +141,6 @@ harness 补的就是这两点：**工具**（能自己发查询）+ **循环**�
 
 - 代码：`web/lib/process/ledger-tools.ts`、`web/app/api/corrections/analyze/route.ts`、`web/components/LedgerAnalyst.tsx`、`web/app/corrections/page.tsx`、`web/middleware.ts`
 - 本地构建：`NODE_OPTIONS=--max-old-space-size=3072 npm run build` 通过
-- 已部署生产：`drawing-to-process-card-k5jbqseeh-kuai6.vercel.app`，国内入口 `drawing-card-proxy.pages.dev` 已验证面板存在并跑通
-- 线上实测（`/corrections` 页，问「这份台账现在最该改什么？依据是什么？」）：3 轮 `ledger_overview → step_edits → rule_skips`，结论引用 **478 条 / 244 道工序 / `unit_time_min` 248 + `setup_time_min` 230 / 320 条规则理由中 145 条模板句**，与库内统计一致
+- 已部署生产：`drawing-to-process-card-k5jbqseeh-kuai6.vercel.app`（首版）→ `drawing-to-process-card-j6yes6uw0-kuai6.vercel.app`（计数修正 + JSON 自修版），国内入口 `drawing-card-proxy.pages.dev` 已验证面板存在并跑通
+- 线上实测（`/corrections` 页，问「这份台账现在最该改什么？依据是什么？」）：3 轮取数 + 1 轮收口，结论引用 **1415 个字段全量复核、被改过 0 / 478 条修改覆盖 244 道工序 / 320 条规则理由中 145 条模板句**，与库内 `count` 一致
 - 自测脚本：`_work/test-ledger-harness.mjs`（登录 → 提问 → 打印每轮工具与结论），口令走环境变量 `PCS_PW`
