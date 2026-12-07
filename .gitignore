@@ -71,3 +71,6 @@ desktop.ini
 #   deploy/pages-proxy/dist/   反代 Worker 源（dist 里只有 _worker.js + index.html）
 #   deploy/pages-proxy/package.json / package-lock.json
 # 若将来需要忽略某个具体子目录，请写全路径，不要用笼统的 dist/。
+# 口令临时文件与一次性凭证（永不入库）
+_work/.cred*
+_work/*.cookie

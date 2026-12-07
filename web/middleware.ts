@@ -24,6 +24,7 @@ const ROUTE_RULES: { test: RegExp; need: keyof RolePerms }[] = [
   { test: /^\/confirm(?:$|\/)/, need: 'reviewFields' },
   { test: /^\/metrics(?:$|\/)/, need: 'viewMetrics' },
   { test: /^\/corrections(?:$|\/)/, need: 'viewMetrics' },
+  { test: /^\/api\/corrections\/analyze$/, need: 'viewMetrics' },
 ];
 
 function forbidden(role: Role, path: string): NextResponse {

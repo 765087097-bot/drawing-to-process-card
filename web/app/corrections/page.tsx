@@ -1,5 +1,6 @@
 import { supabaseAdmin } from '@/lib/supabase/server';
 import { collectCorrectionInsights, STEP_FIELD_LABELS } from '@/lib/process/feedback';
+import LedgerAnalyst from '@/components/LedgerAnalyst';
 
 export const dynamic = 'force-dynamic';
 
@@ -283,6 +284,8 @@ export default async function CorrectionsPage() {
           </table>
         </div>
       </section>
+
+      <LedgerAnalyst />
 
       <p className="pb-4 text-xs text-slate-400">
         数据来源：drawing_fields / step_edits / v_field_accuracy / process_steps。
