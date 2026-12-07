@@ -66,6 +66,45 @@ export function describeDelta(oldV: string | null, newV: string | null): string 
   return `文本改写（${o.length} 字 → ${n.length} 字，未附原文）`;
 }
 
+/**
+ * 分页取全量。Supabase 单次请求最多返回 1000 行（PostgREST max-rows），
+ * 直接 .limit(20000) 会**静默截断到 1000**，导致“已复核 1415 条”被读成 1000 条。
+ * 这里按 1000 一页取，取满 cap 仍未取完就把 truncated 标出来，绝不假装是全量。
+ */
+async function fetchAll<T>(
+  db: SupabaseClient,
+  table: string,
+  select: string,
+  cap = 8000
+): Promise<{ rows: T[]; truncated: boolean; error?: string }> {
+  const page = 1000;
+  const rows: T[] = [];
+  for (let from = 0; from < cap; from += page) {
+    const { data, error } = await db.from(table).select(select).range(from, from + page - 1);
+    if (error) return { rows, truncated: false, error: error.message };
+    const batch = (data ?? []) as T[];
+    rows.push(...batch);
+    if (batch.length < page) return { rows, truncated: false };
+  }
+  return { rows, truncated: true };
+}
+
+/** 精确计数：用 count:'exact' + head:true，不受单页 1000 行上限影响 */
+async function countExact(
+  db: SupabaseClient,
+  table: string,
+  filter?: { col: string; op: 'eq' | 'neq' | 'in'; value: string | string[] | boolean }
+): Promise<number | null> {
+  let q = db.from(table).select('*', { count: 'exact', head: true });
+  if (filter) {
+    if (filter.op === 'eq') q = q.eq(filter.col, filter.value as never);
+    else if (filter.op === 'neq') q = q.neq(filter.col, filter.value as never);
+    else q = q.in(filter.col, filter.value as string[]);
+  }
+  const { count, error } = await q;
+  return error ? null : count ?? null;
+}
+
 export async function runTool(
   db: SupabaseClient,
   name: string,
@@ -74,27 +113,30 @@ export async function runTool(
   const base = { tool: name, args, ok: true, rows: 0, data: null as unknown, note: '数据已脱敏：无图号明文、无字段原值' };
 
   if (name === 'ledger_overview') {
-    const [fields, steps, edits, cards, cardsRule] = await Promise.all([
-      db.from('drawing_fields').select('field_key, review_status').limit(20000),
-      db.from('process_steps').select('step_status, modified_by, needs_confirm').limit(20000),
-      db.from('step_edits').select('step_id, field').limit(20000),
-      db.from('process_cards').select('status, rule_check').limit(5000),
-      db.from('process_cards').select('rule_check').limit(5000),
-    ]);
-    const f = (fields.data ?? []) as { review_status: string }[];
-    const s = (steps.data ?? []) as { step_status: string; modified_by: string | null; needs_confirm: boolean }[];
-    const reviewed = f.filter((x) => x.review_status === 'confirmed' || x.review_status === 'corrected').length;
-    const corrected = f.filter((x) => x.review_status === 'corrected').length;
-    const confirmedSteps = s.filter((x) => x.step_status !== 'draft').length;
+    const [fieldsTotal, fieldsReviewed, fieldsCorrected, stepsTotal, stepsDone, stepsNoBasis, edits, cards, cardsRule] =
+      await Promise.all([
+        countExact(db, 'drawing_fields'),
+        countExact(db, 'drawing_fields', { col: 'review_status', op: 'in', value: ['confirmed', 'corrected'] }),
+        countExact(db, 'drawing_fields', { col: 'review_status', op: 'eq', value: 'corrected' }),
+        countExact(db, 'process_steps'),
+        countExact(db, 'process_steps', { col: 'step_status', op: 'neq', value: 'draft' }),
+        countExact(db, 'process_steps', { col: 'needs_confirm', op: 'eq', value: true }),
+        fetchAll<{ step_id: string; field: string }>(db, 'step_edits', 'step_id, field'),
+        fetchAll<{ status: string }>(db, 'process_cards', 'status'),
+        fetchAll<{ rule_check: unknown }>(db, 'process_cards', 'rule_check'),
+      ]);
+
+    const reviewed = fieldsReviewed ?? 0;
+    const corrected = fieldsCorrected ?? 0;
 
     let skipTotal = 0;
     let skipAcked = 0;
     let templateAcked = 0;
     const cardStatus: Record<string, number> = {};
-    for (const c of (cards.data ?? []) as { status: string; rule_check: unknown }[]) {
+    for (const c of cards.rows) {
       cardStatus[c.status] = (cardStatus[c.status] ?? 0) + 1;
     }
-    for (const c of (cardsRule.data ?? []) as { rule_check: { items?: { ruleCode: string; status: string; detail?: string }[]; acks?: { code: string; detail: string; reason?: string }[] } | null }[]) {
+    for (const c of cardsRule.rows as { rule_check: { items?: { ruleCode: string; status: string; detail?: string }[]; acks?: { code: string; detail: string; reason?: string }[] } | null }[]) {
       const items = (c.rule_check?.items ?? []).filter((i) => i.status === 'SKIP');
       const acks = c.rule_check?.acks ?? [];
       for (const it of items) {
@@ -106,21 +148,40 @@ export async function runTool(
         }
       }
     }
+    const truncated: string[] = [];
+    if (edits.truncated) truncated.push('step_edits');
+    if (cards.truncated) truncated.push('process_cards.status');
+    if (cardsRule.truncated) truncated.push('process_cards.rule_check');
     return {
       ...base,
       rows: 1,
       ok: true,
       data: {
-        字段: { 已复核: reviewed, 被改过: corrected, 改错率: reviewed ? +(corrected / reviewed).toFixed(4) : null },
-        工序: { 总数: s.length, 已确认或已改: confirmedSteps, 无依据的: s.filter((x) => x.needs_confirm).length },
+        字段: {
+          总数: fieldsTotal,
+          已复核: reviewed,
+          被改过: corrected,
+          改错率: reviewed ? +(corrected / reviewed).toFixed(4) : null,
+          口径: '改错率 = 被改过 / 已复核；分母是已复核字段数，不是全部字段',
+        },
+        工序: { 总数: stepsTotal, 已确认或已改: stepsDone, 无依据的: stepsNoBasis },
         step_edits: edits.error
           ? { 可用: false, 原因: 'step_edits 表不存在（未执行 005 补丁）' }
-          : { 可用: true, 修改条数: (edits.data ?? []).length, 涉及工序数: new Set(((edits.data ?? []) as { step_id: string }[]).map((r) => r.step_id)).size },
+          : {
+              可用: true,
+              修改条数: edits.rows.length,
+              涉及工序数: new Set(edits.rows.map((r) => r.step_id)).size,
+              按字段: [...edits.rows.reduce((m, r) => m.set(r.field, (m.get(r.field) ?? 0) + 1), new Map<string, number>()).entries()]
+                .sort((a, b) => b[1] - a[1])
+                .map(([k, v]) => ({ field: k, 次数: v })),
+            },
         规则无法判定: { 总数: skipTotal, 已填理由: skipAcked, 其中模板句: templateAcked },
         卡状态: cardStatus,
+        截断说明: truncated.length ? `以下统计触到取数上限，不是全量：${truncated.join('、')}` : '无截断，计数均为全量（count exact）',
       },
     };
   }
+
 
   if (name === 'field_corrections') {
     const limit = Math.min(Math.max(Number(args.limit ?? 12) || 12, 1), 50);
@@ -154,7 +215,7 @@ export async function runTool(
           field_key: r.field_key,
           变化: describeDelta(r.field_value, r.corrected_value),
         })),
-        说明: '仅含最近 500 条修正；样本里没有原值，只有变化方向',
+        说明: rows.length >= 500 ? '取到 500 条上限，实际可能更多；样本里没有原值，只有变化方向' : '已取全部符合条件记录；样本里没有原值，只有变化方向',
       },
     };
   }
@@ -185,16 +246,20 @@ export async function runTool(
           field: r.field,
           变化: describeDelta(r.old_value, r.new_value),
         })),
-        说明: '仅含最近 500 条修改；无原值',
+        说明: rows.length >= 500 ? '取到 500 条上限，实际可能更多；无原值' : '已取全部修改记录；无原值',
       },
     };
   }
 
   if (name === 'rule_skips') {
-    const { data, error } = await db.from('process_cards').select('card_no, status, rule_check').limit(5000);
-    if (error) return { ...base, ok: false, data: { error: error.message } };
+    const cardsAll = await fetchAll<{ rule_check: { items?: { ruleCode: string; status: string; detail?: string }[]; acks?: { code: string; detail: string; reason?: string }[] } | null }>(
+      db,
+      'process_cards',
+      'rule_check'
+    );
+    if (cardsAll.error) return { ...base, ok: false, data: { error: cardsAll.error } };
     const per: Record<string, { 总数: number; 已确认: number; 模板句: number }> = {};
-    for (const c of (data ?? []) as { rule_check: { items?: { ruleCode: string; status: string; detail?: string }[]; acks?: { code: string; detail: string; reason?: string }[] } | null }[]) {
+    for (const c of cardsAll.rows) {
       for (const it of (c.rule_check?.items ?? []).filter((i) => i.status === 'SKIP')) {
         const p = (per[it.ruleCode] ??= { 总数: 0, 已确认: 0, 模板句: 0 });
         p.总数 += 1;
@@ -205,7 +270,7 @@ export async function runTool(
         }
       }
     }
-    return { ...base, rows: Object.keys(per).length, data: per };
+    return { ...base, rows: Object.keys(per).length, data: per, note: cardsAll.truncated ? '卡片表触到取数上限，统计不是全量' : '按每张卡最新 rule_check 逐项统计，覆盖全部卡片' };
   }
 
   return { ...base, ok: false, data: { error: `未知工具：${name}`, 可用工具: TOOL_SCHEMA.map((t) => t.name) } };

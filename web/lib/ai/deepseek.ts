@@ -16,6 +16,8 @@ export interface ChatResult {
   model: string;
   usage: ChatUsage;
   latencyMs: number;
+  /** 'stop' = 正常收尾；'length' = 撞上 max_tokens 被截断，调用方据此判断 JSON 不完整 */
+  finishReason?: string | null;
 }
 
 export class DeepSeekError extends Error {
@@ -95,7 +97,7 @@ export async function chatJSON(args: {
   }
 
   let body: {
-    choices?: { message?: { content?: string } }[];
+    choices?: { message?: { content?: string }; finish_reason?: string }[];
     usage?: ChatUsage;
     model?: string;
   };
@@ -118,5 +120,6 @@ export async function chatJSON(args: {
       completion_tokens: body.usage?.completion_tokens ?? 0,
     },
     latencyMs,
+    finishReason: body.choices?.[0]?.finish_reason ?? null,
   };
 }

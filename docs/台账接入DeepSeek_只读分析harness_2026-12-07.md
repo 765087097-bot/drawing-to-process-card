@@ -72,6 +72,28 @@ harness 补的就是这两点：**工具**（能自己发查询）+ **循环**�
 
 **成本实测**：单轮 `\$0.0002–0.0014`，一次三轮回合约 `\$0.002`。
 
+## 修正记录：1000 行的静默截断（本次上线后自查发现）
+
+首版 `ledger_overview` 用 `db.from('drawing_fields').select(...).limit(20000)` 再数数组长度。Supabase/PostgREST 单次请求最多返回 **1000 行**，`limit(20000)` 不会报错，只会**安静地只给 1000 行**，于是“字段已复核 1415、被改过 0”被读成了“已复核 1000、被改过 0”；`改错率 0/1000` 看起来也很正常，靠肉眼对不出来。
+
+直连生产库核对（`count(*)` 与 `review_status='confirmed'` 计数）：
+
+| 指标 | 库中真值 | 首版 harness 读到 |
+| --- | --- | --- |
+| `drawing_fields` 总数 | 1415 | 未输出 |
+| 已复核（confirmed/corrected） | 1415 | **1000** |
+| 被改过（corrected） | 0 | 0 |
+| `process_steps` | 712 | 712（未触顶，恰好对） |
+| `step_edits` | 478 | 478（未触顶，恰好对） |
+
+修法：
+
+1. 计数一律走 `count: 'exact', head: true`（`countExact()`），不再“取一页数长度”；
+2. 需要逐行聚合的（`step_edits` 按字段、卡状态分布、规则明细）走 `fetchAll()`：每页 1000 条、上限 8000 条，**触顶就把 `truncated` 标出来**，返回里带一句「以下统计触到取数上限，不是全量」；
+3. 总览新增 `字段.总数` 与 `字段.口径` 两条，明确“改错率 = 被改过 / 已复核”，避免再被读成“全部字段”。
+
+教训（已写进代码注释）：**“查得到”不等于“查得全”**。任何用数组长度当计数的写法，在 Supabase 上都要先问一句“是不是正好 1000”。
+
 ## 怎么用
 
 工艺员/审核员/主管登录 → 顶栏「修正台账」→ 顶部输入框提问，回车。
@@ -95,5 +117,6 @@ harness 补的就是这两点：**工具**（能自己发查询）+ **循环**�
 
 - 代码：`web/lib/process/ledger-tools.ts`、`web/app/api/corrections/analyze/route.ts`、`web/components/LedgerAnalyst.tsx`、`web/app/corrections/page.tsx`、`web/middleware.ts`
 - 本地构建：`NODE_OPTIONS=--max-old-space-size=3072 npm run build` 通过
-- 部署：Vercel 生产（`api.vercel.com` 间歇被阻断，靠重试成功）；国内入口 `drawing-card-proxy.pages.dev`
+- 已部署生产：`drawing-to-process-card-k5jbqseeh-kuai6.vercel.app`，国内入口 `drawing-card-proxy.pages.dev` 已验证面板存在并跑通
+- 线上实测（`/corrections` 页，问「这份台账现在最该改什么？依据是什么？」）：3 轮 `ledger_overview → step_edits → rule_skips`，结论引用 **478 条 / 244 道工序 / `unit_time_min` 248 + `setup_time_min` 230 / 320 条规则理由中 145 条模板句**，与库内统计一致
 - 自测脚本：`_work/test-ledger-harness.mjs`（登录 → 提问 → 打印每轮工具与结论），口令走环境变量 `PCS_PW`

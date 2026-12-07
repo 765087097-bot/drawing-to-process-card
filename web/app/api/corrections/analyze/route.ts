@@ -21,7 +21,7 @@ export const dynamic = 'force-dynamic';
  */
 
 const MAX_ROUNDS = 4;
-const MAX_TOKENS = 1600;
+const MAX_TOKENS = 2400;
 
 interface Step {
   round: number;
@@ -41,6 +41,7 @@ const SYSTEM = `你是「工序卡台账」的分析器，只面对脱敏后的�
 4. 图号是哈希、字段值只有变化方向，别猜具体数值或客户信息。
 5. 建议要落到可执行动作上，且 target 只能是这五类之一：字段抽取提示 / 工序生成提示 / 规则 R## / 口径参数 / 数据库表（仅当工具报“表不存在”时）。不要建议改工具本身、也不要建议改这个分析器。
 6. 只输出 JSON，不要加解释文字，不要用代码块包裹。
+7. 篇幅上限：summary ≤ 3 句；evidence ≤ 4 条，claim ≤ 30 字、basis ≤ 45 字；suggestions ≤ 3 条；limits ≤ 3 条。超长会被截断导致整段作废。
 
 输出必须是 JSON，二选一：
 A) 继续查：{"action":"call","tool":"<工具名>","args":{...},"why":"为什么还要查这一项"}
@@ -103,12 +104,14 @@ export async function POST(req: NextRequest) {
     let usage = { prompt_tokens: 0, completion_tokens: 0 };
     let latencyMs = 0;
     let model = '';
+    let finishReason: string | null = null;
     try {
       const r = await chatJSON({ system: SYSTEM, user, temperature: 0.1, maxTokens: MAX_TOKENS });
       content = r.content;
       usage = r.usage;
       latencyMs = r.latencyMs;
       model = r.model;
+      finishReason = r.finishReason ?? null;
     } catch (e) {
       const msg = e instanceof DeepSeekError ? e.message : e instanceof Error ? e.message : String(e);
       lastError = msg;
@@ -131,19 +134,49 @@ export async function POST(req: NextRequest) {
       completionTokens: usage.completion_tokens,
       latencyMs,
       costUsd: estimateCost(usage.prompt_tokens, usage.completion_tokens),
-      request: { question, round, transcript: transcript.slice(-3) },
+      request: { question, round, transcript: transcript.slice(-3), finishReason },
       response: content.slice(0, 4000),
       status: 'success',
     });
 
-    let parsed: { action?: string; tool?: string; args?: Record<string, unknown>; answer?: unknown };
+    let parsed: { action?: string; tool?: string; args?: Record<string, unknown>; answer?: unknown } | null = null;
     try {
       parsed = JSON.parse(extractJson(content));
     } catch {
-      lastError = '模型返回的不是 JSON，已中止本轮';
-      break;
+      // 截断或夹了说明文字时，不再整段作废：拿它自己的输出要求重写一次严格 JSON。
+      const repairUser = [
+        '你上一次的输出不是合法 JSON（可能被 max_tokens 截断，或混入了说明文字）。',
+        `上一次输出（截断展示）：${content.slice(0, 1200)}`,
+        '现在只输出一个 JSON 对象，不要任何其他字符。',
+        '如果上面已经有结论，就用更短的篇幅输出 final：summary ≤ 2 句、evidence ≤ 3 条（每条 ≤ 45 字）、suggestions ≤ 2 条、limits ≤ 2 条。',
+        '如果还不能下结论，就输出 {"action":"call","tool":"<工具名>","args":{}}。',
+      ].join('\n');
+      try {
+        const r2 = await chatJSON({ system: SYSTEM, user: repairUser, temperature: 0, maxTokens: MAX_TOKENS });
+        await logAi({
+          provider: 'deepseek',
+          model: r2.model,
+          task: 'judge',
+          promptTokens: r2.usage.prompt_tokens,
+          completionTokens: r2.usage.completion_tokens,
+          latencyMs: r2.latencyMs,
+          costUsd: estimateCost(r2.usage.prompt_tokens, r2.usage.completion_tokens),
+          request: { question, round, repair: true },
+          response: r2.content.slice(0, 4000),
+          status: 'success',
+        });
+        parsed = JSON.parse(extractJson(r2.content));
+      } catch (e) {
+        const why = e instanceof Error ? e.message : String(e);
+        lastError = `模型两次都没有返回可解析的 JSON（${why}），已保留它查过的步骤，结论未生成`;
+        break;
+      }
     }
 
+    if (!parsed) {
+      lastError = '模型没有给出可用的 JSON，已保留它查过的步骤，结论未生成';
+      break;
+    }
     if (parsed.action === 'final' || parsed.answer) {
       finalAnswer = parsed.answer ?? parsed;
       break;
@@ -158,7 +191,7 @@ export async function POST(req: NextRequest) {
     const res: ToolResult = await runTool(db, tool, parsed.args ?? {});
     steps.push({ round, tool, args: parsed.args ?? {}, ok: res.ok, rows: res.rows, note: res.note });
     transcript.push(
-      `[第 ${round} 轮] ${tool}(${JSON.stringify(parsed.args ?? {})}) -> ok=${res.ok} rows=${res.rows}\n${JSON.stringify(res.data).slice(0, 2600)}`
+      `[第 ${round} 轮] ${tool}(${JSON.stringify(parsed.args ?? {})}) -> ok=${res.ok} rows=${res.rows}\n${JSON.stringify(res.data).slice(0, 2000)}`
     );
   }
 
