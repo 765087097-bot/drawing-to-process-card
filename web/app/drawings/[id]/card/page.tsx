@@ -49,6 +49,7 @@ interface CardRow {
   card_no: string;
   card_version: number;
   status: string;
+  signoff_scheme?: string | null;
   model_used: string | null;
   created_by: string;
   created_at: string;
@@ -154,7 +155,7 @@ export default async function CardPage({ params }: { params: { id: string } }) {
     db
       .from('process_cards')
       .select(
-        'id, card_no, card_version, status, model_used, created_by, created_at, generated_by_ai, similar_cases, rule_check, blocked_count, warn_count, lock_hash, locked_at, confirmed_by, confirmed_at, supersedes_card_id, change_reason'
+        'id, card_no, card_version, status, signoff_scheme, model_used, created_by, created_at, generated_by_ai, similar_cases, rule_check, blocked_count, warn_count, lock_hash, locked_at, confirmed_by, confirmed_at, supersedes_card_id, change_reason'
       )
       .eq('drawing_id', params.id)
       .order('created_at', { ascending: false })
@@ -456,6 +457,7 @@ export default async function CardPage({ params }: { params: { id: string } }) {
                   : null
               }
               changeReason={card.change_reason}
+              scheme={card.signoff_scheme === 'three_level' ? 'three_level' : 'four_level'}
               perms={PERMS[currentRole()] as unknown as Record<string, boolean>}
             />
           )}

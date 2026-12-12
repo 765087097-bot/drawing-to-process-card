@@ -43,9 +43,9 @@ const ACTION: Record<string, string> = {
 };
 
 const PERM_LABEL: Record<string, string> = {
-  docControl: '销售/文控',
-  reviewCard: '工艺员',
-  qualityReview: '审核员/质量',
+  docControl: '文控',
+  reviewCard: '工艺复核 / 工艺员',
+  qualityReview: '质量工程师',
   approveLock: '主管',
 };
 
@@ -68,6 +68,7 @@ export default function SignoffPanel({
   supersedes,
   changeReason,
   perms,
+  scheme = 'four_level',
 }: {
   cardId: string;
   cardNo: string;
@@ -86,6 +87,8 @@ export default function SignoffPanel({
   changeReason: string | null;
   /** 当前登录角色的权限键（由页面从 roles.ts 取），用于显示属于本人的那一关 */
   perms: Perms;
+  /** 签审方案：three_level=011 之前的历史卡（工艺→主管），four_level=现行四级 */
+  scheme?: 'three_level' | 'four_level';
 }) {
   const router = useRouter();
   const [actor, setActor] = useState(actorDefault);
@@ -98,10 +101,15 @@ export default function SignoffPanel({
   const editableStatus = ['draft', 'generated', 'editing', 'rejected'];
   const locked = ['locked', 'exported'].includes(status);
   const canSubmit = editableStatus.includes(status) && !!perms.submit;
+  // 历史三级卡只走了工艺与主管：给它画四关，等于把没走过的关卡当成走过
+  const shownStages =
+    scheme === 'three_level'
+      ? STAGES.filter((s) => s.role === 'reviewer' || s.role === 'approver')
+      : STAGES;
   // 当前待办的关：status 命中哪一关，就是哪一关要处理
-  const current = STAGES.find((s) => s.status === status) ?? null;
+  const current = shownStages.find((s) => s.status === status) ?? null;
   const canActHere = !!current && !!perms[current.perm];
-  const doneUpTo = STAGES.filter((s) => signoffs.some((x) => x.role === s.role && x.action === 'approve'));
+  const doneUpTo = shownStages.filter((s) => signoffs.some((x) => x.role === s.role && x.action === 'approve'));
 
   async function act(role: string, action: 'submit' | 'approve' | 'reject') {
     setBusy(`${role}-${action}`);
@@ -213,11 +221,13 @@ export default function SignoffPanel({
   return (
     <div className="rounded-lg border border-line bg-white p-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 className="text-base font-semibold">四级签审</h2>
+        <h2 className="text-base font-semibold">
+          {scheme === 'three_level' ? '工艺签审（历史三级卡）' : '四级签审'}
+        </h2>
         <div className="flex flex-wrap items-center gap-1 text-xs">
           {[
             { label: '工艺员提交', done: signoffs.some((s) => s.role === 'author' && s.action === 'submit'), active: editableStatus.includes(status) },
-            ...STAGES.map((s) => ({
+            ...shownStages.map((s) => ({
               label: s.label,
               done: doneUpTo.some((d) => d.role === s.role),
               active: s.status === status,

@@ -5,24 +5,34 @@
  * （middleware 按路径拦 + 关键接口按动作拦）。表写在一处，页面和接口都读它，
  * 才不会出现"页面藏了、接口还能调"的缝。
  *
- * 角色口径（制造业常规，可按实际调整）：
- *   sales    销售员  —— 录客户图纸、跟进度；另兼**文控**（客户图纸与版本有效性）
- *   engineer 工艺员  —— 识别、核对、出卡、改工序、提交审核；兼**工艺关**自校
- *   reviewer 审核员  —— **质量关**：关键特性、检验项与检验方式
- *   approver 主管    —— 终审批准与锁定、导出；不做日常编辑
- *   guest    访客    —— 飞书登录未分配角色的兜底，只能看首页列表
+ * 角色口径（D2 四级签审，一岗一关）：
+ *   sales        销售员    —— 录客户图纸、跟进度；不签任何关
+ *   doc_control  文控      —— 第 1 关：图纸号与版本有效性
+ *   engineer     工艺员    —— 识别、核对、出卡、改工序、提交；兼第 2 关自校
+ *   reviewer     工艺复核  —— 第 2 关：独立复核工序与参数
+ *   quality      质量工程师 —— 第 3 关：关键特性、检验项与检验方式
+ *   approver     主管      —— 第 4 关：终审批准并锁定、导出
+ *   guest        访客      —— 飞书登录未分配角色的兜底，只能看首页列表
  *
- * D2 四级签审（文控 / 工艺 / 质量 / 主管）与上面四个岗位的对应关系写在
- * lib/process/signoff.ts 的 STAGES 表里：每关声明自己需要哪个权限键，
- * 这里只负责"哪个岗位有哪个权限键"。改岗位分工只改这张表，不动流程代码。
+ * 关卡与权限键的对应写在 lib/process/signoff.ts 的 STAGES 表里：每关声明自己
+ * 需要哪个权限键，这里只负责"哪个岗位有哪个权限键"。改分工只改这张表。
  */
 
-export type Role = 'sales' | 'engineer' | 'reviewer' | 'approver' | 'guest';
+export type Role =
+  | 'sales'
+  | 'doc_control'
+  | 'engineer'
+  | 'reviewer'
+  | 'quality'
+  | 'approver'
+  | 'guest';
 
 export const ROLE_LABEL: Record<Role, string> = {
   sales: '销售员',
+  doc_control: '文控',
   engineer: '工艺员',
-  reviewer: '审核员',
+  reviewer: '工艺复核',
+  quality: '质量工程师',
   approver: '主管',
   guest: '访客',
 };
@@ -73,8 +83,10 @@ const NONE: RolePerms = {
 };
 
 export const PERMS: Record<Role, RolePerms> = {
-  // 销售兼文控：能看卡（只看图号/版本是否对得上），不能改工序、不能提交
-  sales: { ...NONE, upload: true, parse: true, docControl: true, viewCardDetail: true },
+  // 销售只录图纸：不再兼文控，文控是独立岗位（一岗一关，签字人才分得清）
+  sales: { ...NONE, upload: true, parse: true },
+  // 文控只看图号/版本是否对得上，不改工艺、不看工时参数
+  doc_control: { ...NONE, docControl: true, viewCardDetail: true },
   engineer: {
     ...NONE,
     upload: true,
@@ -88,13 +100,22 @@ export const PERMS: Record<Role, RolePerms> = {
     viewMetrics: true,
     viewCardDetail: true,
   },
-  reviewer: { ...NONE, qualityReview: true, viewMetrics: true, viewCardDetail: true },
+  reviewer: { ...NONE, reviewCard: true, viewMetrics: true, viewCardDetail: true },
+  quality: { ...NONE, qualityReview: true, viewMetrics: true, viewCardDetail: true },
   approver: { ...NONE, approveLock: true, exportCard: true, viewMetrics: true, viewCardDetail: true },
   guest: { ...NONE },
 };
 
 export function isRole(v: string): v is Role {
-  return v === 'sales' || v === 'engineer' || v === 'reviewer' || v === 'approver' || v === 'guest';
+  return (
+    v === 'sales' ||
+    v === 'doc_control' ||
+    v === 'engineer' ||
+    v === 'reviewer' ||
+    v === 'quality' ||
+    v === 'approver' ||
+    v === 'guest'
+  );
 }
 
 /** 账号 id 到角色的兜底映射（ACCOUNTS 里没写第 4 段时用） */
@@ -102,8 +123,10 @@ export function roleFromId(id: string): Role {
   const v = id.trim().toLowerCase();
   if (isRole(v)) return v;
   if (v.startsWith('sales')) return 'sales';
+  if (v.startsWith('doc')) return 'doc_control';
   if (v.startsWith('eng')) return 'engineer';
   if (v.startsWith('rev')) return 'reviewer';
+  if (v.startsWith('qua') || v.startsWith('qc')) return 'quality';
   if (v.startsWith('app')) return 'approver';
   return 'guest';
 }

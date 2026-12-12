@@ -51,6 +51,22 @@ export const STAGES: StageSpec[] = [
   { no: 4, role: 'approver', status: 'pending_approve', passTo: 'locked', label: '主管·发布签审', perm: 'approveLock' },
 ];
 
+/**
+ * 历史三级卡（signoff_scheme = 'three_level'）：010 之前就提交/锁定/在途的卡，
+ * 它们只签过 author → reviewer → approver，按四级重算等于篡改历史证据。
+ * 所以工艺关通过后直接进主管关，中间不留 pending_doc / pending_quality。
+ * 关卡号与库函数 signoff_stage(p_status, p_scheme) 保持一致（2 / 4）。
+ */
+export const THREE_LEVEL_STAGES: StageSpec[] = [
+  { no: 2, role: 'reviewer', status: 'pending_review', passTo: 'pending_approve', label: '工艺·技术可行性（三级历史卡）', perm: 'reviewCard' },
+  { no: 4, role: 'approver', status: 'pending_approve', passTo: 'locked', label: '主管·发布签审', perm: 'approveLock' },
+];
+
+/** 按签审方案取关卡表：库里标 three_level 的走三级，其余一律四级 */
+export function stagesFor(scheme: string | null | undefined): StageSpec[] {
+  return scheme === 'three_level' ? THREE_LEVEL_STAGES : STAGES;
+}
+
 /** 按状态找当前待办关；不在签审流程中返回 null */
 export function stageOfStatus(status: string): StageSpec | null {
   return STAGES.find((s) => s.status === status) ?? null;
@@ -82,6 +98,7 @@ interface CardRow {
   card_no: string;
   card_version: number;
   status: string;
+  signoff_scheme?: string | null;
   blocked_count: number;
   rule_check: unknown;
   similar_cases: unknown;
@@ -101,7 +118,7 @@ const SUBMITTABLE = EDITABLE;
 async function loadCard(db: SupabaseClient, cardId: string): Promise<CardRow> {
   const { data, error } = await db
     .from('process_cards')
-    .select('id, drawing_id, card_no, card_version, status, blocked_count, rule_check, similar_cases')
+    .select('id, drawing_id, card_no, card_version, status, signoff_scheme, blocked_count, rule_check, similar_cases')
     .eq('id', cardId)
     .maybeSingle<CardRow>();
   if (error) throw new SignoffError(500, `读取工序卡失败：${error.message}`);
@@ -282,10 +299,19 @@ export async function signStage(
   decision: 'approve' | 'reject',
   comment?: string
 ) {
-  const stage = STAGES.find((s) => s.role === role);
-  if (!stage) throw new SignoffError(400, `未知签审关卡：${role}`);
-
   const card = await loadCard(db, cardId);
+  // 按卡的签审方案取关卡表：三级历史卡没有文控/质量两关，通过后直接进主管关
+  const stages = stagesFor(card.signoff_scheme);
+  const stage = stages.find((s) => s.role === role);
+  if (!stage) {
+    throw new SignoffError(
+      409,
+      `这张卡按${card.signoff_scheme === 'three_level' ? '三级' : '四级'}签审，没有「${role}」这一关`,
+      card.signoff_scheme === 'three_level'
+        ? '历史三级卡只有工艺复核与主管两关在途；四级流程从新提交的卡开始'
+        : undefined
+    );
+  }
   if (card.status !== stage.status) {
     throw new SignoffError(
       409,
@@ -315,6 +341,15 @@ export async function signStage(
         403,
         `同一张卡不能由同一人连签两关（${actor} 已在「${same.role}」关签过）`,
         '四级签审要求每关由不同岗位签字；演示期请换对应岗位账号'
+      );
+    }
+    // 文控/质量两关必须是提交人以外的人：自己写的工艺自己验版本、自己验检验项，
+    // 等于没验。工艺关允许提交人自校（D2 决策），主管关已被上面的规则挡住同人连签。
+    if (['doc_control', 'quality'].includes(stage.role) && submit.actor === actor) {
+      throw new SignoffError(
+        403,
+        `第 ${stage.no} 关（${stage.label}）不能由提交人 ${actor} 自己签`,
+        '换文控/质量岗位账号来签这一关'
       );
     }
   }
@@ -386,6 +421,7 @@ export function computeLockHash(card: CardRow, steps: Record<string, unknown>[])
       feed_rate: s.feed_rate,
       cut_depth: s.cut_depth,
       cooling: s.cooling,
+      effective_date: s.effective_date,
       unit_time_min: s.unit_time_min,
       setup_time_min: s.setup_time_min,
       inspection_item: s.inspection_item,
@@ -403,7 +439,7 @@ async function buildLockInfo(db: SupabaseClient, cardId: string, _actor: string)
   const { data, error } = await db
     .from('process_steps')
     .select(
-      'seq, step_no, step_name, step_content, equipment, fixture, tool, gauge, spindle_rpm, feed_rate, cut_depth, cooling, unit_time_min, setup_time_min, inspection_item, inspection_method, first_article, patrol_freq, operator'
+      'seq, step_no, step_name, step_content, equipment, fixture, tool, gauge, spindle_rpm, feed_rate, cut_depth, cooling, effective_date, unit_time_min, setup_time_min, inspection_item, inspection_method, first_article, patrol_freq, operator'
     )
     .eq('card_id', cardId)
     .order('seq');

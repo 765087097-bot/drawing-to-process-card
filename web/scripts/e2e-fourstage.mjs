@@ -185,9 +185,9 @@ const skip = await E(`/api/cards/${cardId}/signoff`, {
 });
 ok('反面：文控未签先过工艺 → 409', skip.status === 409, `HTTP ${skip.status} ${skip.body?.message ?? ''}`);
 
-// ---- 7. 文控通过（sales 兼文控） ----
-const sal = await login('sales');
-ok('销售/文控登录', sal.status === 303 && !!sal.cookie, `HTTP ${sal.status}`);
+// ---- 7. 文控通过（独立文控岗，销售不再兼签） ----
+const sal = await login('doc_control');
+ok('文控登录', sal.status === 303 && !!sal.cookie, `HTTP ${sal.status}`);
 const S = api(sal.cookie);
 const doc = await S(`/api/cards/${cardId}/signoff`, {
   method: 'POST',
@@ -209,8 +209,9 @@ const dupSign = await E(`/api/cards/${cardId}/signoff`, {
 });
 ok('反面：工艺员再签质量关 → 403', dupSign.status === 403, `HTTP ${dupSign.status} ${dupSign.body?.message ?? ''}`);
 
-// ---- 10. 质量通过（审核员兼质量） ----
-const rvl = await login('reviewer');
+// ---- 10. 质量通过（独立质量岗） ----
+const rvl = await login('quality');
+ok('质量登录', rvl.status === 303 && !!rvl.cookie, `HTTP ${rvl.status}`);
 const R = api(rvl.cookie);
 const qa = await R(`/api/cards/${cardId}/signoff`, {
   method: 'POST',

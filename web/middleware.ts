@@ -63,6 +63,9 @@ function guardByRole(req: NextRequest, role: Role): NextResponse | null {
 async function sessionGate(req: NextRequest, loginPath: '/login' | '/api/auth/lark/login'): Promise<NextResponse> {
   const path = req.nextUrl.pathname;
   if (path.startsWith('/api/auth/') || path.startsWith('/login')) return NextResponse.next();
+  // 健康检查必须免登录：外部监控拿不到会话 cookie，否则永远看不到服务死活。
+  // 该接口只返回 ok/版本/时间，不吐任何业务数据。
+  if (path === '/api/health') return NextResponse.next();
 
   // 本机识别工人（scripts/ocr-worker.mjs）凭 WORKER_KEY 直接调解析与出卡接口。
   // 只放行这两个路径；Vercel 上不配 WORKER_KEY，这条通道等于不存在。
