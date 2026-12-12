@@ -1,0 +1,9 @@
+{
+  "name": "ai-process-card-ops",
+  "private": true,
+  "type": "commonjs",
+  "description": "部署与数据库运维脚本（不属于 Next 应用，web/ 构建不会带上它）",
+  "dependencies": {
+    "pg": "^8.16.3"
+  }
+}
