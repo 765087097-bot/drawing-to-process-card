@@ -81,14 +81,14 @@ export default async function DrawingsSection({
 
   const COLS = 'id, drawing_no, part_name, file_name, status, uploaded_by, uploaded_at';
 
-  // 单页化之后，图纸区的翻页/筛选都落回 / 的锚点，不再整页跳走
+  // 翻页/筛选落回 / 的查询串，左栏按 pathname+查询串高亮对应步骤
   const hrefFor = (p: number) => {
     const sp = new URLSearchParams();
     if (tab.key !== 'all') sp.set('dstatus', tab.key);
     if (term) sp.set('dq', term);
     if (p > 1) sp.set('dpage', String(p));
     const s = sp.toString();
-    return s ? `/?${s}#drawings` : '/#drawings';
+    return s ? `/?${s}` : '/';
   };
 
   let rows: Row[] = [];
@@ -169,7 +169,7 @@ export default async function DrawingsSection({
         </div>
         <div className="flex items-center gap-2">
           {canUpload && (
-            <a href="#upload" className="btn btn-primary">
+            <a href="/upload" className="btn btn-primary">
               上传图纸
             </a>
           )}
@@ -203,7 +203,7 @@ export default async function DrawingsSection({
           </div>
           <p className="text-sm text-muted">还没有图纸。</p>
           {canUpload && (
-            <a href="#upload" className="btn btn-primary mt-4">
+            <a href="/upload" className="btn btn-primary mt-4">
               上传第一张图纸
             </a>
           )}
@@ -224,9 +224,9 @@ export default async function DrawingsSection({
                     href={
                       t.key === 'all'
                         ? term
-                          ? `/?dq=${encodeURIComponent(term)}#drawings`
-                          : '/#drawings'
-                        : `/?dstatus=${t.key}${term ? `&dq=${encodeURIComponent(term)}` : ''}#drawings`
+                          ? `/?dq=${encodeURIComponent(term)}`
+                          : '/'
+                        : `/?dstatus=${t.key}${term ? `&dq=${encodeURIComponent(term)}` : ''}`
                     }
                     className={`rounded-lg px-2.5 py-1 text-[12.5px] transition ${
                       active
@@ -242,7 +242,7 @@ export default async function DrawingsSection({
               })}
             </nav>
 
-            <form action="/#drawings" method="get" className="ml-auto flex items-center gap-2">
+            <form action="/" method="get" className="ml-auto flex items-center gap-2">
               {tab.key !== 'all' && <input type="hidden" name="dstatus" value={tab.key} />}
               <input
                 name="dq"
@@ -254,7 +254,7 @@ export default async function DrawingsSection({
                 搜索
               </button>
               {filtered && (
-                <a href="/#drawings" className="text-[12px] text-slate-400 underline-offset-2 hover:text-ink hover:underline">
+                <a href="/" className="text-[12px] text-slate-400 underline-offset-2 hover:text-ink hover:underline">
                   清除
                 </a>
               )}

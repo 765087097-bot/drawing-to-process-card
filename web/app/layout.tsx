@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { headers } from 'next/headers';
-import NavLink from '@/components/NavLink';
-import { currentRole, uploadEnabled } from '@/lib/env';
+import WorkbenchNav from '@/components/workspace/WorkbenchNav';
+import { currentRole } from '@/lib/env';
 import { authMode } from '@/lib/auth/config';
-import { ROLE_LABEL, can, type Role } from '@/lib/auth/roles';
+import { ROLE_LABEL, type Role } from '@/lib/auth/roles';
+import { workbenchNav } from '@/lib/workspace/nav';
+import { getWorkspaceStats } from '@/lib/workspace/stats';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -22,16 +24,18 @@ const ROLE_STYLE: Record<Role, string> = {
   guest: 'border-slate-200 bg-slate-50 text-slate-600',
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+/** 有左栏导航的工作台主页面（详情页 /drawings、/cards 除外） */
+const WORKBENCH_PATHS = ['/', '/confirm', '/upload', '/metrics', '/corrections', '/desk', '/chat'];
+
+export default async function RootLayout({ children }: { children: React.ReactNode }) {
   // middleware 只在认证通过后才写 x-demo-role；用它判断「已登录」，
   // 避免登录页也顶着一个角色徽章
   const roleHeader = headers().get('x-demo-role');
   const signedIn = Boolean(roleHeader) || authMode() === 'demo';
-  const path = headers().get('x-path') ?? '';
+  const path = headers().get('x-path') ?? '/';
   const role = currentRole();
 
-  // 未登录时只有登录页可见，顶栏与页脚整块让给登录页自己排版，
-  // 避免「工作台/总控台」这类进不去的入口出现在门外。
+  // 未登录时只有登录页可见，顶栏与页脚整块让给登录页自己排版
   if (!signedIn) {
     return (
       <html lang="zh-CN">
@@ -40,11 +44,26 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     );
   }
 
+  const showSidebar = WORKBENCH_PATHS.includes(path);
+  const stats = await getWorkspaceStats();
+  const groups = workbenchNav(role, stats.pending);
+
+  const footer = (
+    <div className="rounded-lg border border-dashed border-line bg-slate-50/60 p-2.5 text-[10.5px] leading-relaxed text-slate-500">
+      <p className="font-medium text-slate-600">口径边界</p>
+      <ul className="mt-1 space-y-0.5">
+        <li>· AI 只出草稿，签审只认登录人；</li>
+        <li>· 图上读不到的值留空标「待核」，不猜；</li>
+        <li>· 工时按《口径 v2》，宽放只乘五类车削。</li>
+      </ul>
+    </div>
+  );
+
   return (
     <html lang="zh-CN">
       <body>
         <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
-          <div className="mx-auto flex max-w-[1400px] items-center gap-5 px-5 py-2.5">
+          <div className="mx-auto flex max-w-[1500px] items-center gap-5 px-5 py-2.5">
             <Link href="/" className="flex shrink-0 items-center gap-2.5">
               <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent text-[13px] font-bold text-white shadow-card">
                 PC
@@ -56,19 +75,16 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 </span>
               </span>
             </Link>
-            {/* 首页用左侧编号分区导航，顶栏再放一遍同样的入口就是重复；
-                其它页面（卡片、打印、深链）保留顶栏导航方便跳回去 */}
-            {path !== '/' && (
-              <nav className="flex min-w-0 items-center gap-1 overflow-x-auto">
-                <NavLink href="/#drawings">图纸</NavLink>
-                {can(role, 'reviewFields') && <NavLink href="/#confirm">待确认</NavLink>}
-                {can(role, 'upload') && uploadEnabled() && <NavLink href="/#upload">上传图纸</NavLink>}
-                {can(role, 'viewMetrics') && <NavLink href="/#metrics">指标看板</NavLink>}
-                {can(role, 'viewMetrics') && <NavLink href="/#ledger">修正台账</NavLink>}
-                <NavLink href="/#desk">总控台</NavLink>
-                {can(role, 'viewCardDetail') && <NavLink href="/#chat">问答</NavLink>}
-              </nav>
+
+            {!showSidebar && (
+              <Link
+                href="/"
+                className="whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm text-slate-600 transition hover:bg-slate-100 hover:text-ink"
+              >
+                ← 返回工作台
+              </Link>
             )}
+
             <div className="ml-auto flex shrink-0 items-center gap-2">
               <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 lg:inline">
                 AI 自动跑到待确认 · 人工拍板后生效
@@ -91,8 +107,21 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
           </div>
         </header>
-        <main className="mx-auto max-w-[1400px] px-5 py-6">{children}</main>
-        <footer className="mx-auto max-w-[1400px] px-5 pb-8 pt-2 text-[11px] text-slate-400">
+
+        <main className="mx-auto max-w-[1500px] px-5 py-6">
+          {showSidebar ? (
+            <div className="grid gap-6 lg:grid-cols-[210px_minmax(0,1fr)]">
+              <div className="lg:sticky lg:top-[72px] lg:h-[calc(100vh-88px)] lg:self-start lg:overflow-y-auto">
+                <WorkbenchNav groups={groups} footer={footer} />
+              </div>
+              <div className="min-w-0">{children}</div>
+            </div>
+          ) : (
+            children
+          )}
+        </main>
+
+        <footer className="mx-auto max-w-[1500px] px-5 pb-8 pt-2 text-[11px] text-slate-400">
           每张工序卡都留有人工签审轨迹：工艺员核对 → 审核员复核 → 主管批准锁定。
         </footer>
       </body>
