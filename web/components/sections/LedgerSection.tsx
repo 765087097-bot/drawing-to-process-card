@@ -117,7 +117,7 @@ export default async function LedgerSection() {
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-xl font-semibold tracking-tight">修正台账</h1>
+        <h1 className="sr-only">修正台账</h1>
         <p className="mt-1 text-xs text-slate-500">
           只统计人工真实改过的字段和工序。没有修改记录时显示“—”，不用 0 冒充准确。
         </p>

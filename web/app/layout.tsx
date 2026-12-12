@@ -130,7 +130,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
                 <div className="hidden min-[720px]:sticky min-[720px]:top-[64px] min-[720px]:block min-[720px]:h-[calc(100vh-76px)] min-[720px]:self-start min-[720px]:overflow-y-auto min-[720px]:pr-1">
                   <WorkbenchRail groups={groups} footer={footer} buildId={buildId} />
                 </div>
-                <div className="min-w-0">{children}</div>
+                <div className="min-w-0 max-w-[1240px]">{children}</div>
               </div>
             </>
           ) : (

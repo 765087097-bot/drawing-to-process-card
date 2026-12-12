@@ -396,7 +396,7 @@ export default async function MetricsSection() {
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-xl font-semibold tracking-tight">指标看板</h1>
+        <h1 className="sr-only">指标看板</h1>
         <p className="mt-1 text-xs text-slate-500">
           只统计数据库中真实存在的记录。所有比率都标了分母；没有样本显示“—”，不把 0 当成结论。
           本次读取：图纸 {drawings.length} / 工序卡 {cards.length} / 工序 {steps.length} / 签审{' '}

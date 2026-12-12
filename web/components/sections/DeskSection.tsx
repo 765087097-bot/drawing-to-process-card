@@ -118,7 +118,7 @@ export default async function DeskSection() {
           <div className="flex items-center gap-2 text-[11px] font-medium uppercase tracking-[0.18em] text-slate-400">
             总控台 · DESK
           </div>
-          <h1 className="mt-1 text-xl font-semibold tracking-tight">规则、参数与运行日志</h1>
+          <h1 className="sr-only">规则、参数与运行日志</h1>
           <p className="mt-1 max-w-3xl text-sm text-muted">
             一条主线：收图 → 识别抽取 → 逐条核对 → 工序卡草稿 → 签审。AI 只出草稿，签审只认登录的人。
           </p>

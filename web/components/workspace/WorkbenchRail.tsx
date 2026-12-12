@@ -69,14 +69,19 @@ export default function WorkbenchRail({
   }, [groups]);
 
   return (
-    <aside className="flex h-full flex-col gap-4">
+    <aside className="flex h-full flex-col gap-3.5">
+      <div className="flex items-center gap-2 px-1">
+        <span className="text-[9.5px] font-semibold uppercase tracking-[0.2em] text-slate-300">Workspace</span>
+        <span className="h-px flex-1 bg-line/70" />
+      </div>
+
       {groups.map((g) => (
         <nav key={g.id} aria-label={g.title}>
           <div className="flex items-center gap-2 px-1">
-            <span className="text-[10px] font-medium uppercase tracking-[0.16em] text-slate-400">{g.title}</span>
-            <span className="h-px flex-1 bg-line" />
+            <span className="text-[10px] font-medium tracking-[0.08em] text-slate-400">{g.title}</span>
+            <span className="h-px flex-1 bg-line/70" />
           </div>
-          <ol className="mt-1.5 space-y-0.5">
+          <ol className="mt-1 space-y-0.5">
             {g.items.map((it) => {
               const on = active === it.id;
               return (
@@ -86,11 +91,14 @@ export default function WorkbenchRail({
                     title={it.hint}
                     aria-current={on ? 'location' : undefined}
                     onClick={() => setActive(it.id)}
-                    className={`flex items-center gap-2 rounded-lg px-2 py-1.5 text-[13px] transition ${
-                      on ? 'bg-brand-soft font-medium text-brand' : 'text-slate-600 hover:bg-slate-100 hover:text-ink'
+                    className={`relative flex items-center gap-2 rounded-lg py-1.5 pl-2 pr-2 text-[12.5px] transition ${
+                      on ? 'bg-white font-medium text-ink shadow-card' : 'text-slate-500 hover:bg-white/70 hover:text-ink'
                     }`}
                   >
-                    <span className={`w-6 shrink-0 tabular-nums text-[11px] ${on ? 'text-brand' : 'text-slate-300'}`}>
+                    {on && <span className="absolute inset-y-1.5 left-0 w-[2.5px] rounded-full bg-brand" aria-hidden />}
+                    <span
+                      className={`w-5 shrink-0 tabular-nums text-[10.5px] ${on ? 'text-brand' : 'text-slate-300'}`}
+                    >
                       {it.num}
                     </span>
                     <span className="min-w-0 flex-1 truncate">{it.label}</span>

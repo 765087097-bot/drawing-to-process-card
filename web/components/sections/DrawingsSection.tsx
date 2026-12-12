@@ -160,11 +160,11 @@ export default async function DrawingsSection({
   const shownTo = Math.min(from + rows.length, total);
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-xl font-semibold tracking-tight">图纸</h1>
-          <p className="mt-1 text-sm text-muted">
+          <h1 className="sr-only">图纸</h1>
+          <p className="text-[12.5px] leading-relaxed text-muted">
             上传后自动识别、出卡、跑规则；只有 AI 拿不准的地方停下来问你。
           </p>
         </div>

@@ -6,8 +6,8 @@ const STEPS = ['上传入库', 'OCR 识别', '字段核对', '生成工序卡', 
 export default function UploadSection() {
   if (!uploadEnabled()) {
     return (
-      <div className="space-y-6">
-        <h1 className="text-xl font-semibold tracking-tight">上传图纸</h1>
+      <div className="space-y-4">
+        <h1 className="sr-only">上传图纸</h1>
         <div className="card border-amber-200 bg-amber-50/50">
           <div className="card-body text-sm">
             <p className="font-medium text-warn">演示版未开放上传与识别</p>
@@ -22,10 +22,10 @@ export default function UploadSection() {
   }
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <div>
-        <h1 className="text-xl font-semibold tracking-tight">上传客户图纸</h1>
-        <p className="mt-1 text-sm text-muted">
+        <h1 className="sr-only">上传客户图纸</h1>
+        <p className="text-[12.5px] leading-relaxed text-muted">
           上传后先入库，识别在下一步触发；识别结果全部带图面坐标证据与置信度，缺值一律留空，不猜。
         </p>
       </div>

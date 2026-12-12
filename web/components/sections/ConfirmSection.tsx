@@ -199,10 +199,10 @@ export default async function ConfirmSection({
   const shownTo = Math.min(from + steps.length, stepTotal);
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-4">
       <div>
-        <h1 className="text-xl font-semibold tracking-tight">待确认</h1>
-        <p className="mt-1 text-sm text-muted">
+        <h1 className="sr-only">待确认</h1>
+        <p className="text-[12.5px] leading-relaxed text-muted">
           识别、抽字段、出卡、规则校验已经自动跑完。这里只剩 AI 拿不准、或规则要求人拍板的部分。
         </p>
       </div>

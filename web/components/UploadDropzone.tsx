@@ -70,29 +70,34 @@ export default function UploadDropzone() {
           if (e.key === 'Enter' || e.key === ' ') inputRef.current?.click();
         }}
         className={[
-          'group relative cursor-pointer overflow-hidden rounded-xl2 border-2 border-dashed px-6 py-14 text-center transition',
+          'group relative cursor-pointer overflow-hidden rounded-xl2 border-2 border-dashed px-6 py-9 text-center transition',
           dragOver
             ? 'border-brand bg-brand-soft shadow-pop'
             : 'border-line bg-white hover:border-brand/40 hover:bg-slate-50/60',
         ].join(' ')}
       >
-        <div
-          className={`mx-auto mb-4 grid h-14 w-14 place-items-center rounded-xl2 transition ${
-            dragOver ? 'bg-brand text-white' : 'bg-brand-soft text-brand group-hover:scale-105'
-          }`}
-        >
-          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7">
-            <path d="M12 16V4m0 0 4 4m-4-4-4 4" strokeLinecap="round" />
-            <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" strokeLinecap="round" />
-          </svg>
+        <div className="flex items-center justify-center gap-3">
+          <div
+            className={`grid h-10 w-10 shrink-0 place-items-center rounded-xl2 transition ${
+              dragOver ? 'bg-brand text-white' : 'bg-brand-soft text-brand group-hover:scale-105'
+            }`}
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
+              <path d="M12 16V4m0 0 4 4m-4-4-4 4" strokeLinecap="round" />
+              <path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3" strokeLinecap="round" />
+            </svg>
+          </div>
+          <div className="text-left">
+            <p className="text-[13.5px] font-medium">
+              {dragOver ? '松手即可上传' : '把客户图纸拖到这里'}
+              <span className="text-muted"> 或 </span>
+              <span className="text-brand underline decoration-brand/30 underline-offset-4">点击选择文件</span>
+            </p>
+            <p className="mt-1 text-[11.5px] text-slate-400">
+              PDF / PNG / JPG / TIFF / WEBP · 单文件 ≤ 50 MB · 可多选 · DWG、DXF 请先转 PDF
+            </p>
+          </div>
         </div>
-        <p className="text-base font-medium">
-          {dragOver ? '松手即可上传' : '把客户图纸拖到这里'}
-          <span className="text-muted"> 或 </span>
-          <span className="text-brand underline decoration-brand/30 underline-offset-4">点击选择文件</span>
-        </p>
-        <p className="mt-2 text-sm text-muted">支持 PDF、PNG、JPG、TIFF、WEBP，单文件不超过 50 MB，可多选</p>
-        <p className="mt-1 text-xs text-slate-400">DWG / DXF 请先另存为 PDF 再上传（浏览器无法渲染，OCR 也不认）</p>
         <input
           ref={inputRef}
           type="file"
