@@ -73,13 +73,20 @@ try {
     Write-Host ("[2/4] 起本地隧道 127.0.0.1:{0} -> {1}" -f $ProxyPort, $chosen)
     $env:CANDIDATE_IP = $chosen
     $env:PROXY_PORT = "$ProxyPort"
-    $proxy = Start-Process -FilePath $node -ArgumentList (Join-Path $PSScriptRoot 'vercel-connect-proxy.cjs') -PassThru -WindowStyle Hidden
+    $proxyScript = Join-Path $PSScriptRoot 'vercel-connect-proxy.cjs'
+    # 路径含空格，Start-Process 不会自动加引号，必须自己包
+    $proxyLog = Join-Path $env:TEMP 'vercel-proxy.log'
+    $proxy = Start-Process -FilePath $node -ArgumentList "`"$proxyScript`"" -PassThru -WindowStyle Hidden `
+      -RedirectStandardOutput $proxyLog -RedirectStandardError "$proxyLog.err"
     $ready = $false
     foreach ($i in 1..20) {
       Start-Sleep -Milliseconds 400
       if (Get-NetTCPConnection -State Listen -LocalPort $ProxyPort -ErrorAction SilentlyContinue) { $ready = $true; break }
     }
-    if (-not $ready) { throw "隧道没起来（端口 $ProxyPort 被占？）" }
+    if (-not $ready) {
+      $why = @(Get-Content "$proxyLog.err" -ErrorAction SilentlyContinue) -join ' / '
+      throw "隧道没起来（端口 $ProxyPort 被占？）：$why"
+    }
     $env:HTTPS_PROXY = "http://127.0.0.1:$ProxyPort"
     $env:HTTP_PROXY = $env:HTTPS_PROXY
   } else {
