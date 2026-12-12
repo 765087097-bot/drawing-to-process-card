@@ -10,7 +10,7 @@ import { supabaseAdmin } from '@/lib/supabase/server';
  */
 
 export type AiProvider = 'deepseek' | 'paddleocr' | 'vlm' | 'local_rule' | 'bailian';
-export type AiTask = 'ocr' | 'extract' | 'judge' | 'generate' | 'validate' | 'embed';
+export type AiTask = 'ocr' | 'extract' | 'judge' | 'generate' | 'validate' | 'embed' | 'chat';
 export type AiStatus = 'success' | 'error' | 'timeout' | 'rate_limited';
 
 export interface AiLogInput {

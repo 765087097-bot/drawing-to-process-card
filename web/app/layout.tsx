@@ -62,6 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               {can(role, 'upload') && uploadEnabled() && <NavLink href="/upload">上传图纸</NavLink>}
               {can(role, 'viewMetrics') && <NavLink href="/metrics">指标看板</NavLink>}
               {can(role, 'viewMetrics') && <NavLink href="/corrections">修正台账</NavLink>}
+              {can(role, 'viewCardDetail') && <NavLink href="/chat">问答</NavLink>}
             </nav>
             <div className="ml-auto flex shrink-0 items-center gap-2">
               <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 lg:inline">

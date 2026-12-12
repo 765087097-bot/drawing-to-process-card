@@ -269,6 +269,17 @@ export default async function CardPage({ params }: { params: { id: string } }) {
           <Link href={`/drawings/${d.id}/clarify`} className="text-brand hover:underline">
             客户澄清清单
           </Link>
+          {card && (
+            <>
+              {' · '}
+              <Link
+                href={`/chat?cardId=${card.id}&drawingId=${d.id}`}
+                className="text-brand hover:underline"
+              >
+                问问这张卡
+              </Link>
+            </>
+          )}
         </p>
       </div>
 
