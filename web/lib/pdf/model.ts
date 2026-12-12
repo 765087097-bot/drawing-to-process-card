@@ -104,7 +104,9 @@ export function buildModel(input: PdfCardInput): PdfModel {
     approver: dash(card.confirmed_by),
     steps: modelSteps,
     author: signoffOf(sortedSignoffs, 'author', 'submit'),
+    docChecked: signoffOf(sortedSignoffs, 'doc_control', 'approve'),
     reviewer: signoffOf(sortedSignoffs, 'reviewer', 'approve'),
+    qualityChecked: signoffOf(sortedSignoffs, 'quality', 'approve'),
     approverSign: signoffOf(sortedSignoffs, 'approver', 'approve'),
     hash: s(card.lock_hash),
   };

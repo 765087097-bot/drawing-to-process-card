@@ -8,7 +8,8 @@ import { loadEquipment } from '@/lib/process/equipment-ledger.mjs';
 import SignoffPanel from '@/components/SignoffPanel';
 import RuleAckPanel from '@/components/RuleAckPanel';
 import { supabaseAdmin } from '@/lib/supabase/server';
-import { currentUser } from '@/lib/env';
+import { currentRole, currentUser } from '@/lib/env';
+import { PERMS } from '@/lib/auth/roles';
 import { fieldSetHash, type FingerprintField } from '@/lib/process/field-set';
 
 export const dynamic = 'force-dynamic';
@@ -18,8 +19,10 @@ const CARD_STATUS: Record<string, string> = {
   generating: '生成中',
   generated: 'AI 草稿（待工艺员确认）',
   editing: '编辑中（待提交）',
-  pending_review: '待审核',
-  pending_approve: '待批准',
+  pending_doc: '待文控（图纸/版本）',
+  pending_review: '待工艺审核',
+  pending_quality: '待质量审核',
+  pending_approve: '待主管批准',
   approved: '已批准',
   locked: '已锁定（可下发）',
   exported: '已导出',
@@ -453,6 +456,7 @@ export default async function CardPage({ params }: { params: { id: string } }) {
                   : null
               }
               changeReason={card.change_reason}
+              perms={PERMS[currentRole()] as unknown as Record<string, boolean>}
             />
           )}
 
@@ -488,7 +492,7 @@ export default async function CardPage({ params }: { params: { id: string } }) {
             <p className="font-medium">这是 AI 草稿，不是可执行工艺文件。</p>
             <p className="mt-1">
               有依据只说明“这句话能追溯到图纸字段或历史卡”，不代表工序参数、设备、工时已经过工艺验证。
-              工艺员需在工序表逐条确认后提交，经审核、主管批准并锁定，才可下发。
+              工艺员需在工序表逐条确认后提交，经文控、工艺、质量、主管四关签字并锁定，才可下发。
             </p>
           </div>
 
@@ -503,7 +507,7 @@ export default async function CardPage({ params }: { params: { id: string } }) {
                   ? 'bg-emerald-50 text-emerald-700'
                   : v.status === 'rejected'
                     ? 'bg-rose-50 text-rose-700'
-                    : ['pending_review', 'pending_approve'].includes(v.status)
+                    : ['pending_doc', 'pending_review', 'pending_quality', 'pending_approve'].includes(v.status)
                       ? 'bg-amber-50 text-amber-700'
                       : 'bg-slate-100 text-slate-600';
                 return (

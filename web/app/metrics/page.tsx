@@ -260,8 +260,9 @@ export default async function MetricsPage() {
   const cardByStatus = countBy(cards, (c) => c.status);
   const lockedCards = ['locked', 'exported'].reduce((n, s) => n + (cardByStatus.get(s) ?? 0), 0);
   const revisionCards = cards.filter((c) => c.supersedes_card_id !== null).length;
-  const pendingCards =
-    (cardByStatus.get('pending_review') ?? 0) + (cardByStatus.get('pending_approve') ?? 0);
+  // 在签审流程里的卡：四关任一档都算“待签”，别只数最后两档（四级签审后前两档会一直是 0）
+  const SIGNOFF_STATUSES = ['pending_doc', 'pending_review', 'pending_quality', 'pending_approve'];
+  const pendingCards = SIGNOFF_STATUSES.reduce((n, s) => n + (cardByStatus.get(s) ?? 0), 0);
 
   // 每个图纸取最新一版，用于规则统计，避免旧版本重复计数
   const sortedCards = [...cards].sort((a, b) => (a.created_at < b.created_at ? 1 : -1));
@@ -332,7 +333,9 @@ export default async function MetricsPage() {
   // ---------- 签审 ----------
   const submits = signoffs.filter((s) => s.action === 'submit').length;
   const rejects = signoffs.filter((s) => s.action === 'reject').length;
+  const docControlApproves = signoffs.filter((s) => s.role === 'doc_control' && s.action === 'approve').length;
   const reviewerApproves = signoffs.filter((s) => s.role === 'reviewer' && s.action === 'approve').length;
+  const qualityApproves = signoffs.filter((s) => s.role === 'quality' && s.action === 'approve').length;
   const approverApproves = signoffs.filter((s) => s.role === 'approver' && s.action === 'approve').length;
   const authorSubmits = signoffs.filter((s) => s.role === 'author' && s.action === 'submit').length;
 
@@ -574,14 +577,17 @@ export default async function MetricsPage() {
           <div className="rounded-lg border border-line bg-white p-4 text-sm">
             <p className="font-medium">当前签审负载</p>
             <ul className="mt-2 space-y-1 text-slate-600">
-              <li>待审核：{cardByStatus.get('pending_review') ?? 0} 张</li>
+              <li>待文控：{cardByStatus.get('pending_doc') ?? 0} 张</li>
+              <li>待工艺审核：{cardByStatus.get('pending_review') ?? 0} 张</li>
+              <li>待质量审核：{cardByStatus.get('pending_quality') ?? 0} 张</li>
               <li>待批准：{cardByStatus.get('pending_approve') ?? 0} 张</li>
               <li>已驳回待修改：{cardByStatus.get('rejected') ?? 0} 张</li>
               <li>已锁定/已导出：{lockedCards} 张</li>
             </ul>
             <p className="mt-3 text-xs text-slate-500">
-              签审记录：提交 {authorSubmits} 次、审核通过 {reviewerApproves} 次、主管批准{' '}
-              {approverApproves} 次、驳回 {rejects} 次。
+              签审记录：提交 {authorSubmits} 次、文控通过 {docControlApproves} 次、工艺通过{' '}
+              {reviewerApproves} 次、质量通过 {qualityApproves} 次、主管批准 {approverApproves} 次、驳回{' '}
+              {rejects} 次。
             </p>
           </div>
         </div>

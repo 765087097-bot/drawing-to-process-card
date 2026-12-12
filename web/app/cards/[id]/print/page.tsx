@@ -37,7 +37,7 @@ export default async function PrintCardPage({ params }: { params: { id: string }
     return (
       <div className="rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
         <p className="font-medium">当前状态「{card.status}」不能打印。</p>
-        <p className="mt-1">必须先完成三级签审并锁定，避免把未生效草稿带到车间。</p>
+        <p className="mt-1">必须先完成四级签审（文控 / 工艺 / 质量 / 主管）并锁定，避免把未生效草稿带到车间。</p>
         <Link href={`/drawings/${card.drawing_id}/card`} className="mt-3 inline-block text-brand underline">
           返回工序卡
         </Link>
@@ -137,10 +137,12 @@ export default async function PrintCardPage({ params }: { params: { id: string }
         </tbody>
       </table>
 
-      <div className="mt-6 grid grid-cols-3 gap-6 text-xs">
+      <div className="mt-6 grid grid-cols-5 gap-4 text-xs">
         {[
           { label: '工艺员', s: actor('author', 'submit') },
-          { label: '审核', s: actor('reviewer', 'approve') },
+          { label: '文控', s: actor('doc_control', 'approve') },
+          { label: '工艺审核', s: actor('reviewer', 'approve') },
+          { label: '质量审核', s: actor('quality', 'approve') },
           { label: '主管批准', s: actor('approver', 'approve') },
         ].map((x) => (
           <div key={x.label} className="border-t border-slate-500 pt-2">

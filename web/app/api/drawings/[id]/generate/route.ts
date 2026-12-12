@@ -29,7 +29,17 @@ const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 /** 允许自动重建的卡状态：一旦进入编辑/签审/锁定，就不能被重新生成覆盖 */
 const REPLACEABLE = ['generating', 'generated', 'rejected'];
-const FINAL = ['draft', 'editing', 'pending_review', 'pending_approve', 'approved', 'locked', 'exported'];
+const FINAL = [
+  'draft',
+  'editing',
+  'pending_doc',
+  'pending_review',
+  'pending_quality',
+  'pending_approve',
+  'approved',
+  'locked',
+  'exported',
+];
 
 function fail(status: number, message: string, hint?: string) {
   return NextResponse.json({ ok: false, message, hint }, { status });

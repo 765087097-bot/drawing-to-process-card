@@ -160,7 +160,7 @@ const STATIC_LABELS = `
 机械加工工序卡 工序卡号 版本 图纸号 零件名称 材料 数量 图纸版本 规则校验 阻断 提醒
 表面处理 热处理 锁定时间 批准人 工序号 工序名称 / 内容 设备 / 夹具 / 刀具 / 量具 参数 工时 检验
 设备： 夹具： 刀具： 量具： 转速： rpm 进给： mm/r 切深： mm 冷却：
-单件： min 准备： 首件： 巡检： 工艺员 审核 主管批准 签字：
+单件： min 准备： 首件： 巡检： 工艺员 文控 工艺审核 质量审核 主管批准 签字：
 内容哈希（SHA-256）： 锁定后任何改动都会导致导出校验失败。 是 否 第 页 共 页
 `;
 
@@ -292,10 +292,12 @@ function drawMeta(page: PDFPage, model: PdfModel, yTop: number, font: PDFFont): 
 function drawSignoff(page: PDFPage, model: PdfModel, yTop: number, font: PDFFont): number {
   const cols = [
     { label: '工艺员', s: model.author },
-    { label: '审核', s: model.reviewer },
+    { label: '文控', s: model.docChecked },
+    { label: '工艺审核', s: model.reviewer },
+    { label: '质量审核', s: model.qualityChecked },
     { label: '主管批准', s: model.approverSign },
   ];
-  const colW = CONTENT_W / 3;
+  const colW = CONTENT_W / cols.length;
   let x = MARGIN;
   for (const c of cols) {
     page.drawLine({

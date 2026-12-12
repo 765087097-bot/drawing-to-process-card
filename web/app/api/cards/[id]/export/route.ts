@@ -55,14 +55,14 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
       return NextResponse.json(
         {
           ok: false,
-          message: `卡片状态「${card.status}」不能导出 PDF，必须先完成三级签审并锁定`,
-          hint: '请先完成工艺员提交、审核、主管批准三级签审，卡片锁定后再导出',
+          message: `卡片状态「${card.status}」不能导出 PDF，必须先完成四级签审并锁定`,
+          hint: '请先完成工艺员提交、文控、工艺审核、质量审核、主管批准，卡片锁定后再导出',
         },
         { status: 403 }
       );
     }
     return NextResponse.json(
-      { ok: false, message: `卡片状态「${card.status}」不能导出，必须先完成三级签审并锁定` },
+      { ok: false, message: `卡片状态「${card.status}」不能导出，必须先完成四级签审并锁定` },
       { status: 409 }
     );
   }
@@ -121,7 +121,9 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
     (signoffs ?? []).find((s) => s.role === role && s.action === action);
 
   const submit = latest('author', 'submit');
+  const docChecked = latest('doc_control', 'approve');
   const reviewed = latest('reviewer', 'approve');
+  const qualityChecked = latest('quality', 'approve');
   const approved = latest('approver', 'approve');
 
   const meta: [string, unknown][] = [
@@ -136,7 +138,9 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
     ['热处理', fieldMap.get('heat_treatment') ?? ''],
     ['规则校验', `阻断 ${card.blocked_count} / 提醒 ${card.warn_count}`],
     ['工艺员', submit ? `${submit.actor}（${submit.created_at}）` : ''],
-    ['审核', reviewed ? `${reviewed.actor}（${reviewed.created_at}）` : ''],
+    ['文控', docChecked ? `${docChecked.actor}（${docChecked.created_at}）` : ''],
+    ['工艺审核', reviewed ? `${reviewed.actor}（${reviewed.created_at}）` : ''],
+    ['质量审核', qualityChecked ? `${qualityChecked.actor}（${qualityChecked.created_at}）` : ''],
     ['主管批准', approved ? `${approved.actor}（${approved.created_at}）` : ''],
     ['锁定时间', card.locked_at ?? ''],
     ['内容哈希', card.lock_hash],
@@ -186,7 +190,7 @@ export async function GET(req: NextRequest, { params }: { params: { id: string }
     s.basis,
   ]);
 
-  const note = '本文件由系统导出。AI 只生成草稿，内容经工艺员确认、审核、主管批准后锁定。';
+  const note = '本文件由系统导出。AI 只生成草稿，内容经工艺员确认、文控/工艺/质量/主管四级签审后锁定。';
 
   let body: Blob | string;
   let contentType: string;

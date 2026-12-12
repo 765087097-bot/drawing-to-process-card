@@ -57,7 +57,11 @@ export interface PdfModel {
   approver: string;
   steps: PdfStepCell[];
   author: PdfSignoff | null;
+  /** 第 1 关 文控（可能为空：四级签审上线前锁定的老卡没有这一签） */
+  docChecked: PdfSignoff | null;
   reviewer: PdfSignoff | null;
+  /** 第 3 关 质量 */
+  qualityChecked: PdfSignoff | null;
   approverSign: PdfSignoff | null;
   hash: string;
 }

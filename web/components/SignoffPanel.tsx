@@ -4,11 +4,11 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 
 /**
- * 三级签审面板：工艺员提交 → 审核通过 → 主管批准并锁定。
- * 驳回必须写理由；锁定后只能通过“改版”新建版本，旧版永远保留。
+ * 四级签审面板（D2 口径）：工艺员提交 → 文控 → 工艺 → 质量 → 主管批准并锁定。
  *
- * 注意：演示期没有接入 SSO，签字人取输入框（默认 DEMO_USER）。
- * 服务端只校验角色/动作/轮次和“提交人≠审核人≠批准人”，不校验真实身份。
+ * 驳回必须写理由；锁定后只能通过“改版”新建版本，旧版永远保留。
+ * 每个关卡只对具备对应权限的登录角色显示操作按钮，服务端仍会二次校验
+ * （接口按 STAGES 表里的 perm 查权限矩阵，页面隐藏只是少一次 403）。
  */
 
 interface Signoff {
@@ -20,13 +20,36 @@ interface Signoff {
   created_at: string;
 }
 
-const ROLE: Record<string, string> = { author: '工艺员', reviewer: '审核', approver: '主管' };
+/** 关卡顺序与库里 signoff_stage() 一致；status 是该关处理的状态 */
+const STAGES = [
+  { no: 1, role: 'doc_control', status: 'pending_doc', label: '文控', hint: '图纸号 / 版本 / 材料口径对得上客户图', perm: 'docControl' },
+  { no: 2, role: 'reviewer', status: 'pending_review', label: '工艺', hint: '工序、设备、参数、工时是否可执行', perm: 'reviewCard' },
+  { no: 3, role: 'quality', status: 'pending_quality', label: '质量', hint: '关键特性、检验项与检验方式是否覆盖', perm: 'qualityReview' },
+  { no: 4, role: 'approver', status: 'pending_approve', label: '主管', hint: '批准即锁定，锁定后只能改版', perm: 'approveLock' },
+] as const;
+
+const ROLE: Record<string, string> = {
+  author: '工艺员提交',
+  doc_control: '文控',
+  reviewer: '工艺',
+  quality: '质量',
+  approver: '主管',
+};
 const ACTION: Record<string, string> = {
   submit: '提交',
   approve: '通过',
   reject: '驳回',
   revoke: '撤回',
 };
+
+const PERM_LABEL: Record<string, string> = {
+  docControl: '销售/文控',
+  reviewCard: '工艺员',
+  qualityReview: '审核员/质量',
+  approveLock: '主管',
+};
+
+type Perms = Record<string, boolean>;
 
 export default function SignoffPanel({
   cardId,
@@ -44,6 +67,7 @@ export default function SignoffPanel({
   confirmedBy,
   supersedes,
   changeReason,
+  perms,
 }: {
   cardId: string;
   cardNo: string;
@@ -60,6 +84,8 @@ export default function SignoffPanel({
   confirmedBy: string | null;
   supersedes: { card_no: string; card_version: number } | null;
   changeReason: string | null;
+  /** 当前登录角色的权限键（由页面从 roles.ts 取），用于显示属于本人的那一关 */
+  perms: Perms;
 }) {
   const router = useRouter();
   const [actor, setActor] = useState(actorDefault);
@@ -69,15 +95,15 @@ export default function SignoffPanel({
   const [error, setError] = useState<string | null>(null);
   const [notice, setNotice] = useState<string | null>(null);
 
-  const submitted = ['pending_review', 'pending_approve', 'locked', 'exported'].includes(status);
-  const reviewed = ['pending_approve', 'locked', 'exported'].includes(status);
+  const editableStatus = ['draft', 'generated', 'editing', 'rejected'];
   const locked = ['locked', 'exported'].includes(status);
-  const canSubmit = ['draft', 'generated', 'editing', 'rejected'].includes(status);
-  const canReview = status === 'pending_review';
-  const canApprove = status === 'pending_approve';
-  const canRevise = locked;
+  const canSubmit = editableStatus.includes(status) && !!perms.submit;
+  // 当前待办的关：status 命中哪一关，就是哪一关要处理
+  const current = STAGES.find((s) => s.status === status) ?? null;
+  const canActHere = !!current && !!perms[current.perm];
+  const doneUpTo = STAGES.filter((s) => signoffs.some((x) => x.role === s.role && x.action === 'approve'));
 
-  async function act(role: 'author' | 'reviewer' | 'approver', action: 'submit' | 'approve' | 'reject') {
+  async function act(role: string, action: 'submit' | 'approve' | 'reject') {
     setBusy(`${role}-${action}`);
     setError(null);
     setNotice(null);
@@ -90,7 +116,7 @@ export default function SignoffPanel({
       const j = await res.json();
       if (!res.ok || !j.ok) throw new Error(j.hint ? `${j.message}（${j.hint}）` : j.message);
       setComment('');
-      setNotice(`${ROLE[role]}${ACTION[action]}成功`);
+      setNotice(`${ROLE[role] ?? role}${ACTION[action] ?? action}成功`);
       router.refresh();
     } catch (e) {
       setError((e as Error).message);
@@ -187,12 +213,15 @@ export default function SignoffPanel({
   return (
     <div className="rounded-lg border border-line bg-white p-4">
       <div className="flex flex-wrap items-center justify-between gap-2">
-        <h2 className="text-base font-semibold">三级签审</h2>
+        <h2 className="text-base font-semibold">四级签审</h2>
         <div className="flex flex-wrap items-center gap-1 text-xs">
           {[
-            { label: '工艺员提交', done: submitted, active: canSubmit },
-            { label: '审核', done: reviewed, active: canReview },
-            { label: '主管批准/锁定', done: locked, active: canApprove },
+            { label: '工艺员提交', done: signoffs.some((s) => s.role === 'author' && s.action === 'submit'), active: editableStatus.includes(status) },
+            ...STAGES.map((s) => ({
+              label: s.label,
+              done: doneUpTo.some((d) => d.role === s.role),
+              active: s.status === status,
+            })),
           ].map((s, i) => (
             <span
               key={s.label}
@@ -211,9 +240,18 @@ export default function SignoffPanel({
         </div>
       </div>
 
+      {current && !locked && (
+        <p className="mt-2 rounded bg-slate-50 px-2 py-1.5 text-xs text-slate-600">
+          当前停在第 {current.no} 关「{current.label}」：{current.hint}。
+          {canActHere
+            ? ' 你的岗位可以处理这一关。'
+            : ` 需要「${PERM_LABEL[current.perm]}」岗位账号登录才能签这一关。`}
+        </p>
+      )}
+
       <div className="mt-3 grid gap-2 sm:grid-cols-[180px_1fr] sm:items-start">
         <label className="text-xs text-slate-600">
-          签字人（演示期手填）
+          签字人（取登录身份，此处仅显示）
           <input
             value={actor}
             onChange={(e) => setActor(e.target.value)}
@@ -252,49 +290,33 @@ export default function SignoffPanel({
               disabled={!!submitBlocked || busy !== null}
               className="rounded bg-brand px-3 py-1.5 text-xs font-medium text-white disabled:opacity-50"
             >
-              {busy === 'author-submit' ? '提交中…' : '提交审核'}
+              {busy === 'author-submit' ? '提交中…' : '提交（进入文控关）'}
             </button>
             {submitBlocked && <span className="text-xs text-rose-700">{submitBlocked}</span>}
           </>
         )}
 
-        {canReview && (
+        {current && canActHere && (
           <>
             <button
-              onClick={() => act('reviewer', 'approve')}
+              onClick={() => act(current.role, 'approve')}
               disabled={busy !== null}
               className="rounded bg-brand px-3 py-1.5 text-xs font-medium text-white disabled:opacity-50"
             >
-              {busy === 'reviewer-approve' ? '处理中…' : '审核通过'}
+              {busy === `${current.role}-approve`
+                ? '处理中…'
+                : current.role === 'approver'
+                  ? '批准并锁定'
+                  : `${current.label}通过`}
             </button>
             <button
-              onClick={() => act('reviewer', 'reject')}
+              onClick={() => act(current.role, 'reject')}
               disabled={busy !== null}
               className="rounded border border-rose-300 px-3 py-1.5 text-xs font-medium text-rose-700 disabled:opacity-50"
             >
               驳回
             </button>
-            <span className="text-xs text-slate-500">审核人不能与提交人相同</span>
-          </>
-        )}
-
-        {canApprove && (
-          <>
-            <button
-              onClick={() => act('approver', 'approve')}
-              disabled={busy !== null}
-              className="rounded bg-brand px-3 py-1.5 text-xs font-medium text-white disabled:opacity-50"
-            >
-              {busy === 'approver-approve' ? '处理中…' : '批准并锁定'}
-            </button>
-            <button
-              onClick={() => act('approver', 'reject')}
-              disabled={busy !== null}
-              className="rounded border border-rose-300 px-3 py-1.5 text-xs font-medium text-rose-700 disabled:opacity-50"
-            >
-              驳回
-            </button>
-            <span className="text-xs text-slate-500">批准人不能与审核人相同</span>
+            <span className="text-xs text-slate-500">同一张卡同一轮次，一个人只能签一关</span>
           </>
         )}
 
@@ -338,7 +360,7 @@ export default function SignoffPanel({
         </p>
       )}
 
-      {canRevise && (
+      {locked && (
         <div className="mt-3 rounded border border-amber-200 bg-amber-50 p-3">
           <p className="text-xs font-medium text-amber-900">
             已锁定的卡不能直接修改。需要变更时新建下一版，旧版继续保留并保持锁定。

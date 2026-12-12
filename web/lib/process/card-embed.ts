@@ -45,7 +45,16 @@ interface DbFieldLite {
 }
 
 /** 只允许对"已经能代表历史经验"的卡建向量：草稿阶段内容还会变，提前入池会污染检索 */
-const EMBEDDABLE = ['confirmed', 'pending_approve', 'approved', 'locked', 'exported'];
+const EMBEDDABLE = [
+  'confirmed',
+  'pending_doc',
+  'pending_review',
+  'pending_quality',
+  'pending_approve',
+  'approved',
+  'locked',
+  'exported',
+];
 
 export async function embedCardById(
   db: SupabaseClient,

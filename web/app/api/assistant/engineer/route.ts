@@ -237,7 +237,7 @@ export async function POST(req: NextRequest) {
       try {
         const r = await submitCard(db, card.id, actor, '指令助手按工艺员口径整理后提交');
         item.submitted = true;
-        item.status = (r as { status?: string })?.status ?? 'pending_review';
+        item.status = (r as { status?: string })?.status ?? 'pending_doc';
       } catch (e) {
         const msg = e instanceof SignoffError ? e.message : e instanceof Error ? e.message : String(e);
         item.submitError = msg;

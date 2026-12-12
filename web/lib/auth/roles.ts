@@ -6,11 +6,15 @@
  * 才不会出现"页面藏了、接口还能调"的缝。
  *
  * 角色口径（制造业常规，可按实际调整）：
- *   sales    销售员  —— 录客户图纸、跟进度；不碰工艺内容
- *   engineer 工艺员  —— 识别、核对、出卡、改工序、提交审核
- *   reviewer 审核员  —— 只看成品卡、做审核（通过/退回）；不能改工序
+ *   sales    销售员  —— 录客户图纸、跟进度；另兼**文控**（客户图纸与版本有效性）
+ *   engineer 工艺员  —— 识别、核对、出卡、改工序、提交审核；兼**工艺关**自校
+ *   reviewer 审核员  —— **质量关**：关键特性、检验项与检验方式
  *   approver 主管    —— 终审批准与锁定、导出；不做日常编辑
  *   guest    访客    —— 飞书登录未分配角色的兜底，只能看首页列表
+ *
+ * D2 四级签审（文控 / 工艺 / 质量 / 主管）与上面四个岗位的对应关系写在
+ * lib/process/signoff.ts 的 STAGES 表里：每关声明自己需要哪个权限键，
+ * 这里只负责"哪个岗位有哪个权限键"。改岗位分工只改这张表，不动流程代码。
  */
 
 export type Role = 'sales' | 'engineer' | 'reviewer' | 'approver' | 'guest';
@@ -36,9 +40,13 @@ export interface RolePerms {
   editCard: boolean;
   /** 提交给审核 */
   submit: boolean;
-  /** 审核通过/退回 */
+  /** 第 1 关 文控：图纸号/版本有效性 */
+  docControl: boolean;
+  /** 第 2 关 工艺：工序与参数（通过/退回） */
   reviewCard: boolean;
-  /** 终审批准并锁定 */
+  /** 第 3 关 质量：关键特性与检验（通过/退回） */
+  qualityReview: boolean;
+  /** 第 4 关 主管：终审批准并锁定 */
   approveLock: boolean;
   /** 导出 xlsx/pdf */
   exportCard: boolean;
@@ -55,7 +63,9 @@ const NONE: RolePerms = {
   generate: false,
   editCard: false,
   submit: false,
+  docControl: false,
   reviewCard: false,
+  qualityReview: false,
   approveLock: false,
   exportCard: false,
   viewMetrics: false,
@@ -63,7 +73,8 @@ const NONE: RolePerms = {
 };
 
 export const PERMS: Record<Role, RolePerms> = {
-  sales: { ...NONE, upload: true, parse: true },
+  // 销售兼文控：能看卡（只看图号/版本是否对得上），不能改工序、不能提交
+  sales: { ...NONE, upload: true, parse: true, docControl: true, viewCardDetail: true },
   engineer: {
     ...NONE,
     upload: true,
@@ -72,11 +83,12 @@ export const PERMS: Record<Role, RolePerms> = {
     generate: true,
     editCard: true,
     submit: true,
+    reviewCard: true,
     exportCard: true,
     viewMetrics: true,
     viewCardDetail: true,
   },
-  reviewer: { ...NONE, reviewCard: true, viewMetrics: true, viewCardDetail: true },
+  reviewer: { ...NONE, qualityReview: true, viewMetrics: true, viewCardDetail: true },
   approver: { ...NONE, approveLock: true, exportCard: true, viewMetrics: true, viewCardDetail: true },
   guest: { ...NONE },
 };
