@@ -1,12 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { headers } from 'next/headers';
-import WorkbenchRail from '@/components/workspace/WorkbenchRail';
 import { currentRole } from '@/lib/env';
 import { authMode } from '@/lib/auth/config';
 import { ROLE_LABEL, type Role } from '@/lib/auth/roles';
-import { workbenchRail } from '@/lib/workspace/nav';
-import { getWorkspaceStats } from '@/lib/workspace/stats';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -41,28 +38,14 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     );
   }
 
-  // 工作台只有一张台面（/）；详情页（图纸核对、工序卡、打印）单独排版
+  // 工作台只有一张台面（/）：整屏三栏，屏内不滚；详情页单独排版
   const onWorkbench = path === '/';
-  const stats = await getWorkspaceStats();
-  const groups = workbenchRail(role, stats.pending);
-  const buildId = (process.env.NEXT_PUBLIC_BUILD_ID ?? 'dev').toString().slice(0, 12);
-
-  const footer = (
-    <div className="rounded-lg border border-dashed border-line bg-slate-50/60 p-2.5 text-[10.5px] leading-relaxed text-slate-500">
-      <p className="font-medium text-slate-600">口径边界</p>
-      <ul className="mt-1 space-y-0.5">
-        <li>· AI 只出草稿，签审只认登录人；</li>
-        <li>· 图上读不到的值留空标「待核」，不猜；</li>
-        <li>· 工时按《口径 v2》，宽放只乘五类车削。</li>
-      </ul>
-    </div>
-  );
 
   return (
     <html lang="zh-CN">
-      <body>
-        <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
-          <div className="mx-auto flex max-w-[1560px] items-center gap-5 px-5 py-2.5">
+      <body className={onWorkbench ? 'overflow-hidden' : undefined}>
+        <header className="z-40 flex h-[53px] shrink-0 items-center border-b border-line bg-white/90 backdrop-blur">
+          <div className="mx-auto flex w-full max-w-[1720px] items-center gap-4 px-4">
             <Link href="/" className="flex shrink-0 items-center gap-2.5">
               <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent text-[13px] font-bold text-white shadow-card">
                 PC
@@ -85,7 +68,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
             )}
 
             <div className="ml-auto flex shrink-0 items-center gap-2">
-              <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 lg:inline">
+              <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 xl:inline">
                 AI 自动跑到待确认 · 人工拍板后生效
               </span>
               {signedIn && (
@@ -107,40 +90,18 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </div>
         </header>
 
-        <main className="mx-auto max-w-[1560px] px-5 py-5">
-          {onWorkbench ? (
-            <>
-              {/* 窄窗口：左栏改成一排横向目录，别占掉整屏高度 */}
-              <div className="-mx-1 mb-3 overflow-x-auto min-[720px]:hidden">
-                <div className="flex gap-1.5 px-1">
-                  {groups.flatMap((g) => g.items).map((it) => (
-                    <a
-                      key={it.id}
-                      href={`#${it.id}`}
-                      className="whitespace-nowrap rounded-full border border-line bg-white px-3 py-1 text-[12px] text-slate-600"
-                    >
-                      <span className="mr-1 tabular-nums text-slate-300">{it.num}</span>
-                      {it.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
-
-              <div className="min-[720px]:grid min-[720px]:grid-cols-[168px_minmax(0,1fr)] min-[720px]:gap-5 xl:grid-cols-[206px_minmax(0,1fr)] xl:gap-6">
-                <div className="hidden min-[720px]:sticky min-[720px]:top-[64px] min-[720px]:block min-[720px]:h-[calc(100vh-76px)] min-[720px]:self-start min-[720px]:overflow-y-auto min-[720px]:pr-1">
-                  <WorkbenchRail groups={groups} footer={footer} buildId={buildId} />
-                </div>
-                <div className="min-w-0 max-w-[1240px]">{children}</div>
-              </div>
-            </>
-          ) : (
-            children
-          )}
-        </main>
-
-        <footer className="mx-auto max-w-[1560px] px-5 pb-8 pt-2 text-[11px] text-slate-400">
-          每张工序卡都留有人工签审轨迹：工艺员核对 → 审核员复核 → 主管批准锁定。
-        </footer>
+        {onWorkbench ? (
+          <main className="h-[calc(100vh-53px)] overflow-hidden">
+            <div className="mx-auto h-full max-w-[1720px] p-3">{children}</div>
+          </main>
+        ) : (
+          <>
+            <main className="mx-auto max-w-[1560px] px-5 py-5">{children}</main>
+            <footer className="mx-auto max-w-[1560px] px-5 pb-8 pt-2 text-[11px] text-slate-400">
+              每张工序卡都留有人工签审轨迹：工艺员核对 → 审核员复核 → 主管批准锁定。
+            </footer>
+          </>
+        )}
       </body>
     </html>
   );
