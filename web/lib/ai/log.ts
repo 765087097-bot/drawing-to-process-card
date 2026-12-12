@@ -9,7 +9,7 @@ import { supabaseAdmin } from '@/lib/supabase/server';
  * 避免"静默丢日志"导致成本与追溯断链。
  */
 
-export type AiProvider = 'deepseek' | 'paddleocr' | 'vlm' | 'local_rule' | 'bailian';
+export type AiProvider = 'deepseek' | 'paddleocr' | 'vlm' | 'local_rule' | 'bailian' | 'ark';
 export type AiTask = 'ocr' | 'extract' | 'judge' | 'generate' | 'validate' | 'embed' | 'chat';
 export type AiStatus = 'success' | 'error' | 'timeout' | 'rate_limited';
 

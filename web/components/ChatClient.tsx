@@ -1,46 +1,227 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useRef, useState } from 'react';
 
-interface ToolCall {
+/**
+ * 问答工作台
+ *
+ * 三栏不是装饰，对应三件事：
+ *   左栏 = 账（我昨天问过什么、哪个项目下），
+ *   顶栏 = 换工作姿态（模型 / 技能 / 项目），
+ *   右栏 = 当前这轮对话（结论 / 证据 / 限制 + 工具轨迹）。
+ *
+ * 所有写操作（改名、换项目、删会话）都调后端接口，不在前端假装成功——
+ * 刷新页面后必须还在，否则历史就是假的。
+ */
+
+interface ModelSpec {
+  id: string;
+  label: string;
+  provider: string;
+  note: string;
+  speed: string;
+  configured: boolean;
+  reason?: string;
+}
+
+interface SkillSpec {
+  id: string;
   name: string;
-  args: Record<string, unknown>;
-  evidence: string;
+  icon: string;
+  desc: string;
+  examples: string[];
+}
+
+interface Conv {
+  id: string;
+  title: string;
+  project: string;
+  model: string;
+  skill: string;
+  message_count: number;
+  updated_at: string;
+  archived?: boolean;
+  actor?: string | null;
 }
 
 interface Msg {
+  seq?: number;
   role: 'user' | 'assistant';
   text: string;
   evidence?: string[];
   limitations?: string[];
-  toolCalls?: ToolCall[];
+  toolCalls?: { name: string; args: Record<string, unknown>; evidence: string }[];
   traceId?: string;
   latencyMs?: number;
+  model?: string;
+  costUsd?: number;
+  status?: string;
 }
 
-const SUGGESTIONS = [
-  '现在各签审关积压多少张卡？',
-  'FLG-001 这张图的字段抽到了什么？有没有低置信的？',
-  '有哪些卡缺单件工时，不能提交？',
-  'R05 这条规则是怎么规定的？',
-];
+const PROJECT_KEY = 'chat.project';
 
 export default function ChatClient({
   roleLabel,
+  models,
+  skills,
   context,
+  defaultModel,
+  defaultSkill,
 }: {
   roleLabel: string;
+  models: ModelSpec[];
+  skills: SkillSpec[];
   context?: { drawingId?: string; cardId?: string };
+  defaultModel: string;
+  defaultSkill: string;
 }) {
+  const [convs, setConvs] = useState<Conv[]>([]);
+  const [projects, setProjects] = useState<string[]>(['默认项目']);
+  const [project, setProject] = useState('默认项目');
+  const [currentId, setCurrentId] = useState<string | null>(null);
   const [msgs, setMsgs] = useState<Msg[]>([]);
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [query, setQuery] = useState('');
+  const [model, setModel] = useState(defaultModel);
+  const [skill, setSkill] = useState(defaultSkill);
+  const [loadingConv, setLoadingConv] = useState(false);
+  const [newProject, setNewProject] = useState('');
+  const [showNewProject, setShowNewProject] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
+
+  const activeSkill = skills.find((s) => s.id === skill) ?? skills[0];
+
+  const loadConvs = useCallback(async (opts?: { q?: string; project?: string }) => {
+    const p = new URLSearchParams();
+    if (opts?.q) p.set('q', opts.q);
+    if (opts?.project) p.set('project', opts.project);
+    const r = await fetch(`/api/chat/conversations?${p.toString()}`, { cache: 'no-store' });
+    const j = await r.json();
+    if (!r.ok || !j.ok) {
+      setError(j.message ?? '读取会话列表失败');
+      return;
+    }
+    setConvs(j.conversations ?? []);
+    setProjects(j.projects?.length ? j.projects : ['默认项目']);
+  }, []);
+
+  useEffect(() => {
+    const saved = typeof window !== 'undefined' ? window.localStorage.getItem(PROJECT_KEY) : null;
+    const p = saved && saved.trim() ? saved : '默认项目';
+    setProject(p);
+    setModel(defaultModel);
+    void loadConvs({ project: p });
+  }, [loadConvs, defaultModel]);
 
   useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight, behavior: 'smooth' });
   }, [msgs, busy]);
+
+  function switchProject(p: string) {
+    setProject(p);
+    window.localStorage.setItem(PROJECT_KEY, p);
+    setCurrentId(null);
+    setMsgs([]);
+    void loadConvs({ project: p, q: query });
+  }
+
+  async function openConv(id: string) {
+    setLoadingConv(true);
+    setError(null);
+    try {
+      const r = await fetch(`/api/chat/conversations/${id}`, { cache: 'no-store' });
+      const j = await r.json();
+      if (!r.ok || !j.ok) throw new Error(j.message ?? '读取会话失败');
+      setCurrentId(id);
+      setModel(j.conversation.model ?? defaultModel);
+      setSkill(j.conversation.skill ?? defaultSkill);
+      if (j.conversation.project) {
+        setProject(j.conversation.project);
+        window.localStorage.setItem(PROJECT_KEY, j.conversation.project);
+      }
+      setMsgs(
+        (j.messages ?? []).map((m: Record<string, unknown>) => ({
+          seq: m.seq as number,
+          role: m.role as 'user' | 'assistant',
+          text: String(m.content ?? ''),
+          evidence: (m.evidence as string[]) ?? [],
+          limitations: (m.limitations as string[]) ?? [],
+          toolCalls: (m.tool_calls as Msg['toolCalls']) ?? [],
+          traceId: (m.trace_id as string) ?? undefined,
+          latencyMs: (m.latency_ms as number) ?? undefined,
+          model: (m.model as string) ?? undefined,
+          costUsd: m.cost_usd === null ? undefined : Number(m.cost_usd),
+          status: (m.status as string) ?? undefined,
+        }))
+      );
+    } catch (e) {
+      setError((e as Error).message);
+    } finally {
+      setLoadingConv(false);
+    }
+  }
+
+  function newConv() {
+    setCurrentId(null);
+    setMsgs([]);
+    setError(null);
+    setInput('');
+  }
+
+  async function patchConv(id: string, patch: Record<string, unknown>) {
+    const r = await fetch(`/api/chat/conversations/${id}`, {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(patch),
+    });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.ok) {
+      setError(j.message ?? '修改失败');
+      return false;
+    }
+    await loadConvs({ project, q: query });
+    return true;
+  }
+
+  async function removeConv(id: string) {
+    const r = await fetch(`/api/chat/conversations/${id}`, { method: 'DELETE' });
+    if (!r.ok) {
+      setError('删除失败');
+      return;
+    }
+    if (id === currentId) newConv();
+    await loadConvs({ project, q: query });
+  }
+
+  async function renameConv(c: Conv) {
+    const t = window.prompt('会话改名', c.title);
+    if (!t || t.trim() === c.title) return;
+    await patchConv(c.id, { title: t.trim() });
+  }
+
+  async function changeModel(id: string) {
+    setModel(id);
+    if (currentId) await patchConv(currentId, { model: id });
+  }
+
+  async function changeSkill(id: string) {
+    setSkill(id);
+    if (currentId) await patchConv(currentId, { skill: id });
+  }
+
+  async function createProject() {
+    const name = newProject.trim();
+    if (!name) return;
+    setNewProject('');
+    setShowNewProject(false);
+    setProject(name);
+    window.localStorage.setItem(PROJECT_KEY, name);
+    setCurrentId(null);
+    setMsgs([]);
+    await loadConvs({ project: name });
+  }
 
   async function send(text: string) {
     const q = text.trim();
@@ -56,169 +237,340 @@ export default function ChatClient({
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
+          conversationId: currentId ?? undefined,
           messages: next.map((m) => ({ role: m.role, content: m.text })),
+          model,
+          skill,
           context,
         }),
       });
       const j = await res.json();
+      const wasNew = !currentId;
+      if (j.conversationId && wasNew) setCurrentId(j.conversationId);
+
       if (!res.ok || !j.ok) {
-        throw new Error(j.message ?? `请求失败（HTTP ${res.status}）`);
+        const detail: string = j.message ?? `请求失败（HTTP ${res.status}）`;
+        setMsgs((cur) => [
+          ...cur,
+          {
+            role: 'assistant',
+            text: `（这次没答上来）${detail}`,
+            limitations: j.limitations ?? ['本次调用失败，详见 ai_logs'],
+            traceId: j.traceId,
+            status: 'error',
+          },
+        ]);
+        setError(detail);
+      } else {
+        setMsgs((cur) => [
+          ...cur,
+          {
+            role: 'assistant',
+            text: j.answer,
+            evidence: j.evidence ?? [],
+            limitations: j.limitations ?? [],
+            toolCalls: j.toolCalls ?? [],
+            traceId: j.traceId,
+            latencyMs: j.latencyMs,
+            model: j.model,
+            costUsd: j.usage?.costUsd,
+          },
+        ]);
       }
-      setMsgs((cur) => [
-        ...cur,
-        {
-          role: 'assistant',
-          text: j.answer,
-          evidence: j.evidence ?? [],
-          limitations: j.limitations ?? [],
-          toolCalls: j.toolCalls ?? [],
-          traceId: j.traceId,
-          latencyMs: j.latencyMs,
-        },
-      ]);
+      if (wasNew) await loadConvs({ project, q: query });
     } catch (e) {
       setError((e as Error).message);
-      // 把失败也留在对话里，避免"问了没反应"
       setMsgs((cur) => [
         ...cur,
-        { role: 'assistant', text: `（这次没答上来）${(e as Error).message}`, limitations: ['本次调用失败，详见 ai_logs'] },
+        { role: 'assistant', text: `（这次没答上来）${(e as Error).message}`, limitations: ['网络或服务异常'] },
       ]);
     } finally {
       setBusy(false);
     }
   }
 
+  const modelSpec = models.find((m) => m.id === model);
+
   return (
-    <div className="mx-auto flex h-[calc(100vh-190px)] max-w-4xl flex-col">
-      <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-        <div>
-          <h1 className="text-lg font-semibold">问答</h1>
-          <p className="mt-0.5 text-xs text-slate-500">
-            只读助手 · 每条结论都带证据与限制 · 当前身份：{roleLabel}
-          </p>
+    <div className="flex h-[calc(100vh-170px)] gap-3">
+      {/* 左栏：项目 + 会话账 + 技能 */}
+      <aside className="flex w-[248px] shrink-0 flex-col gap-2 rounded-xl border border-line bg-white p-2.5">
+        <button
+          type="button"
+          onClick={newConv}
+          className="rounded-lg bg-brand px-3 py-2 text-sm font-medium text-white hover:opacity-90"
+        >
+          ＋ 新建对话
+        </button>
+
+        <div className="rounded-lg border border-line bg-slate-50 p-2">
+          <div className="flex items-center justify-between">
+            <span className="text-[11px] font-medium text-slate-500">项目</span>
+            <button
+              type="button"
+              onClick={() => setShowNewProject((v) => !v)}
+              className="text-[11px] text-brand hover:underline"
+            >
+              ＋ 新建
+            </button>
+          </div>
+          {showNewProject && (
+            <div className="mt-1 flex gap-1">
+              <input
+                value={newProject}
+                onChange={(e) => setNewProject(e.target.value)}
+                onKeyDown={(e) => e.key === 'Enter' && createProject()}
+                placeholder="项目名，如 FLG 试产"
+                className="min-w-0 flex-1 rounded border border-line px-1.5 py-1 text-[11px]"
+              />
+              <button
+                type="button"
+                onClick={createProject}
+                className="rounded bg-brand px-2 text-[11px] text-white"
+              >
+                建
+              </button>
+            </div>
+          )}
+          <div className="mt-1 flex flex-wrap gap-1">
+            {projects.map((p) => (
+              <button
+                key={p}
+                type="button"
+                onClick={() => switchProject(p)}
+                className={`rounded px-1.5 py-0.5 text-[11px] ${
+                  p === project ? 'bg-brand text-white' : 'border border-line bg-white text-slate-600'
+                }`}
+              >
+                {p}
+              </button>
+            ))}
+          </div>
         </div>
-        <span className="rounded-lg border border-amber-200 bg-amber-50 px-2.5 py-1 text-[11px] text-amber-800">
-          不会改动任何数据；要改卡请去核对页 / 工序卡页
-        </span>
-      </div>
 
-      <div
-        ref={listRef}
-        className="flex-1 space-y-3 overflow-y-auto rounded-xl border border-line bg-white p-4"
-      >
-        {msgs.length === 0 && (
-          <div className="space-y-3">
-            <p className="text-sm text-slate-600">
-              可以问库存事实，比如各关积压、某张图的字段、缺工时的卡、某条规则的口径。
-              回答会分成「结论 / 证据 / 限制」三块——证据追不到时它会说没有，而不是猜。
-            </p>
-            <div className="flex flex-wrap gap-2">
-              {SUGGESTIONS.map((s) => (
-                <button
-                  key={s}
-                  type="button"
-                  onClick={() => send(s)}
-                  className="rounded-lg border border-line bg-slate-50 px-3 py-1.5 text-xs text-slate-700 transition hover:bg-slate-100"
-                >
-                  {s}
-                </button>
-              ))}
-            </div>
-          </div>
-        )}
-
-        {msgs.map((m, i) =>
-          m.role === 'user' ? (
-            <div key={i} className="flex justify-end">
-              <div className="max-w-[85%] rounded-xl bg-brand px-3 py-2 text-sm text-white">{m.text}</div>
-            </div>
-          ) : (
-            <div key={i} className="flex justify-start">
-              <div className="max-w-[92%] space-y-2 rounded-xl border border-line bg-slate-50 px-3 py-2">
-                <p className="whitespace-pre-wrap text-sm text-ink">{m.text}</p>
-
-                {m.evidence && m.evidence.length > 0 && (
-                  <details className="text-xs">
-                    <summary className="cursor-pointer text-slate-500">证据（{m.evidence.length}）</summary>
-                    <ul className="mt-1 space-y-0.5 pl-4 text-slate-600">
-                      {m.evidence.map((e, k) => (
-                        <li key={k} className="list-disc">
-                          {e}
-                        </li>
-                      ))}
-                    </ul>
-                  </details>
-                )}
-
-                {m.limitations && m.limitations.length > 0 && (
-                  <div className="rounded-lg border border-amber-200 bg-amber-50 px-2 py-1.5 text-xs text-amber-900">
-                    <span className="font-medium">限制：</span>
-                    {m.limitations.join('；')}
-                  </div>
-                )}
-
-                {m.toolCalls && m.toolCalls.length > 0 && (
-                  <div className="flex flex-wrap gap-1">
-                    {m.toolCalls.map((t, k) => (
-                      <span
-                        key={k}
-                        title={t.evidence}
-                        className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-slate-500"
-                      >
-                        {t.name}
-                      </span>
-                    ))}
-                  </div>
-                )}
-
-                {m.traceId && (
-                  <p className="font-mono text-[10px] text-slate-400">
-                    trace {m.traceId.slice(0, 8)} · {(m.latencyMs ?? 0) / 1000}s
-                  </p>
-                )}
-              </div>
-            </div>
-          )
-        )}
-
-        {busy && (
-          <div className="flex items-center gap-2 text-xs text-slate-500">
-            <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-brand" />
-            正在查数据并组织回答…
-          </div>
-        )}
-      </div>
-
-      {error && <p className="mt-2 text-xs text-rose-700">{error}</p>}
-
-      <div className="mt-3 rounded-xl border border-line bg-white p-2">
-        <textarea
-          value={input}
-          onChange={(e) => setInput(e.target.value)}
-          onKeyDown={(e) => {
-            if (e.key === 'Enter' && !e.shiftKey) {
-              e.preventDefault();
-              send(input);
-            }
-          }}
-          rows={2}
-          placeholder="问点什么…（Enter 发送，Shift+Enter 换行）"
-          className="w-full resize-none rounded-lg border-0 px-2 py-1 text-sm outline-none focus:ring-0"
+        <input
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          onKeyDown={(e) => e.key === 'Enter' && loadConvs({ project, q: query })}
+          placeholder="搜历史对话…"
+          className="rounded-lg border border-line px-2 py-1.5 text-[11px]"
         />
-        <div className="flex items-center justify-between px-1">
-          <span className="text-[11px] text-slate-400">
-            回答由模型 + 只读工具生成；每次调用都写 ai_logs
-          </span>
-          <button
-            type="button"
-            onClick={() => send(input)}
-            disabled={busy || input.trim() === ''}
-            className="rounded-lg bg-brand px-3 py-1.5 text-xs font-medium text-white disabled:opacity-40"
-          >
-            {busy ? '处理中…' : '发送'}
-          </button>
+
+        <div className="min-h-0 flex-1 overflow-y-auto">
+          <p className="px-1 pb-1 text-[11px] font-medium text-slate-500">历史（{convs.length}）</p>
+          <ul className="space-y-1">
+            {convs.map((c) => (
+              <li key={c.id}>
+                <div
+                  className={`group rounded-lg border px-2 py-1.5 ${
+                    c.id === currentId ? 'border-brand bg-brand/5' : 'border-transparent hover:bg-slate-50'
+                  }`}
+                >
+                  <button type="button" onClick={() => openConv(c.id)} className="block w-full text-left">
+                    <span className="line-clamp-2 text-[12px] leading-snug text-ink">{c.title}</span>
+                    <span className="mt-0.5 block text-[10px] text-slate-400">
+                      {c.message_count} 条 ·{' '}
+                      {new Date(c.updated_at).toLocaleString('zh-CN', { hour12: false }).slice(5, 16)}
+                    </span>
+                  </button>
+                  <div className="mt-0.5 flex gap-2 opacity-0 transition group-hover:opacity-100">
+                    <button
+                      type="button"
+                      onClick={() => renameConv(c)}
+                      className="text-[10px] text-slate-500 hover:text-brand"
+                    >
+                      改名
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => removeConv(c.id)}
+                      className="text-[10px] text-slate-500 hover:text-rose-600"
+                    >
+                      删除
+                    </button>
+                  </div>
+                </div>
+              </li>
+            ))}
+            {convs.length === 0 && (
+              <li className="px-1 py-2 text-[11px] text-slate-400">这个项目下还没有对话</li>
+            )}
+          </ul>
         </div>
-      </div>
+
+        <div className="border-t border-line pt-2">
+          <p className="px-1 pb-1 text-[11px] font-medium text-slate-500">技能</p>
+          <div className="flex flex-wrap gap-1">
+            {skills.map((s) => (
+              <button
+                key={s.id}
+                type="button"
+                title={s.desc}
+                onClick={() => changeSkill(s.id)}
+                className={`rounded border px-1.5 py-0.5 text-[11px] ${
+                  s.id === skill ? 'border-brand bg-brand text-white' : 'border-line bg-white text-slate-600'
+                }`}
+              >
+                {s.icon} {s.name}
+              </button>
+            ))}
+          </div>
+        </div>
+      </aside>
+
+      {/* 右栏：当前对话 */}
+      <section className="flex min-w-0 flex-1 flex-col rounded-xl border border-line bg-white">
+        <header className="flex flex-wrap items-center justify-between gap-2 border-b border-line px-3 py-2">
+          <div className="min-w-0">
+            <h1 className="truncate text-sm font-semibold">
+              {convs.find((c) => c.id === currentId)?.title ?? '新对话'}
+            </h1>
+            <p className="mt-0.5 text-[11px] text-slate-500">
+              {project} · 技能 {activeSkill.icon} {activeSkill.name} · 当前身份 {roleLabel}
+              {loadingConv && ' · 读取历史中…'}
+            </p>
+          </div>
+          <div className="flex items-center gap-2">
+            <select
+              value={model}
+              onChange={(e) => changeModel(e.target.value)}
+              className="rounded-lg border border-line px-2 py-1 text-[11px]"
+              title={modelSpec?.note}
+            >
+              {models.map((m) => (
+                <option key={m.id} value={m.id} disabled={!m.configured}>
+                  {m.label}（{m.speed}）{m.configured ? '' : ' · 未配置'}
+                </option>
+              ))}
+            </select>
+            <span className="rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-[10px] text-amber-800">
+              只读 · 不改数据
+            </span>
+          </div>
+        </header>
+
+        <div ref={listRef} className="flex-1 space-y-3 overflow-y-auto p-3">
+          {msgs.length === 0 && (
+            <div className="space-y-3">
+              <p className="text-sm text-slate-600">{activeSkill.desc}</p>
+              <div className="flex flex-wrap gap-2">
+                {activeSkill.examples.map((s) => (
+                  <button
+                    key={s}
+                    type="button"
+                    onClick={() => send(s)}
+                    className="rounded-lg border border-line bg-slate-50 px-3 py-1.5 text-xs text-slate-700 hover:bg-slate-100"
+                  >
+                    {s}
+                  </button>
+                ))}
+              </div>
+              <p className="text-[11px] text-slate-400">
+                {modelSpec && !modelSpec.configured
+                  ? `注意：${modelSpec.reason}`
+                  : `当前模型：${modelSpec?.label}`}
+              </p>
+            </div>
+          )}
+
+          {msgs.map((m, i) =>
+            m.role === 'user' ? (
+              <div key={i} className="flex justify-end">
+                <div className="max-w-[85%] whitespace-pre-wrap rounded-xl bg-brand px-3 py-2 text-sm text-white">
+                  {m.text}
+                </div>
+              </div>
+            ) : (
+              <div key={i} className="flex justify-start">
+                <div className="max-w-[92%] space-y-2 rounded-xl border border-line bg-slate-50 px-3 py-2">
+                  <p className="whitespace-pre-wrap text-sm text-ink">{m.text}</p>
+
+                  {m.evidence && m.evidence.length > 0 && (
+                    <details className="text-xs">
+                      <summary className="cursor-pointer text-slate-500">证据（{m.evidence.length}）</summary>
+                      <ul className="mt-1 space-y-0.5 pl-4 text-slate-600">
+                        {m.evidence.map((e, k) => (
+                          <li key={k} className="list-disc">
+                            {e}
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
+
+                  {m.limitations && m.limitations.length > 0 && (
+                    <div className="rounded-lg border border-amber-200 bg-amber-50 px-2 py-1.5 text-xs text-amber-900">
+                      <span className="font-medium">限制：</span>
+                      {m.limitations.join('；')}
+                    </div>
+                  )}
+
+                  {m.toolCalls && m.toolCalls.length > 0 && (
+                    <div className="flex flex-wrap gap-1">
+                      {m.toolCalls.map((t, k) => (
+                        <span
+                          key={k}
+                          title={t.evidence}
+                          className="rounded border border-slate-200 bg-white px-1.5 py-0.5 font-mono text-[10px] text-slate-500"
+                        >
+                          {t.name}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+
+                  {(m.traceId || m.model || m.costUsd !== undefined) && (
+                    <p className="font-mono text-[10px] text-slate-400">
+                      {m.model ?? ''}
+                      {m.traceId ? ` · trace ${m.traceId.slice(0, 8)}` : ''}
+                      {m.latencyMs ? ` · ${(m.latencyMs / 1000).toFixed(1)}s` : ''}
+                      {m.costUsd !== undefined ? ` · $${m.costUsd.toFixed(6)}` : ''}
+                    </p>
+                  )}
+                </div>
+              </div>
+            )
+          )}
+
+          {busy && (
+            <div className="flex items-center gap-2 text-xs text-slate-500">
+              <span className="inline-block h-2 w-2 animate-pulse rounded-full bg-brand" />
+              正在查数据并组织回答…
+            </div>
+          )}
+        </div>
+
+        {error && <p className="px-3 pb-1 text-xs text-rose-700">{error}</p>}
+
+        <div className="border-t border-line p-2">
+          <textarea
+            value={input}
+            onChange={(e) => setInput(e.target.value)}
+            onKeyDown={(e) => {
+              if (e.key === 'Enter' && !e.shiftKey) {
+                e.preventDefault();
+                send(input);
+              }
+            }}
+            rows={2}
+            placeholder="问点什么…（Enter 发送，Shift+Enter 换行）"
+            className="w-full resize-none rounded-lg border border-line px-2 py-1.5 text-sm outline-none"
+          />
+          <div className="flex items-center justify-between px-1 pt-1">
+            <span className="text-[11px] text-slate-400">
+              回答由 {modelSpec?.label ?? model} + 只读工具生成；每次调用写 ai_logs，消息另存 chat_messages
+            </span>
+            <button
+              type="button"
+              onClick={() => send(input)}
+              disabled={busy || input.trim() === ''}
+              className="rounded-lg bg-brand px-3 py-1.5 text-xs font-medium text-white disabled:opacity-40"
+            >
+              {busy ? '处理中…' : '发送'}
+            </button>
+          </div>
+        </div>
+      </section>
     </div>
   );
 }
