@@ -98,6 +98,8 @@ async function sessionGate(req: NextRequest, loginPath: '/login' | '/api/auth/la
   // HTTP 头只允许 Latin-1，登录人常带中文名 → 统一 URL 编码，页面侧再解码
   headers.set('x-demo-user', encodeURIComponent(user.name || user.sub));
   headers.set('x-demo-role', role);
+  // 让 layout 知道当前路径：首页用左侧分区栏，其它页面才显示顶部模块导航
+  headers.set('x-path', path);
   return NextResponse.next({ request: { headers } });
 }
 

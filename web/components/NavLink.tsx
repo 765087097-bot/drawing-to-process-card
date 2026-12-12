@@ -2,27 +2,39 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import type { MouseEvent } from 'react';
+import { useEffect, useState, type MouseEvent } from 'react';
 
 /**
  * 顶栏导航。
  *
- * 单页化之后导航项大多是「/ #分区」：在首页时直接平滑滚过去（不重载），
- * 在子页面（卡片详情、打印页等）时交给 Link 跳回首页，再由 SectionNav 按 hash 定位。
+ * 单页工作台里导航项大多是「/#分区」：在首页时只改 hash（工作台自己监听 hashchange
+ * 切换分区，不刷新、不重载）；在卡片等子页面时交给 Link 跳回首页。
+ * 高亮同时认 hash，滚到哪个分区顶栏就跟着亮哪个。
  */
 export default function NavLink({ href, children }: { href: string; children: React.ReactNode }) {
   const pathname = usePathname() ?? '/';
-  const [pathPart, hash] = href.split('#');
+  const [hash, setHash] = useState('');
+  const [pathPart, targetHash] = href.split('#');
   const base = pathPart || '/';
   const onHome = pathname === '/';
-  const active = hash ? false : base === '/' ? onHome : pathname.startsWith(base);
+
+  useEffect(() => {
+    const read = () => setHash(window.location.hash.replace('#', ''));
+    read();
+    window.addEventListener('hashchange', read);
+    return () => window.removeEventListener('hashchange', read);
+  }, []);
+
+  const active = targetHash
+    ? onHome && hash === targetHash
+    : base === '/'
+      ? onHome
+      : pathname.startsWith(base);
 
   const onClick = (e: MouseEvent<HTMLAnchorElement>) => {
-    if (!hash || !onHome) return;
-    const el = document.getElementById(hash);
-    if (!el) return;
+    if (!targetHash || !onHome) return;
     e.preventDefault();
-    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    window.location.hash = targetHash;
   };
 
   return (

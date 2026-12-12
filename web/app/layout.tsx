@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { headers } from 'next/headers';
 import NavLink from '@/components/NavLink';
-import SectionNav from '@/components/workspace/SectionNav';
-import { workspaceSections } from '@/lib/workspace/sections';
 import { currentRole, uploadEnabled } from '@/lib/env';
 import { authMode } from '@/lib/auth/config';
 import { ROLE_LABEL, can, type Role } from '@/lib/auth/roles';
@@ -29,6 +27,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   // 避免登录页也顶着一个角色徽章
   const roleHeader = headers().get('x-demo-role');
   const signedIn = Boolean(roleHeader) || authMode() === 'demo';
+  const path = headers().get('x-path') ?? '';
   const role = currentRole();
 
   // 未登录时只有登录页可见，顶栏与页脚整块让给登录页自己排版，
@@ -57,15 +56,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 </span>
               </span>
             </Link>
-            <nav className="flex min-w-0 items-center gap-1 overflow-x-auto">
-              <NavLink href="/#drawings">图纸</NavLink>
-              {can(role, 'reviewFields') && <NavLink href="/#confirm">待确认</NavLink>}
-              {can(role, 'upload') && uploadEnabled() && <NavLink href="/#upload">上传图纸</NavLink>}
-              {can(role, 'viewMetrics') && <NavLink href="/#metrics">指标看板</NavLink>}
-              {can(role, 'viewMetrics') && <NavLink href="/#ledger">修正台账</NavLink>}
-              <NavLink href="/#desk">总控台</NavLink>
-              {can(role, 'viewCardDetail') && <NavLink href="/#chat">问答</NavLink>}
-            </nav>
+            {/* 首页用左侧编号分区导航，顶栏再放一遍同样的入口就是重复；
+                其它页面（卡片、打印、深链）保留顶栏导航方便跳回去 */}
+            {path !== '/' && (
+              <nav className="flex min-w-0 items-center gap-1 overflow-x-auto">
+                <NavLink href="/#drawings">图纸</NavLink>
+                {can(role, 'reviewFields') && <NavLink href="/#confirm">待确认</NavLink>}
+                {can(role, 'upload') && uploadEnabled() && <NavLink href="/#upload">上传图纸</NavLink>}
+                {can(role, 'viewMetrics') && <NavLink href="/#metrics">指标看板</NavLink>}
+                {can(role, 'viewMetrics') && <NavLink href="/#ledger">修正台账</NavLink>}
+                <NavLink href="/#desk">总控台</NavLink>
+                {can(role, 'viewCardDetail') && <NavLink href="/#chat">问答</NavLink>}
+              </nav>
+            )}
             <div className="ml-auto flex shrink-0 items-center gap-2">
               <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 lg:inline">
                 AI 自动跑到待确认 · 人工拍板后生效
@@ -85,13 +88,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   </a>
                 </>
               )}
-            </div>
-          </div>
-          {/* 第二行：单页工作台的分区锚点。放进 sticky header 里，滚到哪都点得到，
-              也不需要在页面里再算一次吸顶偏移 */}
-          <div className="border-t border-line/70 bg-white/75">
-            <div className="mx-auto max-w-[1400px] px-5">
-              <SectionNav items={workspaceSections(role)} />
             </div>
           </div>
         </header>

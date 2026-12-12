@@ -150,13 +150,6 @@ export default async function DrawingsSection({
   // 翻过尾页（删过数据、或手改了 page 参数）就退回最后一页，而不是给一片空白
   if (!setupError && total > 0 && page > totalPages) redirect(hrefFor(totalPages));
 
-  const stats = [
-    { label: '图纸总数', value: counts.all, tone: 'text-ink' },
-    { label: '待识别', value: counts.todo, tone: 'text-sky-700' },
-    { label: '待核对', value: counts.review, tone: 'text-amber-700' },
-    { label: '已完成', value: counts.done, tone: 'text-emerald-700' },
-  ];
-
   // 页码窗口：当前页左右各两页，边长固定，避免 21 个页码挤成一条
   const winStart = Math.max(1, Math.min(page - 2, totalPages - 4));
   const pageNums = Array.from({ length: Math.min(5, totalPages) }, (_, i) => winStart + i);
@@ -175,24 +168,6 @@ export default async function DrawingsSection({
           </p>
         </div>
         <div className="flex items-center gap-2">
-          {can(role, 'reviewFields') && (
-            <a
-              href="#confirm"
-              className={`btn ${pendingCount > 0 ? 'btn-primary' : ''}`}
-            >
-              待确认
-              {pendingCount > 0 && (
-                <span className="ml-1.5 rounded-full bg-white/20 px-1.5 text-[11px] tabular-nums">
-                  {pendingCount}
-                </span>
-              )}
-            </a>
-          )}
-          {can(role, 'viewMetrics') && (
-            <a href="#metrics" className="btn">
-              看指标
-            </a>
-          )}
           {canUpload && (
             <a href="#upload" className="btn btn-primary">
               上传图纸
@@ -202,17 +177,6 @@ export default async function DrawingsSection({
       </div>
 
       {can(role, 'reviewFields') && <AssistantBar />}
-
-      {!setupError && (
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-          {stats.map((s) => (
-            <div key={s.label} className="card px-4 py-3">
-              <div className="text-[11px] uppercase tracking-wider text-slate-400">{s.label}</div>
-              <div className={`mt-1 text-2xl font-semibold tabular-nums ${s.tone}`}>{s.value}</div>
-            </div>
-          ))}
-        </div>
-      )}
 
       {setupError && (
         <div className="card border-amber-200 bg-amber-50/60">

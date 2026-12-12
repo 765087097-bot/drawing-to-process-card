@@ -1,6 +1,8 @@
 import { can, type Role } from '@/lib/auth/roles';
 import { uploadEnabled } from '@/lib/env';
-import type { NavItem } from '@/components/workspace/SectionNav';
+
+/** 左栏/顶栏共用的一处分区描述 */
+export type NavItem = { id: string; label: string; hint?: string };
 
 /**
  * 单页工作的分区清单（唯一事实来源）。
