@@ -81,14 +81,15 @@ export default async function DrawingsSection({
 
   const COLS = 'id, drawing_no, part_name, file_name, status, uploaded_by, uploaded_at';
 
-  // 翻页/筛选落回 / 的查询串，左栏按 pathname+查询串高亮对应步骤
+  // 翻页/筛选仍落回台面 /，并用 #drawings 把自己锚回「图纸清单」这一节，
+  // 免得筛选完页面滚回顶部，让人以为「点了没反应」。
   const hrefFor = (p: number) => {
     const sp = new URLSearchParams();
     if (tab.key !== 'all') sp.set('dstatus', tab.key);
     if (term) sp.set('dq', term);
     if (p > 1) sp.set('dpage', String(p));
     const s = sp.toString();
-    return s ? `/?${s}` : '/';
+    return s ? `/?${s}#drawings` : '/#drawings';
   };
 
   let rows: Row[] = [];
@@ -169,7 +170,7 @@ export default async function DrawingsSection({
         </div>
         <div className="flex items-center gap-2">
           {canUpload && (
-            <a href="/upload" className="btn btn-primary">
+            <a href="#upload" className="btn btn-primary">
               上传图纸
             </a>
           )}
@@ -203,7 +204,7 @@ export default async function DrawingsSection({
           </div>
           <p className="text-sm text-muted">还没有图纸。</p>
           {canUpload && (
-            <a href="/upload" className="btn btn-primary mt-4">
+            <a href="#upload" className="btn btn-primary mt-4">
               上传第一张图纸
             </a>
           )}
@@ -224,9 +225,9 @@ export default async function DrawingsSection({
                     href={
                       t.key === 'all'
                         ? term
-                          ? `/?dq=${encodeURIComponent(term)}`
-                          : '/'
-                        : `/?dstatus=${t.key}${term ? `&dq=${encodeURIComponent(term)}` : ''}`
+                          ? `/?dq=${encodeURIComponent(term)}#drawings`
+                          : '/#drawings'
+                        : `/?dstatus=${t.key}${term ? `&dq=${encodeURIComponent(term)}` : ''}#drawings`
                     }
                     className={`rounded-lg px-2.5 py-1 text-[12.5px] transition ${
                       active
@@ -242,7 +243,7 @@ export default async function DrawingsSection({
               })}
             </nav>
 
-            <form action="/" method="get" className="ml-auto flex items-center gap-2">
+            <form action="/#drawings" method="get" className="ml-auto flex items-center gap-2">
               {tab.key !== 'all' && <input type="hidden" name="dstatus" value={tab.key} />}
               <input
                 name="dq"
@@ -254,7 +255,7 @@ export default async function DrawingsSection({
                 搜索
               </button>
               {filtered && (
-                <a href="/" className="text-[12px] text-slate-400 underline-offset-2 hover:text-ink hover:underline">
+                <a href="/#drawings" className="text-[12px] text-slate-400 underline-offset-2 hover:text-ink hover:underline">
                   清除
                 </a>
               )}
@@ -264,7 +265,7 @@ export default async function DrawingsSection({
           {rows.length === 0 ? (
             <div className="px-4 py-14 text-center">
               <p className="text-sm text-muted">没有符合条件的图纸。</p>
-              <Link href="/" className="mt-3 inline-block text-[12.5px] text-brand hover:underline">
+              <Link href="/#drawings" className="mt-3 inline-block text-[12.5px] text-brand hover:underline">
                 查看全部 {counts.all} 张
               </Link>
             </div>

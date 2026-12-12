@@ -1,52 +1,77 @@
 import { can, type Role } from '@/lib/auth/roles';
 import { uploadEnabled } from '@/lib/env';
-import type { WorkbenchNavGroup } from '@/components/workspace/WorkbenchNav';
 
 /**
- * 工作台左栏的唯一事实来源：一条主线 + 治理工具。
+ * 单页工作台的左栏目录（唯一事实来源）。
  *
- * 主线按「一张图纸从进来到锁定的五步」组织，对应工序卡的 use case 生命周期；
- * 治理工具对应老师方法论的 L2 基座审计（日志）、L4 知识库（规则参数）、运营指标与两本账。
- * 角色能看到的条目只在这里判，和页面权限同源，避免「导航有、页面进不去」。
+ * 形态：一张台面 —— 左栏只做「目录 + 定位」，右侧是一条连续画布，
+ * 七个模块按业务发生顺序（收图 → 待人拍板 → 清单 → 规则 → 指标 → 台账 → 问答）排下来，
+ * 点击左栏只是滚动定位（锚点），不换页面、不重新渲染、不会出现「点了没反应」。
+ *
+ * 权限沿用 ROUTE_RULES 的角色能力：看不到的条目既不进目录，也不在画布上渲染，
+ * 避免出现「导航有、点进去 403」。
  */
 
-/** 主线五步：每一步都落到一个真实可点的队列/列表，不在详情页里藏不可达的入口 */
-const MAIN: { num: string; key: string; label: string; href: string; hint: string }[] = [
-  { num: '01', key: 'drawings', label: '收图与图纸', href: '/', hint: '图纸清单、状态与搜索，上传也从这里进' },
-  { num: '02', key: 'todo', label: '待识别', href: '/?dstatus=todo', hint: '上传后还没解析出字段，点进去跑识别' },
-  { num: '03', key: 'confirm', label: '待核对', href: '/confirm', hint: 'AI 拿不准、需要人拍板的部分' },
-  { num: '04', key: 'review', label: '待出卡', href: '/?dstatus=review', hint: '字段已核对，生成工序卡草稿' },
-  { num: '05', key: 'sign', label: '待签审', href: '/?dstatus=done', hint: '已出卡，走审核→批准→锁定' },
-];
+export type RailItem = {
+  /** 画布上的锚点 id，也是左栏 href 的片段 */
+  id: string;
+  num: string;
+  label: string;
+  hint: string;
+  badge?: number;
+};
 
-export function workbenchNav(role: Role, pending: number): WorkbenchNavGroup[] {
-  const main = MAIN.filter((m) => {
-    if (m.key === 'confirm') return can(role, 'reviewFields') || can(role, 'editCard');
-    if (m.key === 'upload') return can(role, 'upload') && uploadEnabled();
-    return true;
-  }).map((m) => ({
-    num: m.num,
-    href: m.href,
-    label: m.label,
-    hint: m.hint,
-    badge: m.key === 'confirm' ? pending : undefined,
-  }));
+export type RailGroup = {
+  id: string;
+  title: string;
+  items: RailItem[];
+};
 
-  const tools = [
-    ...(can(role, 'viewMetrics')
-      ? [
-          { href: '/metrics', label: '指标看板', hint: '准确率、修改率、耗时与成本' },
-          { href: '/corrections', label: '修正台账', hint: '人工改过什么、越用是否越准' },
-        ]
-      : []),
-    { href: '/desk', label: '规则与参数', hint: '规则、参数、错例经验与运行日志' },
-    ...(can(role, 'viewCardDetail')
-      ? [{ href: '/chat', label: '问答', hint: '只读问答：积压、字段、工时、规则' }]
-      : []),
+export function workbenchRail(role: Role, pending: number): RailGroup[] {
+  const main: RailItem[] = [
+    { id: 'upload', num: '01', label: '上传图纸', hint: '客户图纸入库：上传、去重、排队识别' },
   ];
+  if (can(role, 'reviewFields') || can(role, 'editCard')) {
+    main.push({ id: 'confirm', num: '02', label: '待确认', hint: 'AI 拿不准、规则要求人拍板的部分', badge: pending });
+  }
+  main.push(
+    { id: 'drawings', num: '03', label: '图纸清单', hint: '65 张法兰盘的状态、搜索与下一步' },
+    { id: 'desk', num: '04', label: '总控台', hint: '规则、参数、错例经验与运行日志' }
+  );
+
+  const tools: RailItem[] = [];
+  if (can(role, 'viewMetrics')) {
+    tools.push(
+      { id: 'metrics', num: '05', label: '指标看板', hint: '准确率、修改率、耗时与成本' },
+      { id: 'corrections', num: '06', label: '修正台账', hint: '人工改过什么、越用是否越准' }
+    );
+  }
+  if (can(role, 'viewCardDetail')) {
+    tools.push({ id: 'chat', num: '07', label: '问答', hint: '只读问答：积压、字段、工时、规则' });
+  }
 
   return [
-    { id: 'main', title: '工序卡主线', items: main },
+    { id: 'main', title: '收图到出卡', items: main },
     ...(tools.length ? [{ id: 'tools', title: '治理与审计', items: tools }] : []),
   ];
+}
+
+/** 画布上的模块顺序与左栏同源：谁在前面谁先渲染，避免两处顺序不一致 */
+export const CANVAS_ORDER = ['upload', 'confirm', 'drawings', 'desk', 'metrics', 'corrections', 'chat'] as const;
+
+/** 角色能不能看这个模块（画布渲染前用它过滤） */
+export function canSeeModule(id: string, role: Role): boolean {
+  switch (id) {
+    case 'upload':
+      return uploadEnabled() && can(role, 'upload');
+    case 'confirm':
+      return can(role, 'reviewFields') || can(role, 'editCard');
+    case 'metrics':
+    case 'corrections':
+      return can(role, 'viewMetrics');
+    case 'chat':
+      return can(role, 'viewCardDetail');
+    default:
+      return true;
+  }
 }

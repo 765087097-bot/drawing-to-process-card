@@ -34,7 +34,8 @@
     "**/*.tsx",
     ".next/types/**/*.ts",
     ".next-verify2/types/**/*.ts",
-    ".next-verify3/types/**/*.ts"
+    ".next-verify3/types/**/*.ts",
+    ".next-build/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"

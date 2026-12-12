@@ -243,7 +243,7 @@ export default async function ConfirmSection({
           {totalPages > 1 && (
             <div className="flex items-center justify-center gap-2 pt-2 text-[13px]">
               {page > 1 && (
-                <a href={`/confirm?page=${page - 1}`} className="btn">
+                <a href={`/?cpage=${page - 1}#confirm`} className="btn">
                   上一页
                 </a>
               )}
@@ -251,7 +251,7 @@ export default async function ConfirmSection({
                 {page} / {totalPages}
               </span>
               {page < totalPages && (
-                <a href={`/confirm?page=${page + 1}`} className="btn">
+                <a href={`/?cpage=${page + 1}#confirm`} className="btn">
                   下一页
                 </a>
               )}

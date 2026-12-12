@@ -1,13 +1,11 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { Suspense } from 'react';
 import { headers } from 'next/headers';
-import WorkbenchNav from '@/components/workspace/WorkbenchNav';
-import StepBar from '@/components/workspace/StepBar';
+import WorkbenchRail from '@/components/workspace/WorkbenchRail';
 import { currentRole } from '@/lib/env';
 import { authMode } from '@/lib/auth/config';
 import { ROLE_LABEL, type Role } from '@/lib/auth/roles';
-import { workbenchNav } from '@/lib/workspace/nav';
+import { workbenchRail } from '@/lib/workspace/nav';
 import { getWorkspaceStats } from '@/lib/workspace/stats';
 import './globals.css';
 
@@ -26,9 +24,6 @@ const ROLE_STYLE: Record<Role, string> = {
   guest: 'border-slate-200 bg-slate-50 text-slate-600',
 };
 
-/** 有左栏导航的工作台主页面（详情页 /drawings、/cards 除外） */
-const WORKBENCH_PATHS = ['/', '/confirm', '/upload', '/metrics', '/corrections', '/desk', '/chat'];
-
 export default async function RootLayout({ children }: { children: React.ReactNode }) {
   // middleware 只在认证通过后才写 x-demo-role；用它判断「已登录」，
   // 避免登录页也顶着一个角色徽章
@@ -46,9 +41,11 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     );
   }
 
-  const showSidebar = WORKBENCH_PATHS.includes(path);
+  // 工作台只有一张台面（/）；详情页（图纸核对、工序卡、打印）单独排版
+  const onWorkbench = path === '/';
   const stats = await getWorkspaceStats();
-  const groups = workbenchNav(role, stats.pending);
+  const groups = workbenchRail(role, stats.pending);
+  const buildId = (process.env.NEXT_PUBLIC_BUILD_ID ?? 'dev').toString().slice(0, 12);
 
   const footer = (
     <div className="rounded-lg border border-dashed border-line bg-slate-50/60 p-2.5 text-[10.5px] leading-relaxed text-slate-500">
@@ -65,7 +62,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="zh-CN">
       <body>
         <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
-          <div className="mx-auto flex max-w-[1500px] items-center gap-5 px-5 py-2.5">
+          <div className="mx-auto flex max-w-[1560px] items-center gap-5 px-5 py-2.5">
             <Link href="/" className="flex shrink-0 items-center gap-2.5">
               <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent text-[13px] font-bold text-white shadow-card">
                 PC
@@ -78,7 +75,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
               </span>
             </Link>
 
-            {!showSidebar && (
+            {!onWorkbench && (
               <Link
                 href="/"
                 className="whitespace-nowrap rounded-lg px-2.5 py-1.5 text-sm text-slate-600 transition hover:bg-slate-100 hover:text-ink"
@@ -110,27 +107,38 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </div>
         </header>
 
-        <main className="mx-auto max-w-[1500px] px-5 py-6">
-          {showSidebar ? (
-            <div className="grid gap-6 lg:grid-cols-[210px_minmax(0,1fr)]">
-              <div className="lg:sticky lg:top-[72px] lg:h-[calc(100vh-88px)] lg:self-start lg:overflow-y-auto">
-                <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-slate-50" aria-hidden />}>
-                  <WorkbenchNav groups={groups} footer={footer} />
-                </Suspense>
+        <main className="mx-auto max-w-[1560px] px-5 py-5">
+          {onWorkbench ? (
+            <>
+              {/* 窄窗口：左栏改成一排横向目录，别占掉整屏高度 */}
+              <div className="-mx-1 mb-3 overflow-x-auto min-[720px]:hidden">
+                <div className="flex gap-1.5 px-1">
+                  {groups.flatMap((g) => g.items).map((it) => (
+                    <a
+                      key={it.id}
+                      href={`#${it.id}`}
+                      className="whitespace-nowrap rounded-full border border-line bg-white px-3 py-1 text-[12px] text-slate-600"
+                    >
+                      <span className="mr-1 tabular-nums text-slate-300">{it.num}</span>
+                      {it.label}
+                    </a>
+                  ))}
+                </div>
               </div>
-              <div className="min-w-0">
-                <Suspense fallback={null}>
-                  <StepBar />
-                </Suspense>
-                {children}
+
+              <div className="min-[720px]:grid min-[720px]:grid-cols-[168px_minmax(0,1fr)] min-[720px]:gap-5 xl:grid-cols-[206px_minmax(0,1fr)] xl:gap-6">
+                <div className="hidden min-[720px]:sticky min-[720px]:top-[64px] min-[720px]:block min-[720px]:h-[calc(100vh-76px)] min-[720px]:self-start min-[720px]:overflow-y-auto min-[720px]:pr-1">
+                  <WorkbenchRail groups={groups} footer={footer} buildId={buildId} />
+                </div>
+                <div className="min-w-0">{children}</div>
               </div>
-            </div>
+            </>
           ) : (
             children
           )}
         </main>
 
-        <footer className="mx-auto max-w-[1500px] px-5 pb-8 pt-2 text-[11px] text-slate-400">
+        <footer className="mx-auto max-w-[1560px] px-5 pb-8 pt-2 text-[11px] text-slate-400">
           每张工序卡都留有人工签审轨迹：工艺员核对 → 审核员复核 → 主管批准锁定。
         </footer>
       </body>

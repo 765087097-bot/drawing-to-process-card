@@ -124,11 +124,11 @@ export default async function DeskSection() {
           </p>
         </div>
         <div className="flex items-center gap-2">
-          <a href="/" className="btn">
+          <a href="#drawings" className="btn">
             看图列表
           </a>
           {uploadEnabled() && (
-            <a href="/upload" className="btn btn-primary">
+            <a href="#upload" className="btn btn-primary">
               上传图纸
             </a>
           )}
