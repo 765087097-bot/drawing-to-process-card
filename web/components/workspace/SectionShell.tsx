@@ -19,7 +19,7 @@ export default function SectionShell({
   return (
     <section
       id={id}
-      className={`scroll-mt-[96px] ${first ? '' : 'mt-10 border-t border-line pt-8'}`}
+      className={`scroll-mt-[96px] ${first ? 'mt-5' : 'mt-10 border-t border-line pt-8'}`}
       aria-label={id}
     >
       {children}

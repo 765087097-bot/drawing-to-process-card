@@ -14,7 +14,19 @@ export type NavItem = { id: string; label: string; hint?: string };
  */
 export default function SectionNav({ items }: { items: NavItem[] }) {
   const [active, setActive] = useState(items[0]?.id ?? '');
+  // 旧地址（/confirm、/chat…）只渲染一块分区，没有这些锚点，第二行导航就不该出现
+  const [present, setPresent] = useState(true);
   const key = items.map((i) => i.id).join(',');
+
+  useEffect(() => {
+    const found = items.filter((i) => document.getElementById(i.id));
+    if (found.length === 0) {
+      setPresent(false);
+      return;
+    }
+    setPresent(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [key]);
 
   useEffect(() => {
     const els = items
@@ -54,6 +66,8 @@ export default function SectionNav({ items }: { items: NavItem[] }) {
     el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     setActive(id);
   };
+
+  if (!present) return null;
 
   return (
     <div className="flex items-center gap-1 overflow-x-auto py-1.5">
