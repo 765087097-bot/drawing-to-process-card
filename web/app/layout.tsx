@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import { Suspense } from 'react';
 import { headers } from 'next/headers';
 import WorkbenchNav from '@/components/workspace/WorkbenchNav';
+import StepBar from '@/components/workspace/StepBar';
 import { currentRole } from '@/lib/env';
 import { authMode } from '@/lib/auth/config';
 import { ROLE_LABEL, type Role } from '@/lib/auth/roles';
@@ -112,9 +114,16 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           {showSidebar ? (
             <div className="grid gap-6 lg:grid-cols-[210px_minmax(0,1fr)]">
               <div className="lg:sticky lg:top-[72px] lg:h-[calc(100vh-88px)] lg:self-start lg:overflow-y-auto">
-                <WorkbenchNav groups={groups} footer={footer} />
+                <Suspense fallback={<div className="h-64 animate-pulse rounded-xl bg-slate-50" aria-hidden />}>
+                  <WorkbenchNav groups={groups} footer={footer} />
+                </Suspense>
               </div>
-              <div className="min-w-0">{children}</div>
+              <div className="min-w-0">
+                <Suspense fallback={null}>
+                  <StepBar />
+                </Suspense>
+                {children}
+              </div>
             </div>
           ) : (
             children
