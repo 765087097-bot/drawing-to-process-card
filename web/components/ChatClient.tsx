@@ -20,6 +20,8 @@ interface ModelSpec {
   provider: string;
   note: string;
   speed: string;
+  priceIn: number;
+  priceOut: number;
   configured: boolean;
   reason?: string;
 }
@@ -89,7 +91,9 @@ export default function ChatClient({
   const [loadingConv, setLoadingConv] = useState(false);
   const [newProject, setNewProject] = useState('');
   const [showNewProject, setShowNewProject] = useState(false);
+  const [modelOpen, setModelOpen] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
+  const modelWrapRef = useRef<HTMLDivElement>(null);
 
   const activeSkill = skills.find((s) => s.id === skill) ?? skills[0];
 
@@ -118,6 +122,23 @@ export default function ChatClient({
   useEffect(() => {
     listRef.current?.scrollTo({ top: listRef.current.scrollHeight, behavior: 'smooth' });
   }, [msgs, busy]);
+
+  // 点面板外面 / 按 Esc 关掉模型菜单
+  useEffect(() => {
+    if (!modelOpen) return;
+    const onDown = (e: MouseEvent) => {
+      if (modelWrapRef.current && !modelWrapRef.current.contains(e.target as Node)) setModelOpen(false);
+    };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setModelOpen(false);
+    };
+    document.addEventListener('mousedown', onDown);
+    document.addEventListener('keydown', onKey);
+    return () => {
+      document.removeEventListener('mousedown', onDown);
+      document.removeEventListener('keydown', onKey);
+    };
+  }, [modelOpen]);
 
   function switchProject(p: string) {
     setProject(p);
@@ -431,18 +452,6 @@ export default function ChatClient({
             </p>
           </div>
           <div className="flex items-center gap-2">
-            <select
-              value={model}
-              onChange={(e) => changeModel(e.target.value)}
-              className="rounded-lg border border-line px-2 py-1 text-[11px]"
-              title={modelSpec?.note}
-            >
-              {models.map((m) => (
-                <option key={m.id} value={m.id} disabled={!m.configured}>
-                  {m.label}（{m.speed}）{m.configured ? '' : ' · 未配置'}
-                </option>
-              ))}
-            </select>
             <span className="rounded-lg border border-amber-200 bg-amber-50 px-2 py-1 text-[10px] text-amber-800">
               只读 · 不改数据
             </span>
@@ -556,19 +565,83 @@ export default function ChatClient({
             placeholder="问点什么…（Enter 发送，Shift+Enter 换行）"
             className="w-full resize-none rounded-lg border border-line px-2 py-1.5 text-sm outline-none"
           />
-          <div className="flex items-center justify-between px-1 pt-1">
-            <span className="text-[11px] text-slate-400">
-              回答由 {modelSpec?.label ?? model} + 只读工具生成；每次调用写 ai_logs，消息另存 chat_messages
-            </span>
+          <div className="flex items-end justify-between gap-2 px-1 pt-1">
+            {/* 模型选择：和豆包一样收在输入框右下角，点开才展开，不占顶部空间 */}
+            <div className="relative" ref={modelWrapRef}>
+              <button
+                type="button"
+                onClick={() => setModelOpen((v) => !v)}
+                className="flex items-center gap-1.5 rounded-lg border border-line bg-white px-2 py-1 text-[11px] text-slate-700 hover:bg-slate-50"
+                title={modelSpec?.note}
+              >
+                <span
+                  className={`inline-block h-1.5 w-1.5 rounded-full ${
+                    modelSpec?.configured ? 'bg-emerald-500' : 'bg-amber-500'
+                  }`}
+                />
+                {modelSpec?.label ?? model}
+                <span className="text-slate-400">›</span>
+              </button>
+
+              {modelOpen && (
+                <div className="absolute bottom-full left-0 z-20 mb-2 w-[330px] overflow-hidden rounded-xl border border-line bg-white shadow-xl">
+                  <div className="border-b border-line px-3 py-2 text-[11px] text-slate-500">
+                    选择模型 · 只影响后续提问，已生成的回答不重跑
+                  </div>
+                  <ul className="max-h-[320px] overflow-y-auto p-1">
+                    {models.map((m) => {
+                      const active = m.id === model;
+                      return (
+                        <li key={m.id}>
+                          <button
+                            type="button"
+                            disabled={!m.configured}
+                            onClick={async () => {
+                              setModelOpen(false);
+                              await changeModel(m.id);
+                            }}
+                            className={`w-full rounded-lg px-2 py-2 text-left transition ${
+                              active ? 'bg-brand/5' : m.configured ? 'hover:bg-slate-50' : 'opacity-55'
+                            }`}
+                          >
+                            <div className="flex items-center justify-between gap-2">
+                              <span className="text-[12px] font-medium text-ink">{m.label}</span>
+                              <span className="flex items-center gap-1">
+                                <span className="rounded border border-line px-1 text-[10px] text-slate-500">
+                                  {m.speed === '慢' ? '推理' : '快'}
+                                </span>
+                                {active && <span className="text-[11px] text-brand">✓</span>}
+                              </span>
+                            </div>
+                            <p className="mt-0.5 text-[11px] leading-snug text-slate-500">{m.note}</p>
+                            <p className="mt-0.5 text-[10px] text-slate-400">
+                              ${m.priceIn} / ${m.priceOut} 每百万 tokens
+                              {m.configured ? '' : ` · 不可用：${m.reason ?? '未配置'}`}
+                            </p>
+                          </button>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  <div className="border-t border-line px-3 py-1.5 text-[10px] text-slate-400">
+                    模型只改变"怎么想"，不改变"能查什么"：工具与权限对所有模型一致
+                  </div>
+                </div>
+              )}
+            </div>
+
             <button
               type="button"
               onClick={() => send(input)}
               disabled={busy || input.trim() === ''}
-              className="rounded-lg bg-brand px-3 py-1.5 text-xs font-medium text-white disabled:opacity-40"
+              className="shrink-0 rounded-lg bg-brand px-3 py-1.5 text-xs font-medium text-white disabled:opacity-40"
             >
               {busy ? '处理中…' : '发送'}
             </button>
           </div>
+          <p className="px-1 pt-1 text-[10px] text-slate-400">
+            每次调用写 ai_logs（含模型与成本），消息另存 chat_messages；回答不带证据时会写进「限制」
+          </p>
         </div>
       </section>
     </div>
