@@ -2,6 +2,8 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { headers } from 'next/headers';
 import NavLink from '@/components/NavLink';
+import SectionNav from '@/components/workspace/SectionNav';
+import { workspaceSections } from '@/lib/workspace/sections';
 import { currentRole, uploadEnabled } from '@/lib/env';
 import { authMode } from '@/lib/auth/config';
 import { ROLE_LABEL, can, type Role } from '@/lib/auth/roles';
@@ -42,7 +44,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="zh-CN">
       <body>
-        <header className="sticky top-0 z-40 border-b border-line bg-white/85 backdrop-blur">
+        <header className="sticky top-0 z-40 border-b border-line bg-white/90 backdrop-blur">
           <div className="mx-auto flex max-w-[1400px] items-center gap-5 px-5 py-2.5">
             <Link href="/" className="flex shrink-0 items-center gap-2.5">
               <span className="grid h-8 w-8 place-items-center rounded-lg bg-gradient-to-br from-brand to-accent text-[13px] font-bold text-white shadow-card">
@@ -56,13 +58,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               </span>
             </Link>
             <nav className="flex min-w-0 items-center gap-1 overflow-x-auto">
-              <NavLink href="/">工作台</NavLink>
-              {can(role, 'reviewFields') && <NavLink href="/confirm">待确认</NavLink>}
-              <NavLink href="/desk">总控台</NavLink>
-              {can(role, 'upload') && uploadEnabled() && <NavLink href="/upload">上传图纸</NavLink>}
-              {can(role, 'viewMetrics') && <NavLink href="/metrics">指标看板</NavLink>}
-              {can(role, 'viewMetrics') && <NavLink href="/corrections">修正台账</NavLink>}
-              {can(role, 'viewCardDetail') && <NavLink href="/chat">问答</NavLink>}
+              <NavLink href="/#drawings">图纸</NavLink>
+              {can(role, 'reviewFields') && <NavLink href="/#confirm">待确认</NavLink>}
+              {can(role, 'upload') && uploadEnabled() && <NavLink href="/#upload">上传图纸</NavLink>}
+              {can(role, 'viewMetrics') && <NavLink href="/#metrics">指标看板</NavLink>}
+              {can(role, 'viewMetrics') && <NavLink href="/#ledger">修正台账</NavLink>}
+              <NavLink href="/#desk">总控台</NavLink>
+              {can(role, 'viewCardDetail') && <NavLink href="/#chat">问答</NavLink>}
             </nav>
             <div className="ml-auto flex shrink-0 items-center gap-2">
               <span className="hidden whitespace-nowrap rounded-lg border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] text-slate-500 lg:inline">
@@ -83,6 +85,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   </a>
                 </>
               )}
+            </div>
+          </div>
+          {/* 第二行：单页工作台的分区锚点。放进 sticky header 里，滚到哪都点得到，
+              也不需要在页面里再算一次吸顶偏移 */}
+          <div className="border-t border-line/70 bg-white/75">
+            <div className="mx-auto max-w-[1400px] px-5">
+              <SectionNav items={workspaceSections(role)} />
             </div>
           </div>
         </header>

@@ -273,7 +273,7 @@ export default async function CardPage({ params }: { params: { id: string } }) {
             <>
               {' · '}
               <Link
-                href={`/chat?cardId=${card.id}&drawingId=${d.id}`}
+                href={`/?cardId=${card.id}&drawingId=${d.id}#chat`}
                 className="text-brand hover:underline"
               >
                 问问这张卡
